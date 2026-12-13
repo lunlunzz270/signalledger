@@ -213,7 +213,7 @@
       document.getElementById('depth-size').addEventListener('change', showDepth);
       showDepth();
 
-      document.getElementById('footer-meta').textContent = `Treasury observations through ${data.meta.latestMarketDate} · Refreshed ${data.meta.generatedAtUtc}`;
+      document.getElementById('footer-meta').textContent = flagshipFooter(data.meta);
     }).catch(error => {
       document.getElementById('footer-meta').textContent = 'Data or chart unavailable.';
       console.error(error);

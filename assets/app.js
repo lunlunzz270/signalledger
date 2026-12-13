@@ -44,12 +44,19 @@ function fmtUsd(val) {
   return '$' + Number(val).toFixed(0);
 }
 
+function flagshipFooter(meta) {
+  return `FRED Treasury as-of ${meta.latestMarketDate || 'unavailable'} · Polymarket snapshot as-of ${meta.predictionMarketDate || 'unavailable'} · Refreshed ${meta.generatedAtUtc || 'unavailable'}`;
+}
+
 function buildFlagshipRegimes(data) {
   const s = data.snapshot || {};
   const poly = data.polymarket || {};
   const mc = data.vasicekMc || {};
   const opts = data.options || {};
-  const paired = (data.crossHistory || []).filter(row => Number.isFinite(row.basisPct)).at(-1);
+  const history = data.crossHistory || [];
+  const matched = history.filter(row => Number.isFinite(row.basisPct));
+  const paired = matched.at(-1);
+  const contract = poly.recessionMarket;
 
   const futures = s.ffImpliedMoveBps;
   const policyState = !Number.isFinite(futures) ? 'Futures reference unavailable'
@@ -59,11 +66,25 @@ function buildFlagshipRegimes(data) {
   const policyText = `<strong>${policyState}.</strong> ZQ implies a monthly average of ${fmtNum(s.zqImpliedRate, 2, '%')} compared with EFFR at ${fmtNum(s.effr, 2, '%')}. The selected Polymarket calendar distribution implies ${fmtNum(cuts, 1, ' bp')} of cuts. The two numbers use different horizons and definitions.`;
 
   const z = s.basisZScore;
-  const basisState = !Number.isFinite(z) ? 'Insufficient matched history for a Z-score'
-    : Math.abs(z) >= 1.75 ? 'Wide historical gap' : Math.abs(z) <= 0.5 ? 'Near historical average' : 'Moderate historical gap';
+  const zNote = Number.isFinite(z)
+    ? ` Z-score: ${z > 0 ? '+' : ''}${fmtNum(z, 2)}σ vs. prior matched sessions.`
+    : ' A historical Z-score is unavailable.';
+  const expiry = /^\d{4}-\d{2}-\d{2}$/.test(contract?.endDate) ? ` (${contract.endDate})` : '';
   const basisText = paired
-    ? `<strong>${basisState}.</strong> On ${paired.date}, the daily 12M curve model was ${fmtNum(paired.probitPct, 1, '%')}, the contract price was ${fmtNum(paired.polyRecessionPct, 1, '%')}, and their difference was ${fmtNum(paired.basisPct, 1, ' pp')} (Z-score ${fmtNum(z, 2)}).`
+    ? `<strong>${fmtNum(paired.basisPct, 2, ' percentage points')} on ${paired.date}.</strong> The daily 10Y–3M probit was ${fmtNum(paired.probitPct, 2, '%')} and the Polymarket recession contract was priced at ${fmtNum(paired.polyRecessionPct, 2, '%')}. ${matched.length} of ${history.length} trading sessions matched.${zNote} The model looks 12 months ahead. The contract has its own deadline${expiry} and settlement rules, so the gap is a descriptive comparison.`
     : '<strong>Comparison unavailable.</strong> There are no matched recession-contract prices in this window.';
+
+  const books = (poly.orderbookDepths || []).slice(0, 5);
+  const slips = books.map(book => book.slippage5kBuyBps).filter(Number.isFinite);
+  const bookDate = data.meta?.predictionMarketDate;
+  const liquidityDetails = [];
+  if (Number.isFinite(contract?.volume24h)) liquidityDetails.push(`${fmtUsd(contract.volume24h)} in 24h volume`);
+  if (Number.isFinite(contract?.spreadBps)) liquidityDetails.push(`a ${fmtNum(contract.spreadBps, 0, ' bp')} bid–ask spread`);
+  const contractLiquidity = liquidityDetails.length ? `The recession contract showed ${liquidityDetails.join(' and ')}.` : 'Recession-contract liquidity figures are unavailable.';
+  const sampleLiquidity = slips.length
+    ? ` In the separate sample of active macro orderbooks, complete $5K simulated buys showed ${Math.min(...slips).toFixed(1)}–${Math.max(...slips).toFixed(1)} bp of slippage (${slips.length} of ${books.length} books).`
+    : ' Complete $5K simulated buys are unavailable for the separate macro orderbook sample.';
+  const liquidityText = `Polymarket snapshot${bookDate ? ` (${bookDate})` : ''}. ${contractLiquidity}${sampleLiquidity}`;
 
   const risk = mc.riskMetrics || {};
   const tlt = opts.tlt || {};
@@ -79,15 +100,12 @@ function buildFlagshipRegimes(data) {
   const terminal = mc.fanChart?.at(-1);
   const center = terminal?.p50;
   const spot = s.dgs10;
-  const curve = s.spread10y3mBps;
   const direction = !Number.isFinite(center) || !Number.isFinite(spot) ? 'The model median is unavailable.'
     : Math.abs(center - spot) < 0.05 ? 'The simulated median is within 5 bp of the latest 10Y yield.'
     : `The simulated median is ${fmtNum(Math.abs(center - spot) * 100, 0, ' bp')} ${center > spot ? 'above' : 'below'} the latest 10Y yield.`;
-  const watch = (Number.isFinite(curve) && curve < 0)
-    ? 'Watch whether inversion deepens and the curve-based recession estimate rises.'
-    : 'Watch whether curve flattening coincides with a higher curve-based recession estimate.';
+  const watch = 'Monitoring thresholds: a 10Y–3M spread below 0 bp (about 27.3% at the inversion threshold in this daily model), or a recession contract price above 40% with more than $5K in 24h volume. Either is a reason to reassess recession pricing. Execution depth needs to be checked on that same contract.';
   const outlookText = `<strong>12-month watch.</strong> ${direction} The latest curve-model recession estimate is ${fmtPct(s.probitRecessionProb, 1)}. ${watch}`;
-  return { policyText, basisText, mcText, fundText, outlookText };
+  return { policyText, basisText, liquidityText, mcText, fundText, outlookText };
 }
 
 if (window.Chart) {

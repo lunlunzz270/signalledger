@@ -26,11 +26,13 @@
     <section class="study-hero">
       <div class="eyebrow">Featured research · FINTECH 534</div>
       <h1>Prediction Markets vs. Wall Street Implied Probabilities</h1>
-      <p>
-        Tracks live U.S. Treasury yield curve shifts alongside 120-day Polymarket CLOB price histories,
-        30-Day Fed Funds Futures (<code>ZQ=F</code>), and the NY Fed Estrella-Mishkin recession probit
-        to quantify cross-market basis Z-scores and policy divergence.
-      </p>
+      <p>Where do recession signals from the U.S. Treasury curve and Polymarket diverge? Compare their history, then examine how contract liquidity affects execution.</p>
+    </section>
+
+    <section class="finding" aria-labelledby="basis-heading">
+      <h2 class="eyebrow" id="basis-heading">Latest matched finding</h2>
+      <p id="basis-current" aria-live="polite">Loading the recession comparison…</p>
+      <p class="figure-note" id="basis-liquidity"></p>
     </section>
 
     <section class="kpi-grid">
@@ -94,7 +96,6 @@
       </div>
       <div class="chart-box"><canvas id="chart-cross-history" role="img" aria-label="Daily recession probability comparison"></canvas></div>
       <p class="panel-sub" id="history-coverage"></p>
-      <div class="callout amber" id="basis-current"></div>
       <p class="panel-sub">The model applies the <a href="https://www.newyorkfed.org/research/capital_markets/ycfaq.html">New York Fed yield-curve approach</a> to daily 10Y–3M spreads. The published model uses monthly averages. Polymarket contracts have a fixed settlement horizon and specific rules. The gap is descriptive.</p>
     </div>
 
@@ -185,15 +186,15 @@
         }
       });
 
-      const paired = ch.filter(row => Number.isFinite(row.basisPct));
       document.getElementById('history-coverage').textContent =
-        `${paired.length} matched observations out of ${ch.length} Treasury sessions. Last matched date: ${data.meta.lastPairedDate || 'unavailable'}. Gaps indicate missing contract prices.`;
+        'Gaps indicate sessions without a matched contract price.';
       document.getElementById('basis-current').innerHTML = regimes.basisText;
+      document.getElementById('basis-liquidity').textContent = regimes.liquidityText;
 
       document.getElementById('policy-insight').innerHTML = regimes.policyText;
       document.getElementById('basis-insight').textContent =
         poly.fedCutsEvent.buckets.length ? `${poly.fedCutsEvent.title} · settlement date ${poly.fedCutsEvent.endDate || 'unavailable'}. A monthly futures average and a calendar count measure different outcomes.` : 'No active rate-cut distribution is available.';
-      document.getElementById('footer-meta').textContent = `Treasury observations through ${data.meta.latestMarketDate} · Refreshed ${data.meta.generatedAtUtc}`;
+      document.getElementById('footer-meta').textContent = flagshipFooter(data.meta);
     }).catch(error => {
       document.getElementById('footer-meta').textContent = 'Data or chart unavailable.';
       console.error(error);

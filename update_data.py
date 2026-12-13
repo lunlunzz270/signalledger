@@ -98,7 +98,7 @@ def get_yahoo_session():
 
 
 def fetch_options_analytics(sess, crumb: str, symbol: str, r_free: float = 0.04) -> dict:
-    """Fetch Yahoo options chain, extract IV smile, 25D skew, and Breeden-Litzenberger PDF."""
+    """Fetch Yahoo options chain, extract the IV smile, moneyness-wing skew proxy, and Breeden-Litzenberger PDF."""
     url = f"https://query2.finance.yahoo.com/v7/finance/options/{symbol}?crumb={urllib.parse.quote(crumb)}"
     resp = sess.get(url, timeout=15)
     resp.raise_for_status()
@@ -160,7 +160,7 @@ def fetch_options_analytics(sess, crumb: str, symbol: str, r_free: float = 0.04)
                 "ivPct": round(otm_iv * 100.0, 2),
             })
 
-    # Approximate 90% vs 110% moneyness skew (25D proxy)
+    # Wing skew proxy: mean IV at 90–95% minus mean IV at 105–110% moneyness.
     put_wing = [x["ivPct"] for x in smile if 0.90 <= x["moneyness"] <= 0.95]
     call_wing = [x["ivPct"] for x in smile if 1.05 <= x["moneyness"] <= 1.10]
     atm_pts = [x["ivPct"] for x in smile if 0.985 <= x["moneyness"] <= 1.015]

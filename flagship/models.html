@@ -27,7 +27,7 @@
       <div class="eyebrow">Prediction Markets vs. Wall Street</div>
       <h1>Options Implied PDF (Breeden–Litzenberger) &amp; Vasicek Monte Carlo</h1>
       <p>
-        Extracts risk-neutral probability densities (&#8474;) and 25-Delta volatility skew from live
+        Extracts risk-neutral probability densities (&#8474;) and a wing volatility skew proxy (90–95% vs. 105–110% moneyness) from live
         <code>TLT</code> and <code>SPY</code> options chains, calibrates a 2,000-path Vasicek mean-reverting
         10Y yield simulation, and overlays Polymarket Treasury strike probabilities.
       </p>
@@ -35,12 +35,12 @@
 
     <section class="kpi-grid">
       <div class="kpi-card">
-        <div class="kpi-label">TLT ATM IV / Skew</div>
+        <div class="kpi-label">TLT ATM IV / Wing Skew Proxy</div>
         <div class="kpi-value" style="color: var(--blue);" id="md-tlt-iv">—</div>
         <div class="kpi-sub" id="md-tlt-exp">Treasury ETF options</div>
       </div>
       <div class="kpi-card">
-        <div class="kpi-label">SPY ATM IV / Skew</div>
+        <div class="kpi-label">SPY ATM IV / Wing Skew Proxy</div>
         <div class="kpi-value" style="color: var(--amber);" id="md-spy-iv">—</div>
         <div class="kpi-sub" id="md-spy-exp">Equity index options</div>
       </div>
@@ -106,7 +106,7 @@
     <section class="panel" id="barriers">
       <div class="panel-header">
         <div>
-          <h2>&#8474; vs. &#8473; 10Y Treasury Barrier Arbitrage Screener</h2>
+          <h2>10Y Treasury Barrier Probability &amp; Scenario Screener</h2>
           <p class="panel-sub">Compare a historical-measure barrier model with a user-adjusted pricing scenario and quoted market costs.</p>
         </div>
       </div>
@@ -220,9 +220,9 @@
       const rm = data.vasicekMc?.riskMetrics || {};
       const regimes = buildFlagshipRegimes(data);
 
-      document.getElementById('md-tlt-iv').textContent = `${fmtNum(tlt.atmIvPct, 1, '%')} / ${fmtNum(tlt.skew25dPct, 1, '%')}`;
+      document.getElementById('md-tlt-iv').textContent = `${fmtNum(tlt.atmIvPct, 1, '%')} / ${fmtNum(tlt.skew25dPct, 1, ' pp')}`;
       document.getElementById('md-tlt-exp').textContent = `Exp: ${tlt.expiration || '—'} · Chain ${tlt.asOf || '—'}${tlt.carriedForward ? ' (carried forward)' : ''}`;
-      document.getElementById('md-spy-iv').textContent = `${fmtNum(spy.atmIvPct, 1, '%')} / ${fmtNum(spy.skew25dPct, 1, '%')}`;
+      document.getElementById('md-spy-iv').textContent = `${fmtNum(spy.atmIvPct, 1, '%')} / ${fmtNum(spy.skew25dPct, 1, ' pp')}`;
       document.getElementById('md-spy-exp').textContent = `Exp: ${spy.expiration || '—'} · Chain ${spy.asOf || '—'}${spy.carriedForward ? ' (carried forward)' : ''}`;
       document.getElementById('md-vas-params').textContent = `${fmtNum(vp.theta, 2, '%')} / ${fmtNum(vp.kappa, 2)}`;
       document.getElementById('md-vas-hl').textContent = `Half-life: ${vp.halfLifeDays || '—'} trading days`;
@@ -315,7 +315,7 @@
       ['slider-rp', 'slider-cost', 'slider-horizon'].forEach(id => {
         document.getElementById(id).addEventListener('input', renderTreasuryTable);
       });
-      document.getElementById('footer-meta').textContent = `Treasury observations through ${data.meta.latestMarketDate} · Refreshed ${data.meta.generatedAtUtc}`;
+      document.getElementById('footer-meta').textContent = flagshipFooter(data.meta);
     }).catch(error => {
       document.getElementById('footer-meta').textContent = 'Data or chart unavailable.';
       console.error(error);

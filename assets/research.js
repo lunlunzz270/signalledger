@@ -166,7 +166,7 @@ function renderPreview(data) {
   const contract = data.polymarket?.recessionMarket;
   const latest = paired.at(-1);
   setText("preview-note", latest
-    ? `${paired.length} matched observations · latest pair ${latest.date} · ${contract?.title || "Polymarket recession contract"}${contract?.endDate ? ` (ends ${contract.endDate})` : ""}. The curve-based series estimates recession risk 12 months ahead.`
+    ? `On ${latest.date}, the 12M curve model was ${percent(latest.probitPct, 2)} and Polymarket was ${percent(latest.polyRecessionPct, 2)}. ${paired.length} matched observations.${contract?.endDate ? ` The contract deadline is ${contract.endDate}.` : ""}`
     : "No matched Polymarket prices are available for the current contract in this window.");
 }
 
@@ -221,7 +221,12 @@ function renderEventStudy(data) {
     ])));
   const q = recoveryText(quarter.recovery, "quarter-end");
   const m = recoveryText(month.recovery, "ordinary month-end");
-  setText("fade-insight", q && m ? `${q} ${m}` : "Individual recovery statistics are unavailable.");
+  const recoveryDays = quarter.recovery?.medianRecoveryDays;
+  const sameMedian = Number.isFinite(recoveryDays) && recoveryDays === month.recovery?.medianRecoveryDays;
+  const matchedRecovery = sameMedian
+    ? `${quarter.recovery.recoveredCount} of ${quarter.recovery.spikeCount} quarter-end spikes and ${month.recovery.recoveredCount} of ${month.recovery.spikeCount} ordinary month-end spikes recovered within five sessions. The median among recovered spikes was ${recoveryDays} trading ${recoveryDays === 1 ? "day" : "days"} in both groups.`
+    : `${q} ${m}`;
+  setText("fade-insight", q && m ? matchedRecovery : "Individual recovery statistics are unavailable.");
 }
 
 function setRows(container, rows) {
@@ -367,6 +372,10 @@ function renderRegression(data) {
 
 function renderMetalsLab(data) {
   const s = data.snapshot;
+  const r2 = s.rollingR2Latest;
+  setText("metals-model-fit", Number.isFinite(r2)
+    ? `In the latest 60-session fit, changes in 10Y TIPS explain ${percent(r2 * 100, 1)} of the variation in GLD daily returns. This fit statistic applies to GLD.`
+    : "The latest GLD model fit is unavailable.");
   bindSliders([["tips-shock", "bp"], ["be-shock", "bp"], ["gld-target", "%"], ["gdx-target", "%"]], (tips, breakeven, gldTarget, gdxTarget) => {
     const gld = Number.isFinite(s.rollingBetaLatest) ? s.rollingBetaLatest * tips / 10 : null;
     const gdx = Number.isFinite(s.rollingGdxBetaLatest) ? s.rollingGdxBetaLatest * tips / 10 : null;
