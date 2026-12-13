@@ -8,20 +8,20 @@ Generates modular JSON datasets in ./data/:
   - data/macro.json    : CPI, TIPS, precious metals + 60-day rolling OLS Beta/R^2 & Z-Score.
 """
 
-import csv
-import io
 import json
 import math
 import os
 import re
 import urllib.parse
-from datetime import datetime, timedelta, timezone
+from concurrent.futures import ThreadPoolExecutor
+from datetime import date, datetime, timedelta, timezone
 from zoneinfo import ZoneInfo
 from pathlib import Path
 
 import numpy as np
 import requests
 
+from fred_data import download_fred, fred_rows
 from publish_data import write_dataset
 
 BASE_DIR = os.path.dirname(os.path.abspath(__file__))
@@ -53,25 +53,21 @@ def percentile_rank(series: list[float], val: float | None) -> float | None:
     return round(float(np.mean(arr <= val) * 100.0), 1)
 
 
-def fetch_fred_series(series_id: str, limit: int = 365) -> list[dict]:
-    url = f"https://fred.stlouisfed.org/graph/fredgraph.csv?id={urllib.parse.quote(series_id)}"
-    resp = requests.get(url, headers=HEADERS, timeout=20)
-    resp.raise_for_status()
-    reader = csv.reader(io.StringIO(resp.text))
-    next(reader, None)
-    rows = []
-    for row in reader:
-        if len(row) < 2:
+def fetch_fred_group(series, limit=365):
+    start = (date.fromisoformat(AS_OF) - timedelta(days=1461)).isoformat()
+    grouped = {key: {} for key in series}
+    for row in fred_rows(download_fred(series.values(), start, AS_OF)):
+        day = row.get("observation_date") or row.get("DATE")
+        if not day or not start <= day <= AS_OF:
             continue
-        d, v = row[0].strip(), row[1].strip()
-        if not v or v == ".":
-            continue
-        try:
-            rows.append({"date": d, "value": round(float(v), 4)})
-        except ValueError:
-            continue
-    rows = [row for row in rows if row["date"] <= AS_OF]
-    return rows[-limit:] if limit else rows
+        for key, series_id in series.items():
+            value = safe_float(row.get(series_id))
+            if value is not None and math.isfinite(value):
+                grouped[key][day] = value
+    return {
+        key: [{"date": day, "value": value} for day, value in sorted(values.items())[-limit:]]
+        for key, values in grouped.items()
+    }
 
 
 def fetch_yahoo_history(symbol: str, range_str: str = "1y", interval: str = "1d") -> list[dict]:
@@ -416,13 +412,26 @@ def main():
         "vix": "VIXCLS",
         "cpi": "CPIAUCSL",
     }
-    fred = {}
-    for k, sid in fred_ids.items():
-        try:
-            fred[k] = fetch_fred_series(sid, limit=365)
-        except Exception as exc:
-            print(f"[warn] FRED {sid}: {exc}")
-            fred[k] = []
+    groups = [
+        ("sofr", "iorb", "effr", "onrrp"),
+        ("dgs3mo", "dgs2", "dgs5", "dgs10", "dgs30"),
+        ("t10yie", "tips10", "hy_oas", "vix", "cpi"),
+    ]
+    fred = {key: [] for key in fred_ids}
+    with ThreadPoolExecutor(max_workers=len(groups)) as executor:
+        requests_by_group = {
+            keys: executor.submit(fetch_fred_group, {key: fred_ids[key] for key in keys})
+            for keys in groups
+        }
+        for keys, future in requests_by_group.items():
+            try:
+                result = future.result()
+                fred.update(result)
+                print("[data] FRED:", ", ".join(f"{key}={len(values)}" for key, values in result.items()))
+            except Exception as exc:
+                print(f"[warn] FRED batch {', '.join(keys)}: {exc}")
+    if not all(fred[key] for key in groups[1]):
+        raise RuntimeError("A required Treasury series is unavailable; retaining the previous study data.")
 
     # --- 2. Fetch Yahoo histories ---
     yf_syms = {
@@ -658,8 +667,6 @@ def main():
     zq_implied_rate = round(100.0 - zq_now, 4) if zq_now is not None else None
     ff_move_bps = round((zq_implied_rate - effr_now) * 100, 1) if (zq_implied_rate and effr_now) else None
 
-    if not all(fred[tenor] for tenor in ("dgs3mo", "dgs2", "dgs5", "dgs10", "dgs30")):
-        raise RuntimeError("A required Treasury series is unavailable; retaining the previous study data.")
     spread_2s10s = round((dgs10_now - dgs2_now) * 100, 1) if (dgs10_now and dgs2_now) else None
     spread_10y3m = round(dgs10_now - dgs3mo_now, 4) if (dgs10_now is not None and dgs3mo_now is not None) else None
     probit_rec = round(norm_cdf(-0.6045 - 0.7374 * spread_10y3m), 4) if spread_10y3m is not None else None

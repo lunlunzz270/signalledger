@@ -1,14 +1,10 @@
 """Refresh the funding dashboard and calendar event study from FRED."""
 import argparse
-import csv
-import io
 from datetime import date, datetime, timedelta, timezone
 from pathlib import Path
 from statistics import median, quantiles
-from urllib.parse import urlencode
-from urllib.request import urlopen
-from zipfile import ZipFile, is_zipfile
 
+from fred_data import download_fred, fred_rows
 from publish_data import write_dataset
 
 START_DATE = "2021-07-28"
@@ -18,19 +14,11 @@ OUTPUT = Path(__file__).resolve().parent / "data" / "sofr.json"
 
 
 def read_observations(payload, as_of):
-    # FRED groups series of different frequencies into separate CSV files.
-    archive = io.BytesIO(payload)
-    if is_zipfile(archive):
-        with ZipFile(archive) as files:
-            tables = [files.read(name) for name in files.namelist() if name.endswith(".csv")]
-    else:
-        tables = [payload]
     by_date = {}
-    for table in tables:
-        for row in csv.DictReader(io.StringIO(table.decode("utf-8-sig"))):
-            day = row.get("observation_date") or row.get("DATE")
-            if day and START_DATE <= day <= as_of.isoformat():
-                by_date.setdefault(day, {}).update(row)
+    for row in fred_rows(payload):
+        day = row.get("observation_date") or row.get("DATE")
+        if day and START_DATE <= day <= as_of.isoformat():
+            by_date.setdefault(day, {}).update(row)
 
     observations = []
     for day, row in sorted(by_date.items()):
@@ -148,9 +136,7 @@ def main():
     if args.csv:
         payload = args.csv.read_bytes()
     else:
-        query = urlencode({"id": ",".join(SERIES), "cosd": START_DATE, "coed": args.as_of.isoformat()})
-        with urlopen(f"https://fred.stlouisfed.org/graph/fredgraph.csv?{query}", timeout=30) as response:
-            payload = response.read()
+        payload = download_fred(SERIES, START_DATE, args.as_of.isoformat())
 
     dataset = build_dataset(payload, args.as_of)
     write_dataset(OUTPUT, dataset)

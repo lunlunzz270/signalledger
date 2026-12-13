@@ -35,11 +35,11 @@ jobs:
       - name: Refresh funding data
         id: sofr
         continue-on-error: true
-        run: python3 update_sofr.py
+        run: python3 -u update_sofr.py
       - name: Refresh flagship and metals data
         id: market
         continue-on-error: true
-        run: python3 update_data.py
+        run: python3 -u update_data.py
       - name: Check refresh results
         env:
           SOFR_OUTCOME: ${{ steps.sofr.outcome }}
