@@ -1,0 +1,228 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>03 · Orderbook &amp; Events — Prediction Markets vs. Wall Street</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=JetBrains+Mono:wght@400;500;600;700&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="../assets/style.css" />
+  <script src="../assets/vendor/chart-4.4.3.umd.js"></script>
+</head>
+<body>
+  <div class="top-accent"></div>
+  <nav class="navbar" aria-label="Flagship research pages">
+    <div class="nav-inner">
+      <a class="brand" href="../index.html">← SignalLedger</a>
+      <div class="nav-links">
+        <a href="./index.html">01 · Term Structure &amp; Basis</a>
+        <a href="./models.html">02 · Options PDF &amp; Monte Carlo</a>
+        <a href="./microstructure.html" class="active" aria-current="page">03 · Orderbook &amp; Events</a>
+        <a href="./hedging.html">04 · Scorecard &amp; Hedging Lab</a>
+      </div>
+    </div>
+  </nav>
+
+  <main class="container">
+    <section class="hero">
+      <div class="kicker">Flagship Study · Page 3 of 4 · CLOB Depth, Slippage &amp; Event Study</div>
+      <h1>Orderbook Microstructure &amp; Macro Event Price Discovery</h1>
+      <p>
+        Queries live multi-level CLOB orderbooks (<code>/book</code>) to measure effective slippage for
+        <strong>$5K / $25K / $100K</strong> market orders, and evaluates how Polymarket probabilities
+        react around major 2-year Treasury shock days (FOMC / CPI / NFP windows).
+      </p>
+    </section>
+
+    <section class="kpi-grid">
+      <div class="kpi-card">
+        <div class="kpi-label">Median Macro Spread</div>
+        <div class="kpi-value" style="color: var(--blue);" id="ms-med-spread">—</div>
+        <div class="kpi-sub">Top 20 macro contracts</div>
+      </div>
+      <div class="kpi-card">
+        <div class="kpi-label">Tightest Spread</div>
+        <div class="kpi-value" style="color: var(--emerald);" id="ms-min-spread">—</div>
+        <div class="kpi-sub">Best bid-ask friction</div>
+      </div>
+      <div class="kpi-card">
+        <div class="kpi-label">Total 24h Macro Vol</div>
+        <div class="kpi-value" id="ms-tot-vol">—</div>
+        <div class="kpi-sub">Top 20 active contracts</div>
+      </div>
+      <div class="kpi-card">
+        <div class="kpi-label">Event Shock Windows</div>
+        <div class="kpi-value" style="color: var(--amber);" id="ms-evt-cnt">—</div>
+        <div class="kpi-sub">Largest |&#916;DGS2| days (120d)</div>
+      </div>
+    </section>
+
+    <div class="grid-2">
+      <div class="panel">
+        <div class="panel-header">
+          <div>
+            <h3>Bid-Ask Spread (bps) vs. 24h Volume ($)</h3>
+            <p class="panel-sub">Liquidity concentration across active macro contracts</p>
+          </div>
+          <span class="badge badge-blue">Microstructure</span>
+        </div>
+        <div class="chart-box"><canvas id="chart-microstructure"></canvas></div>
+      </div>
+
+      <div class="panel">
+        <div class="panel-header">
+          <div>
+            <h3>Macro Event Study: 2Y Yield Shock vs. Polymarket Reaction</h3>
+            <p class="panel-sub">Top 6 largest |&#916;DGS2| days in trailing 120d vs. 2-day Polymarket recession shift</p>
+          </div>
+          <span class="badge badge-amber">Event Study</span>
+        </div>
+        <div class="chart-box"><canvas id="chart-event-study"></canvas></div>
+      </div>
+    </div>
+
+    <!-- Deep CLOB Orderbook Slippage & Depth Table -->
+    <section class="panel">
+      <div class="panel-header">
+        <div>
+          <h3>Live CLOB Orderbook Depth &amp; Market Impact (Top 5 Macro Contracts)</h3>
+          <p class="panel-sub">Effective buy-side slippage computed directly from multi-level ask queues</p>
+        </div>
+        <span class="badge badge-emerald">CLOB /book</span>
+      </div>
+      <div class="control-item">
+        <label for="depth-size">Highlight purchase size</label>
+        <select id="depth-size"><option value="5">$5,000</option><option value="25">$25,000</option><option value="100">$100,000</option></select>
+      </div>
+      <p class="panel-sub" id="depth-insight" aria-live="polite"></p>
+      <div class="table-wrap">
+        <table>
+          <thead>
+            <tr>
+              <th>Contract</th>
+              <th class="mono">Mid</th>
+              <th class="mono">Spread</th>
+              <th class="mono">Bid Depth (&le;100bps)</th>
+              <th class="mono">Ask Depth (&le;100bps)</th>
+              <th class="mono">$5K Slip</th>
+              <th class="mono">$25K Slip</th>
+              <th class="mono">$100K Slip</th>
+            </tr>
+          </thead>
+          <tbody id="clob-depth-body"></tbody>
+        </table>
+      </div>
+      <div class="callout" id="micro-dynamic-note" style="margin-top: 1.15rem;">Computing live orderbook liquidity diagnostic...</div>
+    </section>
+
+    <div style="display: flex; justify-content: space-between; margin-top: 0.5rem;">
+      <a href="./models.html" class="btn btn-outline">← 02 · Options PDF &amp; Monte Carlo</a>
+      <a href="./hedging.html" class="btn btn-primary">Next: 04 · Scorecard &amp; Hedging Lab →</a>
+    </div>
+  </main>
+
+  <footer class="footer">
+    <span>Prediction Markets vs. Wall Street · Orderbook &amp; Events</span>
+    <span id="footer-meta">Loading data…</span>
+  </footer>
+
+  <script src="../assets/app.js"></script>
+  <script>
+    loadJson('../data/flagship.json').then(data => {
+      const micro = data.polymarket.microstructureTop || [];
+      const depths = data.polymarket.orderbookDepths || [];
+      const events = data.eventStudy || [];
+
+      if (micro.length) {
+        const spreads = micro.map(m => m.spreadBps).sort((a, b) => a - b);
+        const med = spreads[Math.floor(spreads.length / 2)];
+        const minSp = spreads[0];
+        const totVol = micro.reduce((acc, m) => acc + m.volume24h, 0);
+        const tightCount = spreads.filter(sp => sp <= 25).length;
+
+        document.getElementById('ms-med-spread').textContent = med.toFixed(0) + ' bps';
+        document.getElementById('ms-min-spread').textContent = minSp.toFixed(0) + ' bps';
+        document.getElementById('ms-tot-vol').textContent = fmtUsd(totVol);
+        document.getElementById('ms-evt-cnt').textContent = events.length + ' shocks';
+        document.getElementById('micro-dynamic-note').innerHTML =
+          `<strong>Live Liquidity Diagnostic:</strong> Across top ${micro.length} active macro contracts (24h volume: <strong>${fmtUsd(totVol)}</strong>), <strong>${tightCount}</strong> contracts trade at tight spreads (&le; 25 bps), with median spread <strong>${med.toFixed(0)} bps</strong>. In the CLOB depth table above, <code>Insuff.</code> marks snapshots without sufficient visible asks for the entire requested notional.`;
+      }
+
+      new Chart(document.getElementById('chart-microstructure'), {
+        type: 'scatter',
+        data: {
+          datasets: [{
+            label: 'Active Macro Contracts',
+            data: micro.map(m => ({ x: Math.max(100, m.volume24h), y: m.spreadBps, name: m.name })),
+            backgroundColor: 'rgba(37, 99, 235, 0.72)',
+            borderColor: '#1D4ED8',
+            pointRadius: 6,
+            pointHoverRadius: 8
+          }]
+        },
+        options: {
+          responsive: true, maintainAspectRatio: false,
+          plugins: { tooltip: { callbacks: { label: ctx => `${ctx.raw.name}: Vol ${fmtUsd(ctx.raw.x)}, Spread ${ctx.raw.y} bps` } } },
+          scales: {
+            x: { type: 'logarithmic', title: { display: true, text: '24h Volume (USD, Log Scale)' } },
+            y: { beginAtZero: true, title: { display: true, text: 'Bid-Ask Spread (bps)' } }
+          }
+        }
+      });
+
+      new Chart(document.getElementById('chart-event-study'), {
+        type: 'bar',
+        data: {
+          labels: events.map(e => e.date),
+          datasets: [
+            { label: '2Y Yield Shock (bps)', data: events.map(e => e.dgs2MoveBps), backgroundColor: '#D97706', borderRadius: 4, yAxisID: 'y' },
+            { label: 'Polymarket Recession Δ (pp)', data: events.map(e => e.polyRecMovePct), backgroundColor: '#2563EB', borderRadius: 4, yAxisID: 'y1' }
+          ]
+        },
+        options: {
+          responsive: true, maintainAspectRatio: false,
+          scales: {
+            y: { position: 'left', title: { display: true, text: 'Δ 2Y Yield (bps)' } },
+            y1: { position: 'right', grid: { drawOnChartArea: false }, title: { display: true, text: 'Δ Poly Prob (pp)' } }
+          }
+        }
+      });
+
+      const tbody = document.getElementById('clob-depth-body');
+      function showDepth() {
+        const size = document.getElementById('depth-size').value;
+        const quotes = depths.map(book => book[`slippage${size}kBuyBps`]).filter(Number.isFinite);
+        const mean = quotes.length ? quotes.reduce((sum, value) => sum + value, 0) / quotes.length : null;
+        document.getElementById('depth-insight').textContent =
+          `${quotes.length} of ${depths.length} books support a $${size}K simulated purchase. Average slippage among complete fills: ${fmtNum(mean, 1, ' bp')}. Depth snapshot: ${data.meta.predictionMarketDate || 'unavailable'}.`;
+        tbody.querySelectorAll('[data-size]').forEach(cell => cell.classList.toggle('depth-selected', cell.dataset.size === size));
+      }
+      depths.forEach(ob => {
+        const fmtSlip = v => v !== null && v !== undefined ? `${v.toFixed(1)} bps` : '<span style="color:var(--rose)">Insuff.</span>';
+        const tr = document.createElement('tr');
+        tr.innerHTML = `
+          <td class="contract-name"></td>
+          <td class="mono">${fmtPct(ob.mid, 1)}</td>
+          <td class="mono">${ob.spreadBps.toFixed(0)} bps</td>
+          <td class="mono">${fmtUsd(ob.bidDepth100bps)}</td>
+          <td class="mono">${fmtUsd(ob.askDepth100bps)}</td>
+          <td class="mono" data-size="5">${fmtSlip(ob.slippage5kBuyBps)}</td>
+          <td class="mono" data-size="25">${fmtSlip(ob.slippage25kBuyBps)}</td>
+          <td class="mono" data-size="100">${fmtSlip(ob.slippage100kBuyBps)}</td>
+        `;
+        tr.querySelector('.contract-name').textContent = ob.label;
+        tbody.appendChild(tr);
+      });
+
+      document.getElementById('depth-size').addEventListener('change', showDepth);
+      showDepth();
+
+      document.getElementById('footer-meta').textContent = `Treasury observations through ${data.meta.latestMarketDate} · Refreshed ${data.meta.generatedAtUtc}`;
+    }).catch(error => {
+      document.getElementById('footer-meta').textContent = 'Data or chart unavailable.';
+      console.error(error);
+    });
+  </script>
+</body>
+</html>

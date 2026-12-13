@@ -1,0 +1,211 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>04 · Scorecard &amp; Hedging Lab — Prediction Markets vs. Wall Street</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=JetBrains+Mono:wght@400;500;600;700&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="../assets/style.css" />
+  <script src="../assets/vendor/chart-4.4.3.umd.js"></script>
+</head>
+<body>
+  <div class="top-accent"></div>
+  <nav class="navbar" aria-label="Flagship research pages">
+    <div class="nav-inner">
+      <a class="brand" href="../index.html">← SignalLedger</a>
+      <div class="nav-links">
+        <a href="./index.html">01 · Term Structure &amp; Basis</a>
+        <a href="./models.html">02 · Options PDF &amp; Monte Carlo</a>
+        <a href="./microstructure.html">03 · Orderbook &amp; Events</a>
+        <a href="./hedging.html" class="active" aria-current="page">04 · Scorecard &amp; Hedging Lab</a>
+      </div>
+    </div>
+  </nav>
+
+  <main class="container">
+    <section class="hero">
+      <div class="kicker">Flagship Study · Page 4 of 4 · Macro Regime &amp; Portfolio Hedging</div>
+      <h1>12M Macro Regime Scorecard &amp; DV01 / Kelly Hedging Lab</h1>
+      <p>
+        Synthesizes five live quantitative dimensions into a dynamic 2026–2027 Macro Regime Scorecard,
+        paired with an interactive DV01 duration stress-tester and binary Kelly sizing calculator for
+        cross-market positioning.
+      </p>
+    </section>
+
+    <div class="grid-2">
+      <div class="panel">
+        <div class="panel-header">
+          <div>
+            <h3>5-Dimensional Macro Regime Scorecard (0–100)</h3>
+            <p class="panel-sub">Higher scores indicate healthier alignment, growth, liquidity, and credit</p>
+          </div>
+          <span class="badge badge-emerald">Regime Radar</span>
+        </div>
+        <div class="chart-box"><canvas id="chart-scorecard"></canvas></div>
+      </div>
+
+      <div class="panel">
+        <div class="panel-header">
+          <div>
+            <h3 id="outlook">Dynamic 12-Month Economic Synthesis</h3>
+            <p class="panel-sub">Auto-generated from live thresholds (zero static commentary)</p>
+          </div>
+          <span class="badge badge-blue">Live Regimes</span>
+        </div>
+        <div id="outlook-synthesis" style="display: grid; gap: 0.75rem; font-size: 0.88rem;"></div>
+      </div>
+    </div>
+
+    <!-- Interactive Hedging & Kelly Sizing Lab -->
+    <section class="panel">
+      <div class="panel-header">
+        <div>
+          <h3>Portfolio DV01 Stress Test &amp; Half-Kelly Calculator</h3>
+          <p class="panel-sub">Quantify bond portfolio rate risk across Vasicek P10–P90 scenarios and size event hedges</p>
+        </div>
+        <span class="badge badge-amber">Hedging Lab</span>
+      </div>
+
+      <div class="control-grid">
+        <div class="control-item">
+          <label for="sl-port"><span>Bond Portfolio Value ($M)</span><span id="hl-val">$10.0M</span></label>
+          <input type="range" id="sl-port" min="1" max="50" step="1" value="10" />
+        </div>
+        <div class="control-item">
+          <label for="sl-dur"><span>Effective Duration (Years)</span><span id="hl-dur">7.5 yrs</span></label>
+          <input type="range" id="sl-dur" min="1" max="20" step="0.5" value="7.5" />
+        </div>
+        <div class="control-item">
+          <label for="sl-edge"><span>Event Contract Belief p* vs. Price q</span><span id="hl-belief">—</span></label>
+          <input type="range" id="sl-edge" min="-25" max="25" step="1" value="10" />
+        </div>
+        <div class="control-item">
+          <label for="sl-price">Event contract price (%)</label>
+          <input id="sl-price" type="range" min="1" max="99" step="1" value="25" />
+        </div>
+      </div>
+
+      <p class="panel-sub">The portfolio stress test uses a parallel yield shift and first-order duration. Half-Kelly uses an assumed event probability and market price for a binary payoff.</p>
+      <section class="kpi-grid" style="margin-bottom: 1rem;">
+        <div class="kpi-card">
+          <div class="kpi-label">Portfolio DV01</div>
+          <div class="kpi-value" id="res-dv01">—</div>
+          <div class="kpi-sub">Absolute duration exposure per 1 bp</div>
+        </div>
+        <div class="kpi-card">
+          <div class="kpi-label">Vasicek P90 Shock PnL</div>
+          <div class="kpi-value" style="color: var(--rose);" id="res-p90">—</div>
+          <div class="kpi-sub" id="res-p90-sub">Upper rate tail</div>
+        </div>
+        <div class="kpi-card">
+          <div class="kpi-label">Vasicek P10 Rally PnL</div>
+          <div class="kpi-value" style="color: var(--emerald);" id="res-p10">—</div>
+          <div class="kpi-sub" id="res-p10-sub">Lower rate tail</div>
+        </div>
+        <div class="kpi-card">
+          <div class="kpi-label">Half-Kelly Event Allocation</div>
+          <div class="kpi-value" style="color: var(--blue);" id="res-kelly">—</div>
+          <div class="kpi-sub">Optimal fraction for binary edge</div>
+        </div>
+      </section>
+    </section>
+
+    <div style="display: flex; justify-content: flex-start; margin-top: 0.5rem;">
+      <a href="./microstructure.html" class="btn btn-outline">← 03 · Orderbook &amp; Events</a>
+    </div>
+  </main>
+
+  <footer class="footer">
+    <span>Prediction Markets vs. Wall Street · Scorecard &amp; Hedging Lab</span>
+    <span id="footer-meta">Loading data…</span>
+  </footer>
+
+  <script src="../assets/app.js"></script>
+  <script>
+    let globalData = null;
+
+    function updateHedgingLab() {
+      if (!globalData) return;
+      const portM = parseFloat(document.getElementById('sl-port').value);
+      const dur = parseFloat(document.getElementById('sl-dur').value);
+      const edgePp = parseFloat(document.getElementById('sl-edge').value);
+
+      document.getElementById('hl-val').textContent = `$${portM.toFixed(1)}M`;
+      document.getElementById('hl-dur').textContent = `${dur.toFixed(1)} yrs`;
+      const q = Number(document.getElementById('sl-price').value) / 100;
+      const pStar = Math.max(0, Math.min(1, q + edgePp / 100.0));
+      document.getElementById('hl-belief').textContent = `${(pStar * 100).toFixed(0)}% vs ${(q * 100).toFixed(0)}%`;
+
+      const dv01 = portM * 1e6 * dur * 0.0001;
+      document.getElementById('res-dv01').textContent = '$' + Math.round(dv01).toLocaleString();
+
+      const fan = globalData.vasicekMc?.fanChart || [];
+      const spot = globalData.snapshot.dgs10;
+      const m12 = fan.at(-1);
+      const p90 = m12?.p90;
+      const p10 = m12?.p10;
+      const dy90Bps = (Number.isFinite(p90) && Number.isFinite(spot) ? p90 - spot : NaN) * 100;
+      const dy10Bps = (Number.isFinite(p10) && Number.isFinite(spot) ? p10 - spot : NaN) * 100;
+
+      const pnl90 = -dv01 * dy90Bps;
+      const pnl10 = -dv01 * dy10Bps;
+      document.getElementById('res-p90').textContent = Number.isFinite(pnl90) ? (pnl90 >= 0 ? '+$' : '-$') + Math.round(Math.abs(pnl90)).toLocaleString() : '—';
+      document.getElementById('res-p90-sub').textContent = `P90 yield ${fmtNum(p90, 2, '%')} · shock ${fmtNum(dy90Bps, 0, ' bp')}`;
+      document.getElementById('res-p10').textContent = Number.isFinite(pnl10) ? (pnl10 >= 0 ? '+$' : '-$') + Math.round(Math.abs(pnl10)).toLocaleString() : '—';
+      document.getElementById('res-p10-sub').textContent = `P10 yield ${fmtNum(p10, 2, '%')} · shock ${fmtNum(dy10Bps, 0, ' bp')}`;
+
+      // Binary contract Kelly fraction: f* = (p* - q) / (1 - q), half-Kelly = 0.5 * f*
+      const halfKelly = Math.max(0, 0.5 * ((pStar - q) / (1.0 - q)));
+      document.getElementById('res-kelly').textContent = (halfKelly * 100).toFixed(1) + '%';
+    }
+
+    loadJson('../data/flagship.json').then(data => {
+      globalData = data;
+      const sc = data.scorecard || {};
+      const regimes = buildFlagshipRegimes(data);
+
+      new Chart(document.getElementById('chart-scorecard'), {
+        type: 'radar',
+        data: {
+          labels: ['Futures vs. EFFR', 'Macro Growth', 'Funding Liquidity', 'Credit Appetite', 'Inflation Anchor'],
+          datasets: [{
+            label: 'Current Regime Score',
+            data: [sc.policyAlignment, sc.macroGrowth, sc.fundingLiquidity, sc.creditAppetite, sc.inflationAnchor],
+            borderColor: '#2563EB',
+            backgroundColor: 'rgba(37, 99, 235, 0.16)',
+            pointBackgroundColor: '#2563EB',
+            pointRadius: 4
+          }]
+        },
+        options: {
+          responsive: true, maintainAspectRatio: false,
+          scales: { r: { min: 0, max: 100, ticks: { stepSize: 20 } } },
+          plugins: { legend: { display: false } }
+        }
+      });
+
+      document.getElementById('outlook-synthesis').innerHTML = `
+        <div class="callout">${regimes.policyText}</div>
+        <div class="callout amber">${regimes.basisText}</div>
+        <div class="callout">${regimes.fundText}</div>
+        <div class="callout amber">${regimes.mcText}</div>
+        <div class="callout">${regimes.outlookText}</div>
+      `;
+
+      const marketPrice = data.polymarket.recessionMarket?.prob;
+      if (Number.isFinite(marketPrice)) document.getElementById('sl-price').value = Math.min(99, Math.max(1, Math.round(marketPrice * 100)));
+      updateHedgingLab();
+      ['sl-port', 'sl-dur', 'sl-edge', 'sl-price'].forEach(id => {
+        document.getElementById(id).addEventListener('input', updateHedgingLab);
+      });
+      document.getElementById('footer-meta').textContent = `Treasury observations through ${data.meta.latestMarketDate} · Refreshed ${data.meta.generatedAtUtc}`;
+    }).catch(error => {
+      document.getElementById('footer-meta').textContent = 'Data or chart unavailable.';
+      console.error(error);
+    });
+  </script>
+</body>
+</html>

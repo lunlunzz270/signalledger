@@ -1,0 +1,76 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Quarter-end fade study | SignalLedger</title>
+  <link rel="stylesheet" href="../assets/research.css">
+  <script src="../assets/app.js" defer></script>
+  <script src="../assets/research.js" defer data-source="../data/sofr.json"></script>
+</head>
+<body>
+  <a class="skip-link" href="#main">Skip to content</a>
+  <header class="site-header study-header">
+    <div class="shell header-inner">
+      <a class="wordmark" href="../index.html">← SignalLedger</a>
+      <nav class="study-nav" aria-label="SOFR Desk pages">
+        <a href="./index.html">01 · Corridor &amp; Latest</a>
+        <a href="./events.html" aria-current="page">02 · Quarter-End Fade Study</a>
+        <a href="./simulator.html">03 · Stress Lab &amp; Method</a>
+      </nav>
+    </div>
+  </header>
+  <main class="shell" id="main">
+    <section class="study-intro" aria-labelledby="study-heading">
+      <p class="eyebrow">SOFR Desk <span aria-hidden="true">/</span> Zilun Chen</p>
+      <h1 id="study-heading">Quarter-end fade study</h1>
+      <p>Compare quarter-end with ordinary month-end and measure recovery across individual funding spikes.</p>
+    </section>
+    <section class="finding" aria-labelledby="finding-heading">
+      <h2 class="eyebrow" id="finding-heading">What the data shows</h2>
+      <p id="finding" aria-live="polite">Loading the funding study…</p>
+    </section>
+
+    <section class="study-section" aria-labelledby="event-heading">
+      <div class="section-heading">
+        <h2 class="section-title" id="event-heading">Around quarter-end</h2>
+        <span class="data-stamp" id="event-sample"></span>
+      </div>
+      <p id="event-description">Day 0 is the last trading session of the month. The shaded band covers the middle half of quarter-end observations.</p>
+      <figure class="chart-frame">
+        <figcaption>SOFR minus IORB (basis points)</figcaption>
+        <div class="chart">
+          <canvas id="event-chart" role="img" aria-label="Median SOFR minus IORB around quarter-end and ordinary month-end"></canvas>
+        </div>
+        <div id="event-legend" class="legend"><span>Quarter-end</span><span class="comparison">Ordinary month-end</span><span class="band">Quarter-end interquartile range</span></div>
+        <details id="event-table" class="chart-table" hidden>
+          <summary>View event study values</summary>
+          <table>
+            <thead><tr><th scope="col">Session</th><th scope="col">Quarter-end</th><th scope="col">Ordinary month-end</th></tr></thead>
+            <tbody></tbody>
+          </table>
+        </details>
+      </figure>
+    </section>
+
+    <section class="study-section" aria-labelledby="fade-heading">
+      <h2 class="section-title" id="fade-heading">How quickly do individual spikes fade?</h2>
+      <p id="fade-insight" aria-live="polite"></p>
+      <div class="data-table"><table id="period-table">
+        <thead><tr><th scope="col">Period and group</th><th scope="col">Spikes / events</th><th scope="col">Recovered in 5 days</th><th scope="col">Median days (recovered)</th><th scope="col">Median day +5 fade</th></tr></thead><tbody></tbody>
+      </table></div>
+      <details class="chart-table">
+        <summary>View individual events</summary>
+        <div class="data-table"><table id="fade-table">
+          <thead><tr><th scope="col">Date and group</th><th scope="col">Baseline</th><th scope="col">Day 0 change</th><th scope="col">Day +5 fade</th><th scope="col">Recovery</th></tr></thead><tbody></tbody>
+        </table></div>
+      </details>
+      <p class="figure-note">A spike is at least 1 bp over the median of days −5 to −1. Recovery is the first session that retraces at least 75% of the spike. Unrecovered events are censored at day +5. Day +5 fade can exceed 100% if the spread overshoots the baseline.</p>
+    </section>
+  </main>
+  <footer class="shell site-footer">
+    <a href="../index.html">← Research portfolio</a>
+    <span id="refresh-stamp">Loading data…</span>
+  </footer>
+</body>
+</html>

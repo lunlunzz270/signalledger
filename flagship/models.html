@@ -1,0 +1,332 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>02 · Options PDF &amp; Monte Carlo — Prediction Markets vs. Wall Street</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=JetBrains+Mono:wght@400;500;600;700&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="../assets/style.css" />
+  <script src="../assets/vendor/chart-4.4.3.umd.js"></script>
+</head>
+<body>
+  <div class="top-accent"></div>
+  <nav class="navbar" aria-label="Flagship research pages">
+    <div class="nav-inner">
+      <a class="brand" href="../index.html">← SignalLedger</a>
+      <div class="nav-links">
+        <a href="./index.html">01 · Term Structure &amp; Basis</a>
+        <a href="./models.html" class="active" aria-current="page">02 · Options PDF &amp; Monte Carlo</a>
+        <a href="./microstructure.html">03 · Orderbook &amp; Events</a>
+        <a href="./hedging.html">04 · Scorecard &amp; Hedging Lab</a>
+      </div>
+    </div>
+  </nav>
+
+  <main class="container">
+    <section class="hero">
+      <div class="kicker">Flagship Study · Page 2 of 4 · Options Implied Density &amp; Stochastic Rates</div>
+      <h1>Options Implied PDF (Breeden–Litzenberger) &amp; Vasicek Monte Carlo</h1>
+      <p>
+        Extracts risk-neutral probability densities (&#8474;) and 25-Delta volatility skew from live
+        <code>TLT</code> and <code>SPY</code> options chains, calibrates a 2,000-path Vasicek mean-reverting
+        10Y yield simulation, and overlays Polymarket Treasury strike probabilities.
+      </p>
+    </section>
+
+    <section class="kpi-grid">
+      <div class="kpi-card">
+        <div class="kpi-label">TLT ATM IV / Skew</div>
+        <div class="kpi-value" style="color: var(--blue);" id="md-tlt-iv">—</div>
+        <div class="kpi-sub" id="md-tlt-exp">Treasury ETF options</div>
+      </div>
+      <div class="kpi-card">
+        <div class="kpi-label">SPY ATM IV / Skew</div>
+        <div class="kpi-value" style="color: var(--amber);" id="md-spy-iv">—</div>
+        <div class="kpi-sub" id="md-spy-exp">Equity index options</div>
+      </div>
+      <div class="kpi-card">
+        <div class="kpi-label">Vasicek θ / κ</div>
+        <div class="kpi-value" id="md-vas-params">—</div>
+        <div class="kpi-sub" id="md-vas-hl">Mean-reversion speed</div>
+      </div>
+      <div class="kpi-card">
+        <div class="kpi-label">12M 10Y P05–P95 Range</div>
+        <div class="kpi-value" id="md-vas-range">—</div>
+        <div class="kpi-sub" id="md-vas-cvar">CVaR95 upper tail</div>
+      </div>
+    </section>
+
+    <div class="grid-2">
+      <div class="panel">
+        <div class="panel-header">
+          <div>
+            <h3>TLT &amp; SPY Option Volatility Smiles</h3>
+            <p class="panel-sub">OTM implied volatility across moneyness (Strike / Spot)</p>
+          </div>
+          <span class="badge badge-blue">Options IV</span>
+        </div>
+        <div class="chart-box"><canvas id="chart-iv-smile"></canvas></div>
+      </div>
+
+      <div class="panel">
+        <div class="panel-header">
+          <div>
+            <h3>Breeden–Litzenberger Implied Distribution</h3>
+            <p class="panel-sub">Approximate risk-neutral return mass within the displayed strikes, derived from call-price curvature</p>
+          </div>
+          <span class="badge badge-amber">Implied PDF</span>
+        </div>
+        <div class="chart-box"><canvas id="chart-bl-pdf"></canvas></div>
+      </div>
+    </div>
+
+    <div class="grid-2">
+      <div class="panel">
+        <div class="panel-header">
+          <div>
+            <h3>Vasicek 12M 10Y Yield Fan Chart (2,000 Paths)</h3>
+            <p class="panel-sub">P10 / P25 / Median (P50) / P75 / P90 forward yield paths</p>
+          </div>
+          <span class="badge badge-emerald">Monte Carlo</span>
+        </div>
+        <div class="chart-box"><canvas id="chart-vasicek-fan"></canvas></div>
+      </div>
+
+      <div class="panel">
+        <div class="panel-header">
+          <div>
+            <h3>12M Terminal 10Y Yield Density</h3>
+            <p class="panel-sub">Frequency distribution of simulated 10Y yields at month 12</p>
+          </div>
+          <span class="badge badge-slate">Tail Risk</span>
+        </div>
+        <div class="chart-box"><canvas id="chart-vasicek-hist"></canvas></div>
+      </div>
+    </div>
+
+    <div class="callout" id="models-dynamic-note">Loading options and Monte Carlo estimates…</div>
+
+    <!-- Interactive Q vs P Barrier Table -->
+    <section class="panel" id="barriers" style="margin-top: 1.5rem;">
+      <div class="panel-header">
+        <div>
+          <h3>&#8474; vs. &#8473; 10Y Treasury Barrier Arbitrage Screener</h3>
+          <p class="panel-sub">Compare a historical-measure barrier model with a user-adjusted pricing scenario and quoted market costs.</p>
+        </div>
+        <span class="badge badge-emerald">Interactive</span>
+      </div>
+      <div class="control-grid">
+        <div class="control-item">
+          <label for="slider-rp"><span>Scenario Premium (&#8474; − &#8473;)</span><span id="val-rp">2.5%</span></label>
+          <input type="range" id="slider-rp" min="-15" max="15" step="0.5" value="2.5" />
+        </div>
+        <div class="control-item">
+          <label for="slider-cost"><span>Additional Slippage / Fees</span><span id="val-cost">0.5%</span></label>
+          <input type="range" id="slider-cost" min="0" max="5" step="0.1" value="0.5" />
+        </div>
+        <div class="control-item">
+          <label for="slider-horizon"><span>Horizon (Trading Sessions)</span><span id="val-horizon">Contract expiry</span></label>
+          <input type="range" id="slider-horizon" min="0" max="252" step="1" value="0" />
+        </div>
+      </div>
+      <p class="panel-sub">The Vasicek probabilities count first crossings on 2,000 daily paths under the historical measure. The pricing-measure column adds your scenario premium. The screen compares model values with the bid or ask where possible. A scenario gap is a model signal and carries settlement and execution risk.</p>
+      <div class="table-wrap">
+        <table>
+          <thead>
+            <tr>
+              <th>10Y Treasury Target</th>
+              <th class="mono">Polymarket Prob</th>
+              <th class="mono">Vasicek &#8473;</th>
+              <th class="mono">Scenario &#8474;</th>
+              <th class="mono">Gap after Costs (bp)</th>
+              <th class="mono">Poly Spread</th>
+              <th>Signal</th>
+            </tr>
+          </thead>
+          <tbody id="treasury-table-body"></tbody>
+        </table>
+      </div>
+    </section>
+
+    <div style="display: flex; justify-content: space-between; margin-top: 0.5rem;">
+      <a href="./index.html" class="btn btn-outline">← 01 · Term Structure &amp; Basis</a>
+      <a href="./microstructure.html" class="btn btn-primary">Next: 03 · Orderbook &amp; Events →</a>
+    </div>
+  </main>
+
+  <footer class="footer">
+    <span>Prediction Markets vs. Wall Street · Options PDF &amp; Monte Carlo</span>
+    <span id="footer-meta">Loading data…</span>
+  </footer>
+
+  <script src="../assets/app.js"></script>
+  <script>
+    let globalData = null;
+
+    function tradingSessions(start, end) {
+      let count = 0;
+      for (const day = new Date(start); day < new Date(end);) {
+        day.setUTCDate(day.getUTCDate() + 1);
+        if (day.getUTCDay() % 6 !== 0) count++;
+      }
+      return count;
+    }
+
+    function renderTreasuryTable() {
+      if (!globalData) return;
+      const rp = Number(document.getElementById('slider-rp').value) / 100;
+      const cost = Number(document.getElementById('slider-cost').value) / 100;
+      const horizon = Number(document.getElementById('slider-horizon').value);
+      document.getElementById('val-rp').textContent = (rp * 100).toFixed(1) + ' pp';
+      document.getElementById('val-cost').textContent = (cost * 100).toFixed(1) + ' pp';
+      document.getElementById('val-horizon').textContent = horizon ? `${horizon} sessions` : 'Contract expiry';
+
+      const tbody = document.getElementById('treasury-table-body');
+      tbody.replaceChildren();
+      const targets = globalData.polymarket.treasuryTargets.filter(target =>
+        target.historicalHitProbabilityByDay?.length && Number.isFinite(target.prob)
+      ).slice(0, 16);
+      for (const target of targets) {
+        const expiry = target.endDate ? tradingSessions(globalData.meta.latestMarketDate, target.endDate) : null;
+        const sessions = horizon || expiry;
+        const p = sessions > 0 ? target.historicalHitProbabilityByDay[sessions] : null;
+        const q = Number.isFinite(p) ? Math.max(0, Math.min(1, p + rp)) : null;
+        const buyGap = q - target.bestAsk - cost;
+        const sellGap = target.bestBid - q - cost;
+        const hasQuote = Number.isFinite(q) && Number.isFinite(target.bestBid) && Number.isFinite(target.bestAsk) && target.bestAsk >= target.bestBid;
+        const net = hasQuote ? Math.max(buyGap, sellGap) * 10000 : null;
+        const mismatch = sessions !== expiry;
+        const signal = !Number.isFinite(net) ? 'Quote unavailable'
+          : mismatch ? 'Horizon scenario'
+          : net <= 0 ? 'Within costs'
+          : buyGap > sellGap ? 'Ask below model' : 'Bid above model';
+        const row = tbody.insertRow();
+        const label = target.question || `${target.direction} ${target.label}`;
+        const values = [`${label} · ${target.endDate || 'expiry unavailable'}`, fmtPct(target.prob, 1), fmtPct(p, 1),
+                        fmtPct(q, 1), fmtNum(net, 0, ' bp'), fmtNum(target.spreadBps, 0, ' bp'), signal];
+        values.forEach((value, index) => {
+          const cell = row.insertCell();
+          cell.textContent = value;
+          if (index > 0 && index < 6) cell.className = 'mono';
+        });
+      }
+      if (!targets.length) {
+        const cell = tbody.insertRow().insertCell();
+        cell.colSpan = 7;
+        cell.textContent = 'No active barrier contracts with model data.';
+      }
+    }
+
+    loadJson('../data/flagship.json').then(data => {
+      globalData = data;
+      const tlt = data.options?.tlt || {};
+      const spy = data.options?.spy || {};
+      const vp = data.vasicekMc?.params || {};
+      const rm = data.vasicekMc?.riskMetrics || {};
+      const regimes = buildFlagshipRegimes(data);
+
+      document.getElementById('md-tlt-iv').textContent = `${fmtNum(tlt.atmIvPct, 1, '%')} / ${fmtNum(tlt.skew25dPct, 1, '%')}`;
+      document.getElementById('md-tlt-exp').textContent = `Exp: ${tlt.expiration || '—'} · Chain ${tlt.asOf || '—'}${tlt.carriedForward ? ' (carried forward)' : ''}`;
+      document.getElementById('md-spy-iv').textContent = `${fmtNum(spy.atmIvPct, 1, '%')} / ${fmtNum(spy.skew25dPct, 1, '%')}`;
+      document.getElementById('md-spy-exp').textContent = `Exp: ${spy.expiration || '—'} · Chain ${spy.asOf || '—'}${spy.carriedForward ? ' (carried forward)' : ''}`;
+      document.getElementById('md-vas-params').textContent = `${fmtNum(vp.theta, 2, '%')} / ${fmtNum(vp.kappa, 2)}`;
+      document.getElementById('md-vas-hl').textContent = `Half-life: ${vp.halfLifeDays || '—'} trading days`;
+      document.getElementById('md-vas-range').textContent = `${fmtNum(rm.p05Yield, 2, '%')} – ${fmtNum(rm.p95Yield, 2, '%')}`;
+      document.getElementById('md-vas-cvar').textContent = `CVaR95 upper: ${fmtNum(rm.cvar95High, 2, '%')}`;
+
+      // Chart 1: IV Smile (TLT & SPY mapped by moneyness)
+      const tltSmile = (tlt.smile || []).map(p => ({ x: p.moneyness, y: p.ivPct }));
+      const spySmile = (spy.smile || []).map(p => ({ x: p.moneyness, y: p.ivPct }));
+      new Chart(document.getElementById('chart-iv-smile'), {
+        type: 'scatter',
+        data: {
+          datasets: [
+            { label: 'TLT IV (%)', data: tltSmile, borderColor: '#2563EB', backgroundColor: '#2563EB', showLine: true, tension: 0.3, pointRadius: 2 },
+            { label: 'SPY IV (%)', data: spySmile, borderColor: '#D97706', backgroundColor: '#D97706', showLine: true, tension: 0.3, pointRadius: 2 }
+          ]
+        },
+        options: {
+          responsive: true, maintainAspectRatio: false,
+          scales: {
+            x: { min: 0.85, max: 1.15, title: { display: true, text: 'Moneyness (Strike / Spot)' } },
+            y: { title: { display: true, text: 'Implied Volatility (%)' } }
+          }
+        }
+      });
+
+      // Chart 2: Breeden–Litzenberger PDF
+      const tltPdf = (tlt.impliedPdf || []).map(p => ({ x: p.retPct, y: p.densityPct }));
+      const spyPdf = (spy.impliedPdf || []).filter(p => Math.abs(p.retPct) <= 15).map(p => ({ x: p.retPct, y: p.densityPct }));
+      new Chart(document.getElementById('chart-bl-pdf'), {
+        type: 'scatter',
+        data: {
+          datasets: [
+            { label: 'TLT Implied Density', data: tltPdf, borderColor: '#2563EB', backgroundColor: 'rgba(37,99,235,0.12)', fill: true, showLine: true, tension: 0.35, pointRadius: 2 },
+            { label: 'SPY Implied Density', data: spyPdf, borderColor: '#D97706', backgroundColor: 'rgba(217,119,6,0.08)', fill: true, showLine: true, tension: 0.35, pointRadius: 1 }
+          ]
+        },
+        options: {
+          responsive: true, maintainAspectRatio: false,
+          scales: {
+            x: { min: -14, max: 14, title: { display: true, text: 'Implied Return to Expiration (%)' } },
+            y: { beginAtZero: true, title: { display: true, text: 'Normalized Density (%)' } }
+          }
+        }
+      });
+
+      // Chart 3: Vasicek Fan Chart
+      const fan = data.vasicekMc?.fanChart || [];
+      new Chart(document.getElementById('chart-vasicek-fan'), {
+        type: 'line',
+        data: {
+          labels: fan.map(r => r.month),
+          datasets: [
+            { label: 'P90', data: fan.map(r => r.p90), borderColor: '#93C5FD', borderDash: [3, 3], pointRadius: 0, fill: false },
+            { label: 'P75', data: fan.map(r => r.p75), borderColor: '#60A5FA', backgroundColor: 'rgba(37,99,235,0.10)', pointRadius: 0, fill: '+1' },
+            { label: 'Median (P50)', data: fan.map(r => r.p50), borderColor: '#2563EB', borderWidth: 2.5, pointRadius: 3, fill: false },
+            { label: 'P25', data: fan.map(r => r.p25), borderColor: '#60A5FA', backgroundColor: 'rgba(37,99,235,0.10)', pointRadius: 0, fill: '-1' },
+            { label: 'P10', data: fan.map(r => r.p10), borderColor: '#93C5FD', borderDash: [3, 3], pointRadius: 0, fill: false }
+          ]
+        },
+        options: {
+          responsive: true, maintainAspectRatio: false,
+          interaction: { mode: 'index', intersect: false },
+          scales: { y: { title: { display: true, text: '10Y Yield (%)' } } }
+        }
+      });
+
+      // Chart 4: Terminal Histogram
+      const term = data.vasicekMc?.terminalPdf || [];
+      new Chart(document.getElementById('chart-vasicek-hist'), {
+        type: 'bar',
+        data: {
+          labels: term.map(r => r.bin),
+          datasets: [{
+            label: '12M Terminal Prob (%)',
+            data: term.map(r => r.probPct),
+            backgroundColor: term.map(r => r.mid >= 5.0 ? '#E11D48' : r.mid <= 4.25 ? '#059669' : '#2563EB'),
+            borderRadius: 4
+          }]
+        },
+        options: {
+          responsive: true, maintainAspectRatio: false,
+          plugins: { legend: { display: false } },
+          scales: { x: { ticks: { maxRotation: 45 } }, y: { beginAtZero: true, title: { display: true, text: 'Probability (%)' } } }
+        }
+      });
+
+      document.getElementById('models-dynamic-note').innerHTML = regimes.mcText;
+      renderTreasuryTable();
+      ['slider-rp', 'slider-cost', 'slider-horizon'].forEach(id => {
+        document.getElementById(id).addEventListener('input', renderTreasuryTable);
+      });
+      document.getElementById('footer-meta').textContent = `Treasury observations through ${data.meta.latestMarketDate} · Refreshed ${data.meta.generatedAtUtc}`;
+    }).catch(error => {
+      document.getElementById('footer-meta').textContent = 'Data or chart unavailable.';
+      console.error(error);
+    });
+  </script>
+</body>
+</html>

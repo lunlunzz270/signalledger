@@ -1,0 +1,208 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>01 · Term Structure &amp; Basis — Prediction Markets vs. Wall Street</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=JetBrains+Mono:wght@400;500;600;700&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="../assets/style.css" />
+  <script src="../assets/vendor/chart-4.4.3.umd.js"></script>
+</head>
+<body>
+  <div class="top-accent"></div>
+  <nav class="navbar" aria-label="Flagship research pages">
+    <div class="nav-inner">
+      <a class="brand" href="../index.html">← SignalLedger</a>
+      <div class="nav-links">
+        <a href="./index.html" class="active" aria-current="page">01 · Term Structure &amp; Basis</a>
+        <a href="./models.html">02 · Options PDF &amp; Monte Carlo</a>
+        <a href="./microstructure.html">03 · Orderbook &amp; Events</a>
+        <a href="./hedging.html">04 · Scorecard &amp; Hedging Lab</a>
+      </div>
+    </div>
+  </nav>
+
+  <main class="container">
+    <section class="hero">
+      <div class="kicker">Flagship Study · Page 1 of 4 · Rates Term Structure &amp; Historical Basis</div>
+      <h1>Prediction Markets vs. Wall Street Implied Probabilities</h1>
+      <p>
+        Tracks live U.S. Treasury yield curve shifts alongside 120-day Polymarket CLOB price histories,
+        30-Day Fed Funds Futures (<code>ZQ=F</code>), and the NY Fed Estrella-Mishkin recession probit
+        to quantify cross-market basis Z-scores and policy divergence.
+      </p>
+    </section>
+
+    <section class="kpi-grid">
+      <div class="kpi-card">
+        <div class="kpi-label">Polymarket Expected Cuts</div>
+        <div class="kpi-value" style="color: var(--blue);" id="fl-poly-cuts">—</div>
+        <div class="kpi-sub" id="fl-poly-cuts-vol">Rate-cut contract</div>
+      </div>
+      <div class="kpi-card">
+        <div class="kpi-label">Fed Funds Futures (ZQ=F)</div>
+        <div class="kpi-value" style="color: var(--amber);" id="fl-zq-rate">—</div>
+        <div class="kpi-sub" id="fl-zq-move">Implied move vs. EFFR</div>
+      </div>
+      <div class="kpi-card">
+        <div class="kpi-label">NY Fed-style 12M recession</div>
+        <div class="kpi-value" style="color: var(--amber);" id="fl-probit-rec">—</div>
+        <div class="kpi-sub" id="fl-poly-rec-sub">vs. Polymarket</div>
+      </div>
+      <div class="kpi-card">
+        <div class="kpi-label">Basis Z-Score (90d)</div>
+        <div class="kpi-value" id="fl-basis-z">—</div>
+        <div class="kpi-sub">Probit − Polymarket dispersion</div>
+      </div>
+      <div class="kpi-card">
+        <div class="kpi-label">2s10s / 10Y–3M Slope</div>
+        <div class="kpi-value" id="fl-curve-slope">—</div>
+        <div class="kpi-sub" id="fl-10y-spot">Spot 10Y yield</div>
+      </div>
+    </section>
+
+    <div class="grid-2">
+      <div class="panel">
+        <div class="panel-header">
+          <div>
+            <h3>U.S. Treasury Par Yield Curve</h3>
+            <p class="panel-sub">Today vs. 1 Month Ago vs. 3 Months Ago (3M to 30Y)</p>
+          </div>
+          <span class="badge badge-amber">Term Structure</span>
+        </div>
+        <div class="chart-box"><canvas id="chart-spot-curve"></canvas></div>
+        <div class="callout" id="policy-insight">Loading futures data…</div>
+      </div>
+
+      <div class="panel">
+        <div class="panel-header">
+          <div>
+            <h3>Fed Rate Cuts Distribution (Polymarket)</h3>
+            <p class="panel-sub">Contract buckets for the named calendar window</p>
+          </div>
+          <span class="badge badge-blue">Event Market</span>
+        </div>
+        <div class="chart-box"><canvas id="chart-fed-cuts"></canvas></div>
+        <div class="callout amber" id="basis-insight">Computing cross-market basis regime...</div>
+      </div>
+    </div>
+
+    <div class="panel">
+      <div class="panel-header">
+        <div>
+          <h3>120-Day Cross-Market History: Probit Recession vs. Polymarket CLOB &amp; Basis</h3>
+          <p class="panel-sub">Daily 12-month curve model estimate and observed prices for one recession contract</p>
+        </div>
+        <span class="badge badge-emerald">CLOB History</span>
+      </div>
+      <div class="chart-box"><canvas id="chart-cross-history" role="img" aria-label="Daily recession probability comparison"></canvas></div>
+      <p class="panel-sub" id="history-coverage"></p>
+      <div class="callout amber" id="basis-current"></div>
+      <p class="panel-sub">The model applies the <a href="https://www.newyorkfed.org/research/capital_markets/ycfaq.html">New York Fed yield-curve approach</a> to daily 10Y–3M spreads. The published model uses monthly averages. Polymarket contracts have a fixed settlement horizon and specific rules. The gap is descriptive.</p>
+    </div>
+
+    <div style="display: flex; justify-content: flex-end; margin-top: 0.5rem;">
+      <a href="./models.html" class="btn btn-primary">Next: 02 · Options PDF &amp; Vasicek Monte Carlo →</a>
+    </div>
+  </main>
+
+  <footer class="footer">
+    <span>Prediction Markets vs. Wall Street · Term Structure &amp; Basis</span>
+    <span id="footer-meta">Loading data…</span>
+  </footer>
+
+  <script src="../assets/app.js"></script>
+  <script>
+    loadJson('../data/flagship.json').then(data => {
+      const s = data.snapshot;
+      const poly = data.polymarket;
+      const regimes = buildFlagshipRegimes(data);
+
+      document.getElementById('fl-poly-cuts').textContent = fmtNum(poly.fedCutsEvent.expectedCutsBps, 1, ' bps');
+      document.getElementById('fl-poly-cuts-vol').textContent = `${poly.fedCutsEvent.title} · ${fmtUsd(poly.fedCutsEvent.volumeTotal)} volume`;
+      document.getElementById('fl-zq-rate').textContent = fmtNum(s.zqImpliedRate, 2, '%');
+      document.getElementById('fl-zq-move').textContent = `Implied monthly average vs. EFFR: ${fmtNum(s.ffImpliedMoveBps, 1, ' bp')}`;
+      document.getElementById('fl-probit-rec').textContent = fmtPct(s.probitRecessionProb, 1);
+      document.getElementById('fl-poly-rec-sub').textContent = poly.recessionMarket
+        ? `${poly.recessionMarket.title}: ${fmtPct(poly.recessionMarket.prob, 1)}`
+        : 'Polymarket: —';
+      document.getElementById('fl-basis-z').textContent = s.basisZScore !== null ? `${s.basisZScore >= 0 ? '+' : ''}${s.basisZScore}σ` : '—';
+      document.getElementById('fl-curve-slope').textContent = `${fmtNum(s.spread2s10sBps, 0)} / ${fmtNum(s.spread10y3mBps, 0)} bps`;
+      document.getElementById('fl-10y-spot').textContent = `Spot 10Y: ${fmtNum(s.dgs10, 2, '%')}`;
+
+      // Chart 1: Treasury Spot Curve Evolution
+      const ts = data.termStructure;
+      const snaps = ts.snapshots || {};
+      new Chart(document.getElementById('chart-spot-curve'), {
+        type: 'line',
+        data: {
+          labels: ts.tenors,
+          datasets: [
+            { label: `Today (${snaps.today?.date || ''})`, data: snaps.today?.rates || [], borderColor: '#2563EB', backgroundColor: 'rgba(37,99,235,0.08)', fill: true, tension: 0.3, pointRadius: 4 },
+            { label: `1M Ago (${snaps['1mAgo']?.date || ''})`, data: snaps['1mAgo']?.rates || [], borderColor: '#D97706', borderDash: [4, 4], tension: 0.3, pointRadius: 3 },
+            { label: `3M Ago (${snaps['3mAgo']?.date || ''})`, data: snaps['3mAgo']?.rates || [], borderColor: '#94A3B8', borderDash: [2, 3], tension: 0.3, pointRadius: 2 }
+          ]
+        },
+        options: {
+          responsive: true, maintainAspectRatio: false,
+          scales: { y: { title: { display: true, text: 'Yield (%)' } } }
+        }
+      });
+
+      // Chart 2: Fed Cuts Buckets
+      const buckets = poly.fedCutsEvent.buckets || [];
+      new Chart(document.getElementById('chart-fed-cuts'), {
+        type: 'bar',
+        data: {
+          labels: buckets.map(b => b.label),
+          datasets: [{
+            label: 'Polymarket Prob (%)',
+            data: buckets.map(b => +(b.prob * 100).toFixed(2)),
+            backgroundColor: '#2563EB',
+            borderRadius: 6
+          }]
+        },
+        options: {
+          responsive: true, maintainAspectRatio: false,
+          plugins: { legend: { display: false } },
+          scales: { y: { beginAtZero: true, max: 100, title: { display: true, text: 'Probability (%)' } } }
+        }
+      });
+
+      // Chart 3: 120-Day Cross-Market History
+      const ch = data.crossHistory || [];
+      new Chart(document.getElementById('chart-cross-history'), {
+        type: 'line',
+        data: {
+          labels: ch.map(r => r.date),
+          datasets: [
+            { label: 'NY Fed-style 12M Probit (%)', data: ch.map(r => r.probitPct), borderColor: '#D97706', tension: 0.2, pointRadius: 0 },
+            { label: 'Polymarket Recession (%)', data: ch.map(r => r.polyRecessionPct), borderColor: '#2563EB', tension: 0.2, pointRadius: 0 },
+            { label: 'Cross-Market Basis (pp)', data: ch.map(r => r.basisPct), borderColor: '#059669', borderDash: [3, 3], tension: 0.2, pointRadius: 0 }
+          ]
+        },
+        options: {
+          responsive: true, maintainAspectRatio: false,
+          interaction: { mode: 'index', intersect: false },
+          scales: { x: { ticks: { maxTicksLimit: 8 } }, y: { title: { display: true, text: 'Probability / Basis (%)' } } }
+        }
+      });
+
+      const paired = ch.filter(row => Number.isFinite(row.basisPct));
+      document.getElementById('history-coverage').textContent =
+        `${paired.length} matched observations out of ${ch.length} Treasury sessions. Last matched date: ${data.meta.lastPairedDate || 'unavailable'}. Gaps indicate missing contract prices.`;
+      document.getElementById('basis-current').innerHTML = regimes.basisText;
+
+      document.getElementById('policy-insight').innerHTML = regimes.policyText;
+      document.getElementById('basis-insight').textContent =
+        poly.fedCutsEvent.buckets.length ? `${poly.fedCutsEvent.title} · settlement date ${poly.fedCutsEvent.endDate || 'unavailable'}. A monthly futures average and a calendar count measure different outcomes.` : 'No active rate-cut distribution is available.';
+      document.getElementById('footer-meta').textContent = `Treasury observations through ${data.meta.latestMarketDate} · Refreshed ${data.meta.generatedAtUtc}`;
+    }).catch(error => {
+      document.getElementById('footer-meta').textContent = 'Data or chart unavailable.';
+      console.error(error);
+    });
+  </script>
+</body>
+</html>

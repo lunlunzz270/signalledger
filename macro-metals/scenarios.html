@@ -1,0 +1,52 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Real-rate scenario lab | SignalLedger</title>
+  <link rel="stylesheet" href="../assets/research.css">
+  <script src="../assets/app.js" defer></script>
+  <script src="../assets/research.js" defer data-source="../data/macro.json"></script>
+</head>
+<body>
+  <a class="skip-link" href="#main">Skip to content</a>
+  <header class="site-header study-header">
+    <div class="shell header-inner">
+      <a class="wordmark" href="../index.html">← SignalLedger</a>
+      <nav class="study-nav" aria-label="Macro &amp; Metals pages">
+        <a href="./index.html">01 · Inflation &amp; Cross-Asset</a>
+        <a href="./regression.html">02 · Rolling OLS &amp; Decoupling</a>
+        <a href="./scenarios.html" aria-current="page">03 · Real-Rate Scenario Lab</a>
+      </nav>
+    </div>
+  </header>
+  <main class="shell" id="main">
+    <section class="study-intro" aria-labelledby="study-heading">
+      <p class="eyebrow">Macro &amp; Metals <span aria-hidden="true">/</span> Zilun Chen</p>
+      <h1 id="study-heading">Real-rate scenario lab</h1>
+      <p>Estimate the real-rate contribution to gold and gold-miner returns under a 12-month scenario.</p>
+    </section>
+
+    <section class="study-section">
+      <h2 class="section-title">Scenario inputs</h2>
+      <div class="lab-controls">
+        <label>Change in 10Y TIPS (bp)<output for="tips-shock" id="tips-shock-value">—</output><input id="tips-shock" type="range" min="-200" max="200" step="5" value="25"></label>
+        <label>Change in 10Y breakeven (bp)<output for="be-shock" id="be-shock-value">—</output><input id="be-shock" type="range" min="-150" max="150" step="5" value="0"></label>
+        <label>Assumed GLD 12-month return (%)<output for="gld-target" id="gld-target-value">—</output><input id="gld-target" type="range" min="-50" max="100" step="1" value="5"></label>
+        <label>Assumed GDX 12-month return (%)<output for="gdx-target" id="gdx-target-value">—</output><input id="gdx-target" type="range" min="-80" max="150" step="1" value="10"></label>
+      </div>
+      <dl class="metrics"><div><dt>Implied nominal yield move</dt><dd id="nominal-shock">—</dd></div><div><dt>GLD real-rate contribution</dt><dd id="gld-attribution">—</dd></div><div><dt>GDX real-rate contribution</dt><dd id="gdx-attribution">—</dd></div></dl>
+      <p id="metals-scenario-result" class="finding" aria-live="polite"></p>
+    </section>
+    <section class="study-section methodology">
+      <h2 class="section-title">Method &amp; data</h2>
+      <p>Multiply each ETF’s latest 60-session real-rate beta by the assumed TIPS move. The gap to the assumed ETF return is the non-rate contribution required to reach that scenario. Breakeven moves affect the implied nominal yield, computed as real-yield change plus breakeven change. The single-factor model has no separate inflation coefficient. Applying a short-window beta to a 12-month shock is a sensitivity exercise. The relationship can change over time.</p>
+      <p>Sources: Yahoo Finance daily ETF closes and FRED series <a href="https://fred.stlouisfed.org/series/CPIAUCSL">CPIAUCSL</a>, <a href="https://fred.stlouisfed.org/series/DFII10">DFII10</a> and <a href="https://fred.stlouisfed.org/series/T10YIE">T10YIE</a>.</p>
+    </section>
+  </main>
+  <footer class="shell site-footer">
+    <a href="../index.html">← Research portfolio</a>
+    <span id="refresh-stamp">Loading data…</span>
+  </footer>
+</body>
+</html>

@@ -1,0 +1,73 @@
+name: Refresh SignalLedger and deploy GitHub Pages
+
+on:
+  schedule:
+    - cron: '15 22 * * 1-5'
+  workflow_dispatch:
+  push:
+    branches: [main]
+    paths-ignore:
+      - 'data/**'
+
+permissions:
+  contents: write
+  pages: write
+  id-token: write
+
+concurrency:
+  group: signal-ledger-pages
+  cancel-in-progress: false
+
+jobs:
+  update-data:
+    if: github.ref_name == github.event.repository.default_branch
+    runs-on: ubuntu-latest
+    timeout-minutes: 20
+    environment:
+      name: github-pages
+      url: ${{ steps.deployment.outputs.page_url }}
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.11'
+      - run: pip install -r requirements.txt
+      - name: Refresh funding data
+        id: sofr
+        continue-on-error: true
+        run: python3 update_sofr.py
+      - name: Refresh flagship and metals data
+        id: market
+        continue-on-error: true
+        run: python3 update_data.py
+      - name: Check refresh results
+        env:
+          SOFR_OUTCOME: ${{ steps.sofr.outcome }}
+          MARKET_OUTCOME: ${{ steps.market.outcome }}
+        run: |
+          if [ "$SOFR_OUTCOME" != success ] || [ "$MARKET_OUTCOME" != success ]; then
+            echo "::warning::An upstream refresh failed. The site will retain its last valid data for affected studies."
+          fi
+          for name in sofr flagship macro; do
+            test -s "data/$name.json"
+            test -s "data/$name.js"
+          done
+      - name: Commit refreshed datasets
+        run: |
+          git add data/
+          if ! git diff --staged --quiet; then
+            git -c user.name="github-actions[bot]" -c user.email="github-actions[bot]@users.noreply.github.com" commit -m "chore: refresh market data"
+            git push origin "HEAD:$GITHUB_REF_NAME"
+          fi
+      - uses: actions/configure-pages@v5
+      - name: Stage website files
+        run: |
+          mkdir -p _site
+          cp -R index.html assets data flagship macro-metals sofr-desk _site/
+          touch _site/.nojekyll
+      - uses: actions/upload-pages-artifact@v4
+        with:
+          path: _site
+      - name: Deploy refreshed website
+        id: deployment
+        uses: actions/deploy-pages@v4

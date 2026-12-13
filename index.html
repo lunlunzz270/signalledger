@@ -1,0 +1,91 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="description" content="Zilun Chen's quantitative finance portfolio, featuring research on funding markets, equities and macro signals.">
+  <title>Zilun Chen | SignalLedger</title>
+  <link rel="stylesheet" href="./assets/research.css">
+  <script src="./assets/app.js" defer></script>
+  <script src="./assets/research.js" defer data-source="./data/flagship.json"></script>
+</head>
+<body>
+  <a class="skip-link" href="#main">Skip to content</a>
+  <header class="site-header">
+    <div class="shell header-inner">
+      <a class="wordmark" href="./index.html"><span aria-hidden="true">SL</span> SignalLedger</a>
+      <nav aria-label="Main navigation">
+        <a href="#work">Projects</a>
+        <a href="#about">About</a>
+        <a href="https://github.com/lunlunzz270">GitHub ↗</a>
+      </nav>
+    </div>
+  </header>
+  <main class="shell" id="main">
+    <section class="intro" aria-labelledby="intro-heading">
+      <div>
+        <p class="eyebrow">Quantitative finance portfolio</p>
+        <h1 id="intro-heading">Zilun Chen<span>.</span></h1>
+      </div>
+      <p class="intro-summary">I build data-driven research tools for rates, liquidity, and cross-asset markets.</p>
+    </section>
+
+    <section class="featured" aria-labelledby="featured-heading">
+      <div class="featured-copy">
+        <p class="eyebrow">Featured research <span aria-hidden="true">/</span> FINTECH 534</p>
+        <h2 id="featured-heading">Prediction Markets vs. Wall Street Implied Probabilities</h2>
+        <p>Compare recession and rates signals from market prices, the Treasury curve, and options.</p>
+        <p class="project-tools">Polymarket CLOB · FRED · TLT/SPY Options PDF · Vasicek MC</p>
+        <a class="button" href="./flagship/index.html">Read the study <span aria-hidden="true">↗</span></a>
+      </div>
+      <figure class="feature-figure">
+        <div class="figure-top">
+          <figcaption id="preview-title">Recession probability (%)</figcaption>
+          <span id="preview-date" class="data-stamp"></span>
+        </div>
+        <div class="chart preview-chart">
+          <canvas id="preview-chart" role="img" aria-labelledby="preview-title" aria-describedby="preview-note"></canvas>
+        </div>
+        <div class="legend"><span>NY Fed-style 12M Probit</span><span class="comparison">Polymarket</span></div>
+        <p id="preview-note" class="figure-note">Loading recession probability history…</p>
+      </figure>
+    </section>
+
+    <section id="work" class="project-section" aria-labelledby="projects-heading">
+      <h2 id="projects-heading" class="section-title">Selected projects</h2>
+      <div class="projects">
+        <a class="project" href="./sofr-desk/index.html">
+          <span class="eyebrow">Funding markets</span>
+          <h3>SOFR Funding Stress Monitor</h3>
+          <p>How quickly does quarter-end repo funding pressure fade?</p>
+          <span class="project-tools">FRED · Event Study · Fade Analysis</span>
+          <span class="project-link">Open project ↗</span>
+        </a>
+        <a class="project" href="./macro-metals/index.html">
+          <span class="eyebrow">Cross-asset</span>
+          <h3>Real Yields &amp; Precious Metals</h3>
+          <p>Track when gold and its miners move with real yields and when they diverge.</p>
+          <span class="project-tools">CPI · 10Y TIPS · 60d Rolling OLS</span>
+          <span class="project-link">Open project ↗</span>
+        </a>
+        <a class="project" href="https://lunlunzz270.github.io/534-lab/">
+          <span class="eyebrow">Equities</span>
+          <h3>Mag 7 &amp; Market Concentration</h3>
+          <p>How much do the largest tech stocks drive index performance?</p>
+          <span class="project-tools">Equity Duration · ERP · Monte Carlo</span>
+          <span class="project-link">Open project ↗</span>
+        </a>
+      </div>
+    </section>
+
+    <section id="about" class="about" aria-labelledby="about-heading">
+      <h2 id="about-heading" class="section-title">About</h2>
+      <p>I started SignalLedger in FINTECH 534 to turn market questions into quantitative studies. My work spans data collection, statistical analysis, and interactive tools that make the results easier to inspect.</p>
+    </section>
+  </main>
+  <footer class="shell site-footer">
+    <span>Zilun Chen · SignalLedger</span>
+    <a href="https://github.com/lunlunzz270">GitHub ↗</a>
+  </footer>
+</body>
+</html>
