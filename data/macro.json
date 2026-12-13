@@ -1,6 +1,6 @@
 {
   "meta": {
-    "generatedAtUtc": "2026-12-13 03:53 UTC",
+    "generatedAtUtc": "2026-12-13 04:03 UTC",
     "latestMarketDate": "2026-12-10",
     "cpiDate": "2026-11-01",
     "tipsDate": "2026-12-10",
@@ -5075,14 +5075,6 @@
     }
   ],
   "cpiYoY": [
-    {
-      "date": "2023-11-01",
-      "yoyPct": 3.13
-    },
-    {
-      "date": "2023-12-01",
-      "yoyPct": 3.32
-    },
     {
       "date": "2024-01-01",
       "yoyPct": 3.09
