@@ -91,7 +91,7 @@ function buildFlagshipRegimes(data) {
 }
 
 if (window.Chart) {
-  Chart.defaults.font.family = "'Inter', -apple-system, BlinkMacSystemFont, sans-serif";
-  Chart.defaults.color = '#64748B';
-  Chart.defaults.borderColor = '#E2E8F0';
+  Chart.defaults.font.family = getComputedStyle(document.body).getPropertyValue("--sans").trim() || "system-ui, sans-serif";
+  Chart.defaults.color = '#4d5c58';
+  Chart.defaults.borderColor = '#dce0d7';
 }

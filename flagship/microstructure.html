@@ -4,29 +4,27 @@
   <meta charset="UTF-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1.0" />
   <title>03 · Orderbook &amp; Events — Prediction Markets vs. Wall Street</title>
-  <link rel="preconnect" href="https://fonts.googleapis.com" />
-  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
-  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=JetBrains+Mono:wght@400;500;600;700&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="../assets/research.css" />
   <link rel="stylesheet" href="../assets/style.css" />
   <script src="../assets/vendor/chart-4.4.3.umd.js"></script>
 </head>
-<body>
-  <div class="top-accent"></div>
-  <nav class="navbar" aria-label="Flagship research pages">
-    <div class="nav-inner">
-      <a class="brand" href="../index.html">← SignalLedger</a>
-      <div class="nav-links">
+<body class="flagship">
+  <a class="skip-link" href="#main">Skip to content</a>
+  <header class="site-header study-header">
+    <div class="shell header-inner">
+      <a class="wordmark" href="../index.html" aria-label="SignalLedger homepage"><span aria-hidden="true">SL</span> SignalLedger</a>
+      <nav class="study-nav" aria-label="Flagship research pages">
         <a href="./index.html">01 · Term Structure &amp; Basis</a>
         <a href="./models.html">02 · Options PDF &amp; Monte Carlo</a>
-        <a href="./microstructure.html" class="active" aria-current="page">03 · Orderbook &amp; Events</a>
+        <a href="./microstructure.html" aria-current="page">03 · Orderbook &amp; Events</a>
         <a href="./hedging.html">04 · Scorecard &amp; Hedging Lab</a>
-      </div>
+      </nav>
     </div>
-  </nav>
+  </header>
 
-  <main class="container">
+  <main class="shell" id="main">
     <section class="hero">
-      <div class="kicker">Flagship Study · Page 3 of 4 · CLOB Depth, Slippage &amp; Event Study</div>
+      <div class="eyebrow">Prediction Markets vs. Wall Street</div>
       <h1>Orderbook Microstructure &amp; Macro Event Price Discovery</h1>
       <p>
         Queries live multi-level CLOB orderbooks (<code>/book</code>) to measure effective slippage for
@@ -62,10 +60,9 @@
       <div class="panel">
         <div class="panel-header">
           <div>
-            <h3>Bid-Ask Spread (bps) vs. 24h Volume ($)</h3>
+            <h2>Bid-Ask Spread (bps) vs. 24h Volume ($)</h2>
             <p class="panel-sub">Liquidity concentration across active macro contracts</p>
           </div>
-          <span class="badge badge-blue">Microstructure</span>
         </div>
         <div class="chart-box"><canvas id="chart-microstructure"></canvas></div>
       </div>
@@ -73,10 +70,9 @@
       <div class="panel">
         <div class="panel-header">
           <div>
-            <h3>Macro Event Study: 2Y Yield Shock vs. Polymarket Reaction</h3>
+            <h2>Macro Event Study: 2Y Yield Shock vs. Polymarket Reaction</h2>
             <p class="panel-sub">Top 6 largest |&#916;DGS2| days in trailing 120d vs. 2-day Polymarket recession shift</p>
           </div>
-          <span class="badge badge-amber">Event Study</span>
         </div>
         <div class="chart-box"><canvas id="chart-event-study"></canvas></div>
       </div>
@@ -86,10 +82,9 @@
     <section class="panel">
       <div class="panel-header">
         <div>
-          <h3>Live CLOB Orderbook Depth &amp; Market Impact (Top 5 Macro Contracts)</h3>
+          <h2>Live CLOB Orderbook Depth &amp; Market Impact (Top 5 Macro Contracts)</h2>
           <p class="panel-sub">Effective buy-side slippage computed directly from multi-level ask queues</p>
         </div>
-        <span class="badge badge-emerald">CLOB /book</span>
       </div>
       <div class="control-item">
         <label for="depth-size">Highlight purchase size</label>
@@ -113,16 +108,16 @@
           <tbody id="clob-depth-body"></tbody>
         </table>
       </div>
-      <div class="callout" id="micro-dynamic-note" style="margin-top: 1.15rem;">Computing live orderbook liquidity diagnostic...</div>
+      <div class="callout" id="micro-dynamic-note">Computing live orderbook liquidity diagnostic...</div>
     </section>
 
-    <div style="display: flex; justify-content: space-between; margin-top: 0.5rem;">
+    <div class="flagship-pagination">
       <a href="./models.html" class="btn btn-outline">← 02 · Options PDF &amp; Monte Carlo</a>
       <a href="./hedging.html" class="btn btn-primary">Next: 04 · Scorecard &amp; Hedging Lab →</a>
     </div>
   </main>
 
-  <footer class="footer">
+  <footer class="shell site-footer">
     <span>Prediction Markets vs. Wall Street · Orderbook &amp; Events</span>
     <span id="footer-meta">Loading data…</span>
   </footer>
@@ -155,8 +150,8 @@
           datasets: [{
             label: 'Active Macro Contracts',
             data: micro.map(m => ({ x: Math.max(100, m.volume24h), y: m.spreadBps, name: m.name })),
-            backgroundColor: 'rgba(37, 99, 235, 0.72)',
-            borderColor: '#1D4ED8',
+            backgroundColor: 'rgba(51, 104, 100, 0.72)',
+            borderColor: '#28514e',
             pointRadius: 6,
             pointHoverRadius: 8
           }]
@@ -176,8 +171,8 @@
         data: {
           labels: events.map(e => e.date),
           datasets: [
-            { label: '2Y Yield Shock (bps)', data: events.map(e => e.dgs2MoveBps), backgroundColor: '#D97706', borderRadius: 4, yAxisID: 'y' },
-            { label: 'Polymarket Recession Δ (pp)', data: events.map(e => e.polyRecMovePct), backgroundColor: '#2563EB', borderRadius: 4, yAxisID: 'y1' }
+            { label: '2Y Yield Shock (bps)', data: events.map(e => e.dgs2MoveBps), backgroundColor: '#a23b28', borderRadius: 4, yAxisID: 'y' },
+            { label: 'Polymarket Recession Δ (pp)', data: events.map(e => e.polyRecMovePct), backgroundColor: '#336864', borderRadius: 4, yAxisID: 'y1' }
           ]
         },
         options: {

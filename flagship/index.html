@@ -4,29 +4,27 @@
   <meta charset="UTF-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1.0" />
   <title>01 · Term Structure &amp; Basis — Prediction Markets vs. Wall Street</title>
-  <link rel="preconnect" href="https://fonts.googleapis.com" />
-  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
-  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=JetBrains+Mono:wght@400;500;600;700&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="../assets/research.css" />
   <link rel="stylesheet" href="../assets/style.css" />
   <script src="../assets/vendor/chart-4.4.3.umd.js"></script>
 </head>
-<body>
-  <div class="top-accent"></div>
-  <nav class="navbar" aria-label="Flagship research pages">
-    <div class="nav-inner">
-      <a class="brand" href="../index.html">← SignalLedger</a>
-      <div class="nav-links">
-        <a href="./index.html" class="active" aria-current="page">01 · Term Structure &amp; Basis</a>
+<body class="flagship">
+  <a class="skip-link" href="#main">Skip to content</a>
+  <header class="site-header study-header">
+    <div class="shell header-inner">
+      <a class="wordmark" href="../index.html" aria-label="SignalLedger homepage"><span aria-hidden="true">SL</span> SignalLedger</a>
+      <nav class="study-nav" aria-label="Flagship research pages">
+        <a href="./index.html" aria-current="page">01 · Term Structure &amp; Basis</a>
         <a href="./models.html">02 · Options PDF &amp; Monte Carlo</a>
         <a href="./microstructure.html">03 · Orderbook &amp; Events</a>
         <a href="./hedging.html">04 · Scorecard &amp; Hedging Lab</a>
-      </div>
+      </nav>
     </div>
-  </nav>
+  </header>
 
-  <main class="container">
+  <main class="shell" id="main">
     <section class="hero">
-      <div class="kicker">Flagship Study · Page 1 of 4 · Rates Term Structure &amp; Historical Basis</div>
+      <div class="eyebrow">Featured research · FINTECH 534</div>
       <h1>Prediction Markets vs. Wall Street Implied Probabilities</h1>
       <p>
         Tracks live U.S. Treasury yield curve shifts alongside 120-day Polymarket CLOB price histories,
@@ -67,10 +65,9 @@
       <div class="panel">
         <div class="panel-header">
           <div>
-            <h3>U.S. Treasury Par Yield Curve</h3>
+            <h2>U.S. Treasury Par Yield Curve</h2>
             <p class="panel-sub">Today vs. 1 Month Ago vs. 3 Months Ago (3M to 30Y)</p>
           </div>
-          <span class="badge badge-amber">Term Structure</span>
         </div>
         <div class="chart-box"><canvas id="chart-spot-curve"></canvas></div>
         <div class="callout" id="policy-insight">Loading futures data…</div>
@@ -79,10 +76,9 @@
       <div class="panel">
         <div class="panel-header">
           <div>
-            <h3>Fed Rate Cuts Distribution (Polymarket)</h3>
+            <h2>Fed Rate Cuts Distribution (Polymarket)</h2>
             <p class="panel-sub">Contract buckets for the named calendar window</p>
           </div>
-          <span class="badge badge-blue">Event Market</span>
         </div>
         <div class="chart-box"><canvas id="chart-fed-cuts"></canvas></div>
         <div class="callout amber" id="basis-insight">Computing cross-market basis regime...</div>
@@ -92,10 +88,9 @@
     <div class="panel">
       <div class="panel-header">
         <div>
-          <h3>120-Day Cross-Market History: Probit Recession vs. Polymarket CLOB &amp; Basis</h3>
+          <h2>120-Day Cross-Market History: Probit Recession vs. Polymarket CLOB &amp; Basis</h2>
           <p class="panel-sub">Daily 12-month curve model estimate and observed prices for one recession contract</p>
         </div>
-        <span class="badge badge-emerald">CLOB History</span>
       </div>
       <div class="chart-box"><canvas id="chart-cross-history" role="img" aria-label="Daily recession probability comparison"></canvas></div>
       <p class="panel-sub" id="history-coverage"></p>
@@ -103,12 +98,12 @@
       <p class="panel-sub">The model applies the <a href="https://www.newyorkfed.org/research/capital_markets/ycfaq.html">New York Fed yield-curve approach</a> to daily 10Y–3M spreads. The published model uses monthly averages. Polymarket contracts have a fixed settlement horizon and specific rules. The gap is descriptive.</p>
     </div>
 
-    <div style="display: flex; justify-content: flex-end; margin-top: 0.5rem;">
+    <div class="flagship-pagination next-only">
       <a href="./models.html" class="btn btn-primary">Next: 02 · Options PDF &amp; Vasicek Monte Carlo →</a>
     </div>
   </main>
 
-  <footer class="footer">
+  <footer class="shell site-footer">
     <span>Prediction Markets vs. Wall Street · Term Structure &amp; Basis</span>
     <span id="footer-meta">Loading data…</span>
   </footer>
@@ -140,9 +135,9 @@
         data: {
           labels: ts.tenors,
           datasets: [
-            { label: `Today (${snaps.today?.date || ''})`, data: snaps.today?.rates || [], borderColor: '#2563EB', backgroundColor: 'rgba(37,99,235,0.08)', fill: true, tension: 0.3, pointRadius: 4 },
-            { label: `1M Ago (${snaps['1mAgo']?.date || ''})`, data: snaps['1mAgo']?.rates || [], borderColor: '#D97706', borderDash: [4, 4], tension: 0.3, pointRadius: 3 },
-            { label: `3M Ago (${snaps['3mAgo']?.date || ''})`, data: snaps['3mAgo']?.rates || [], borderColor: '#94A3B8', borderDash: [2, 3], tension: 0.3, pointRadius: 2 }
+            { label: `Today (${snaps.today?.date || ''})`, data: snaps.today?.rates || [], borderColor: '#336864', backgroundColor: 'rgba(51,104,100,0.08)', fill: true, tension: 0.3, pointRadius: 4 },
+            { label: `1M Ago (${snaps['1mAgo']?.date || ''})`, data: snaps['1mAgo']?.rates || [], borderColor: '#a23b28', borderDash: [4, 4], tension: 0.3, pointRadius: 3 },
+            { label: `3M Ago (${snaps['3mAgo']?.date || ''})`, data: snaps['3mAgo']?.rates || [], borderColor: '#69736c', borderDash: [2, 3], tension: 0.3, pointRadius: 2 }
           ]
         },
         options: {
@@ -160,7 +155,7 @@
           datasets: [{
             label: 'Polymarket Prob (%)',
             data: buckets.map(b => +(b.prob * 100).toFixed(2)),
-            backgroundColor: '#2563EB',
+            backgroundColor: '#336864',
             borderRadius: 6
           }]
         },
@@ -178,9 +173,9 @@
         data: {
           labels: ch.map(r => r.date),
           datasets: [
-            { label: 'NY Fed-style 12M Probit (%)', data: ch.map(r => r.probitPct), borderColor: '#D97706', tension: 0.2, pointRadius: 0 },
-            { label: 'Polymarket Recession (%)', data: ch.map(r => r.polyRecessionPct), borderColor: '#2563EB', tension: 0.2, pointRadius: 0 },
-            { label: 'Cross-Market Basis (pp)', data: ch.map(r => r.basisPct), borderColor: '#059669', borderDash: [3, 3], tension: 0.2, pointRadius: 0 }
+            { label: 'NY Fed-style 12M Probit (%)', data: ch.map(r => r.probitPct), borderColor: '#a23b28', tension: 0.2, pointRadius: 0 },
+            { label: 'Polymarket Recession (%)', data: ch.map(r => r.polyRecessionPct), borderColor: '#336864', borderDash: [5, 4], tension: 0.2, pointRadius: 0 },
+            { label: 'Cross-Market Basis (pp)', data: ch.map(r => r.basisPct), borderColor: '#695a91', borderDash: [3, 3], tension: 0.2, pointRadius: 0 }
           ]
         },
         options: {

@@ -4,29 +4,27 @@
   <meta charset="UTF-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1.0" />
   <title>02 · Options PDF &amp; Monte Carlo — Prediction Markets vs. Wall Street</title>
-  <link rel="preconnect" href="https://fonts.googleapis.com" />
-  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
-  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=JetBrains+Mono:wght@400;500;600;700&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="../assets/research.css" />
   <link rel="stylesheet" href="../assets/style.css" />
   <script src="../assets/vendor/chart-4.4.3.umd.js"></script>
 </head>
-<body>
-  <div class="top-accent"></div>
-  <nav class="navbar" aria-label="Flagship research pages">
-    <div class="nav-inner">
-      <a class="brand" href="../index.html">← SignalLedger</a>
-      <div class="nav-links">
+<body class="flagship">
+  <a class="skip-link" href="#main">Skip to content</a>
+  <header class="site-header study-header">
+    <div class="shell header-inner">
+      <a class="wordmark" href="../index.html" aria-label="SignalLedger homepage"><span aria-hidden="true">SL</span> SignalLedger</a>
+      <nav class="study-nav" aria-label="Flagship research pages">
         <a href="./index.html">01 · Term Structure &amp; Basis</a>
-        <a href="./models.html" class="active" aria-current="page">02 · Options PDF &amp; Monte Carlo</a>
+        <a href="./models.html" aria-current="page">02 · Options PDF &amp; Monte Carlo</a>
         <a href="./microstructure.html">03 · Orderbook &amp; Events</a>
         <a href="./hedging.html">04 · Scorecard &amp; Hedging Lab</a>
-      </div>
+      </nav>
     </div>
-  </nav>
+  </header>
 
-  <main class="container">
+  <main class="shell" id="main">
     <section class="hero">
-      <div class="kicker">Flagship Study · Page 2 of 4 · Options Implied Density &amp; Stochastic Rates</div>
+      <div class="eyebrow">Prediction Markets vs. Wall Street</div>
       <h1>Options Implied PDF (Breeden–Litzenberger) &amp; Vasicek Monte Carlo</h1>
       <p>
         Extracts risk-neutral probability densities (&#8474;) and 25-Delta volatility skew from live
@@ -62,10 +60,9 @@
       <div class="panel">
         <div class="panel-header">
           <div>
-            <h3>TLT &amp; SPY Option Volatility Smiles</h3>
+            <h2>TLT &amp; SPY Option Volatility Smiles</h2>
             <p class="panel-sub">OTM implied volatility across moneyness (Strike / Spot)</p>
           </div>
-          <span class="badge badge-blue">Options IV</span>
         </div>
         <div class="chart-box"><canvas id="chart-iv-smile"></canvas></div>
       </div>
@@ -73,10 +70,9 @@
       <div class="panel">
         <div class="panel-header">
           <div>
-            <h3>Breeden–Litzenberger Implied Distribution</h3>
+            <h2>Breeden–Litzenberger Implied Distribution</h2>
             <p class="panel-sub">Approximate risk-neutral return mass within the displayed strikes, derived from call-price curvature</p>
           </div>
-          <span class="badge badge-amber">Implied PDF</span>
         </div>
         <div class="chart-box"><canvas id="chart-bl-pdf"></canvas></div>
       </div>
@@ -86,10 +82,9 @@
       <div class="panel">
         <div class="panel-header">
           <div>
-            <h3>Vasicek 12M 10Y Yield Fan Chart (2,000 Paths)</h3>
+            <h2>Vasicek 12M 10Y Yield Fan Chart (2,000 Paths)</h2>
             <p class="panel-sub">P10 / P25 / Median (P50) / P75 / P90 forward yield paths</p>
           </div>
-          <span class="badge badge-emerald">Monte Carlo</span>
         </div>
         <div class="chart-box"><canvas id="chart-vasicek-fan"></canvas></div>
       </div>
@@ -97,10 +92,9 @@
       <div class="panel">
         <div class="panel-header">
           <div>
-            <h3>12M Terminal 10Y Yield Density</h3>
+            <h2>12M Terminal 10Y Yield Density</h2>
             <p class="panel-sub">Frequency distribution of simulated 10Y yields at month 12</p>
           </div>
-          <span class="badge badge-slate">Tail Risk</span>
         </div>
         <div class="chart-box"><canvas id="chart-vasicek-hist"></canvas></div>
       </div>
@@ -109,13 +103,12 @@
     <div class="callout" id="models-dynamic-note">Loading options and Monte Carlo estimates…</div>
 
     <!-- Interactive Q vs P Barrier Table -->
-    <section class="panel" id="barriers" style="margin-top: 1.5rem;">
+    <section class="panel" id="barriers">
       <div class="panel-header">
         <div>
-          <h3>&#8474; vs. &#8473; 10Y Treasury Barrier Arbitrage Screener</h3>
+          <h2>&#8474; vs. &#8473; 10Y Treasury Barrier Arbitrage Screener</h2>
           <p class="panel-sub">Compare a historical-measure barrier model with a user-adjusted pricing scenario and quoted market costs.</p>
         </div>
-        <span class="badge badge-emerald">Interactive</span>
       </div>
       <div class="control-grid">
         <div class="control-item">
@@ -150,13 +143,13 @@
       </div>
     </section>
 
-    <div style="display: flex; justify-content: space-between; margin-top: 0.5rem;">
+    <div class="flagship-pagination">
       <a href="./index.html" class="btn btn-outline">← 01 · Term Structure &amp; Basis</a>
       <a href="./microstructure.html" class="btn btn-primary">Next: 03 · Orderbook &amp; Events →</a>
     </div>
   </main>
 
-  <footer class="footer">
+  <footer class="shell site-footer">
     <span>Prediction Markets vs. Wall Street · Options PDF &amp; Monte Carlo</span>
     <span id="footer-meta">Loading data…</span>
   </footer>
@@ -243,8 +236,8 @@
         type: 'scatter',
         data: {
           datasets: [
-            { label: 'TLT IV (%)', data: tltSmile, borderColor: '#2563EB', backgroundColor: '#2563EB', showLine: true, tension: 0.3, pointRadius: 2 },
-            { label: 'SPY IV (%)', data: spySmile, borderColor: '#D97706', backgroundColor: '#D97706', showLine: true, tension: 0.3, pointRadius: 2 }
+            { label: 'TLT IV (%)', data: tltSmile, borderColor: '#336864', backgroundColor: '#336864', showLine: true, tension: 0.3, pointRadius: 2 },
+            { label: 'SPY IV (%)', data: spySmile, borderColor: '#a23b28', backgroundColor: '#a23b28', showLine: true, tension: 0.3, pointRadius: 2 }
           ]
         },
         options: {
@@ -263,8 +256,8 @@
         type: 'scatter',
         data: {
           datasets: [
-            { label: 'TLT Implied Density', data: tltPdf, borderColor: '#2563EB', backgroundColor: 'rgba(37,99,235,0.12)', fill: true, showLine: true, tension: 0.35, pointRadius: 2 },
-            { label: 'SPY Implied Density', data: spyPdf, borderColor: '#D97706', backgroundColor: 'rgba(217,119,6,0.08)', fill: true, showLine: true, tension: 0.35, pointRadius: 1 }
+            { label: 'TLT Implied Density', data: tltPdf, borderColor: '#336864', backgroundColor: 'rgba(51,104,100,0.12)', fill: true, showLine: true, tension: 0.35, pointRadius: 2 },
+            { label: 'SPY Implied Density', data: spyPdf, borderColor: '#a23b28', backgroundColor: 'rgba(162,59,40,0.08)', fill: true, showLine: true, tension: 0.35, pointRadius: 1 }
           ]
         },
         options: {
@@ -283,11 +276,11 @@
         data: {
           labels: fan.map(r => r.month),
           datasets: [
-            { label: 'P90', data: fan.map(r => r.p90), borderColor: '#93C5FD', borderDash: [3, 3], pointRadius: 0, fill: false },
-            { label: 'P75', data: fan.map(r => r.p75), borderColor: '#60A5FA', backgroundColor: 'rgba(37,99,235,0.10)', pointRadius: 0, fill: '+1' },
-            { label: 'Median (P50)', data: fan.map(r => r.p50), borderColor: '#2563EB', borderWidth: 2.5, pointRadius: 3, fill: false },
-            { label: 'P25', data: fan.map(r => r.p25), borderColor: '#60A5FA', backgroundColor: 'rgba(37,99,235,0.10)', pointRadius: 0, fill: '-1' },
-            { label: 'P10', data: fan.map(r => r.p10), borderColor: '#93C5FD', borderDash: [3, 3], pointRadius: 0, fill: false }
+            { label: 'P90', data: fan.map(r => r.p90), borderColor: '#6a8c82', borderDash: [3, 3], pointRadius: 0, fill: false },
+            { label: 'P75', data: fan.map(r => r.p75), borderColor: '#527c72', backgroundColor: 'rgba(51,104,100,0.10)', pointRadius: 0, fill: '+1' },
+            { label: 'Median (P50)', data: fan.map(r => r.p50), borderColor: '#336864', borderWidth: 2.5, pointRadius: 3, fill: false },
+            { label: 'P25', data: fan.map(r => r.p25), borderColor: '#527c72', backgroundColor: 'rgba(51,104,100,0.10)', pointRadius: 0, fill: '-1' },
+            { label: 'P10', data: fan.map(r => r.p10), borderColor: '#6a8c82', borderDash: [3, 3], pointRadius: 0, fill: false }
           ]
         },
         options: {
@@ -306,7 +299,7 @@
           datasets: [{
             label: '12M Terminal Prob (%)',
             data: term.map(r => r.probPct),
-            backgroundColor: term.map(r => r.mid >= 5.0 ? '#E11D48' : r.mid <= 4.25 ? '#059669' : '#2563EB'),
+            backgroundColor: term.map(r => r.mid >= 5.0 ? '#a23b28' : r.mid <= 4.25 ? '#695a91' : '#336864'),
             borderRadius: 4
           }]
         },
