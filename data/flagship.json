@@ -1,11 +1,11 @@
 {
   "meta": {
-    "generatedAtUtc": "2026-12-13 04:23 UTC",
+    "generatedAtUtc": "2026-12-13 05:20 UTC",
     "latestMarketDate": "2026-12-10",
     "lastPairedDate": "2026-12-10",
     "optionsSource": "Yahoo Finance",
     "recessionModel": "Daily approximation of the NY Fed monthly yield-curve model",
-    "predictionMarketDate": "2026-12-12",
+    "predictionMarketDate": "2026-12-13",
     "fundingDate": "2026-12-10"
   },
   "snapshot": {
@@ -13,8 +13,8 @@
     "effr": 4.14,
     "iorb": 4.15,
     "onRrpBn": 0.376,
-    "zqImpliedRate": 4.0675,
-    "ffImpliedMoveBps": -7.2,
+    "zqImpliedRate": 4.34,
+    "ffImpliedMoveBps": 20.0,
     "dgs10": 4.93,
     "dgs2": 4.78,
     "dgs3mo": 4.36,
@@ -34,15 +34,15 @@
     "fedCutsEvent": {
       "title": "How many Fed rate cuts in 2026?",
       "endDate": "2027-01-01",
-      "volumeTotal": 57572525.0,
+      "volumeTotal": 57573554.0,
       "expectedCutsBps": 0.97,
       "buckets": [
         {
           "label": "0 (0 bps)",
-          "prob": 0.9955,
+          "prob": 0.9945,
           "bps": 0,
           "spreadBps": 10.0,
-          "volume24h": 19651.87,
+          "volume24h": 20659.07,
           "tokenId": "12403602920039269077597917340921667997547115084613238528792639013246536343316"
         },
         {
@@ -108,7 +108,7 @@
       "prob": 0.33,
       "endDate": "2027-12-31",
       "slug": "us-recession-by-end-of-2027-20260807185409760",
-      "asOf": "2026-12-12",
+      "asOf": "2026-12-13",
       "bestBid": 0.32,
       "bestAsk": 0.34,
       "spreadBps": 200.0,
@@ -1466,7 +1466,7 @@
         "strikePct": 5.5,
         "prob": 0.0205,
         "spreadBps": 90.0,
-        "volume24h": 110.75,
+        "volume24h": 114.77,
         "tokenId": "108315584853799729838614333748063377472256875592940383916811669252949563879956",
         "historicalHitProbabilityByDay": [
           0.0,
@@ -1734,7 +1734,7 @@
         "strikePct": 5.7,
         "prob": 0.011,
         "spreadBps": 120.0,
-        "volume24h": 13.94,
+        "volume24h": 9.97,
         "tokenId": "19807745274820218436318664068726385243490453006769046292026430944247457642518",
         "historicalHitProbabilityByDay": [
           0.0,
@@ -3604,12 +3604,12 @@
         "direction": "High",
         "endDate": "2027-01-01",
         "question": "Will the 10-year Treasury yield hit 5.3% before 2027?",
-        "bestBid": 0.023,
-        "bestAsk": 0.069,
+        "bestBid": 0.024,
+        "bestAsk": 0.068,
         "label": "5.3%",
         "strikePct": 5.3,
         "prob": 0.046,
-        "spreadBps": 460.0,
+        "spreadBps": 440.0,
         "volume24h": 77.0,
         "tokenId": "50916940167452423230111583416637354596299099392796523512349392426299850287396",
         "historicalHitProbabilityByDay": [
@@ -5481,12 +5481,12 @@
         "endDate": "2026-12-31",
         "question": "Will the 10-year Treasury yield dip below 3.7% before 2027?",
         "bestBid": 0.006,
-        "bestAsk": 0.015,
+        "bestAsk": 0.014,
         "label": "Below 3.7%",
         "strikePct": 3.7,
-        "prob": 0.0105,
-        "spreadBps": 90.0,
-        "volume24h": 4.02,
+        "prob": 0.01,
+        "spreadBps": 80.0,
+        "volume24h": 7.04,
         "tokenId": "47444534299909833523895770503794407142886446645714999566458266374804914542946",
         "historicalHitProbabilityByDay": [
           0.0,
@@ -7624,12 +7624,12 @@
         "direction": "Low",
         "endDate": "2026-12-31",
         "question": "Will the 10-year Treasury yield dip below 4.5% before 2027?",
-        "bestBid": 0.013,
-        "bestAsk": 0.043,
+        "bestBid": 0.012,
+        "bestAsk": 0.04,
         "label": "Below 4.5%",
         "strikePct": 4.5,
-        "prob": 0.028,
-        "spreadBps": 300.0,
+        "prob": 0.026,
+        "spreadBps": 280.0,
         "volume24h": 0.0,
         "tokenId": "115587788967667516104318780807296106046039485087805648329724993757322582324117",
         "historicalHitProbabilityByDay": [
@@ -8695,242 +8695,162 @@
     ],
     "microstructureTop": [
       {
-        "name": "Fed Decision in January? (25 bps increase)",
-        "prob": 0.745,
-        "spreadBps": 100.0,
-        "volume24h": 225564.76,
-        "liquidity": 938697.6
-      },
-      {
         "name": "Fed Decision in January? (25 bps decrease)",
         "prob": 0.0065,
         "spreadBps": 10.0,
-        "volume24h": 224833.01,
-        "liquidity": 406339.45
+        "volume24h": 226120.68,
+        "liquidity": 405744.3
+      },
+      {
+        "name": "Fed Decision in January? (25 bps increase)",
+        "prob": 0.745,
+        "spreadBps": 100.0,
+        "volume24h": 225104.88,
+        "liquidity": 899318.56
       },
       {
         "name": "Fed Decision in January? (50+ bps decrease)",
         "prob": 0.006,
         "spreadBps": 20.0,
         "volume24h": 213512.09,
-        "liquidity": 236763.89
+        "liquidity": 237460.43
       },
       {
         "name": "Fed Decision in January? (No change)",
         "prob": 0.235,
         "spreadBps": 100.0,
-        "volume24h": 169628.81,
-        "liquidity": 898865.15
+        "volume24h": 170436.56,
+        "liquidity": 859128.44
       },
       {
         "name": "Fed Decision in January? (50+ bps increase)",
         "prob": 0.0125,
         "spreadBps": 10.0,
         "volume24h": 133738.45,
-        "liquidity": 204772.42
+        "liquidity": 205031.2
       },
       {
         "name": "How many Fed rate cuts in 2026? (0 (0 bps))",
-        "prob": 0.9955,
+        "prob": 0.9945,
         "spreadBps": 10.0,
-        "volume24h": 19651.87,
-        "liquidity": 147486.5
+        "volume24h": 20659.07,
+        "liquidity": 148416.77
       },
       {
         "name": "What will Fed Rate hit in 2027? (\u2191 5.5%)",
         "prob": 0.085,
         "spreadBps": 100.0,
         "volume24h": 17849.82,
-        "liquidity": 14945.02
+        "liquidity": 11520.16
       },
       {
         "name": "How many Fed rate cuts in 2026? (1 (25 bps))",
         "prob": 0.0015,
         "spreadBps": 10.0,
         "volume24h": 15323.74,
-        "liquidity": 91945.59
+        "liquidity": 92252.79
       },
       {
         "name": "How many Fed rate cuts in 2026? (2 (50 bps))",
         "prob": 0.0015,
         "spreadBps": 10.0,
         "volume24h": 14506.98,
-        "liquidity": 77781.54
+        "liquidity": 77778.95
       },
       {
         "name": "Fed Decision in March? (25 bps decrease)",
         "prob": 0.0355,
         "spreadBps": 50.0,
         "volume24h": 12930.8,
-        "liquidity": 161726.86
+        "liquidity": 151315.67
       },
       {
-        "name": "Largest Company end of December 2026? (Tesla)",
-        "prob": 0.0005,
-        "spreadBps": 10.0,
-        "volume24h": 11365.7,
-        "liquidity": 166569.42
+        "name": "Fed Decision in April? (25 bps decrease)",
+        "prob": 0.095,
+        "spreadBps": 100.0,
+        "volume24h": 11482.19,
+        "liquidity": 126035.2
       },
       {
         "name": "What will Fed Rate hit in 2027? (\u2193 2.5%)",
         "prob": 0.045,
         "spreadBps": 100.0,
         "volume24h": 9407.37,
-        "liquidity": 31720.99
+        "liquidity": 32765.65
       },
       {
         "name": "US recession by end of 2026?",
         "prob": 0.0125,
         "spreadBps": 30.0,
-        "volume24h": 9221.79,
-        "liquidity": 152332.27
+        "volume24h": 9212.24,
+        "liquidity": 162166.91
       },
       {
         "name": "How high will inflation get in 2026? (Above 4.5%)",
         "prob": 0.0105,
         "spreadBps": 10.0,
         "volume24h": 8468.89,
-        "liquidity": 45317.64
+        "liquidity": 50877.82
       },
       {
-        "name": "Fed Decision in April? (25 bps decrease)",
-        "prob": 0.095,
-        "spreadBps": 100.0,
-        "volume24h": 6859.2,
-        "liquidity": 126786.72
+        "name": "Fed Decision in April? (50+ bps decrease)",
+        "prob": 0.0215,
+        "spreadBps": 90.0,
+        "volume24h": 5986.89,
+        "liquidity": 138506.53
       },
       {
         "name": "What will Fed Rate hit in 2027? (\u2191 5.0%)",
         "prob": 0.315,
         "spreadBps": 100.0,
         "volume24h": 5556.4,
-        "liquidity": 2438.53
+        "liquidity": 2910.8
       },
       {
         "name": "Fed Decision in March? (50+ bps increase)",
         "prob": 0.0085,
         "spreadBps": 10.0,
         "volume24h": 5231.85,
-        "liquidity": 119773.83
+        "liquidity": 125931.75
       },
       {
         "name": "Fed Decision in March? (50+ bps decrease)",
         "prob": 0.0185,
         "spreadBps": 50.0,
         "volume24h": 5133.19,
-        "liquidity": 107710.78
+        "liquidity": 108900.2
       },
       {
         "name": "Fed Decision in April? (No change)",
-        "prob": 0.69,
-        "spreadBps": 200.0,
+        "prob": 0.685,
+        "spreadBps": 100.0,
         "volume24h": 4834.17,
-        "liquidity": 88167.76
+        "liquidity": 88222.49
       },
       {
         "name": "Largest Company end of December 2026? (NVIDIA)",
         "prob": 0.007,
         "spreadBps": 20.0,
         "volume24h": 4815.62,
-        "liquidity": 191593.1
+        "liquidity": 191900.48
       }
     ],
     "orderbookDepths": [
-      {
-        "label": "Fed Decision in January? (25 bps increase)",
-        "bestBid": 0.74,
-        "bestAsk": 0.75,
-        "mid": 0.745,
-        "spreadBps": 100.0,
-        "bidDepth100bps": 134029.17,
-        "askDepth100bps": 10571.47,
-        "slippage5kBuyBps": 50.0,
-        "slippage25kBuyBps": 107.4,
-        "slippage100kBuyBps": 139.3,
-        "topBids": [
-          {
-            "price": 0.74,
-            "usd": 134029.2
-          },
-          {
-            "price": 0.73,
-            "usd": 91207.2
-          },
-          {
-            "price": 0.72,
-            "usd": 32403.0
-          },
-          {
-            "price": 0.71,
-            "usd": 5648.0
-          },
-          {
-            "price": 0.7,
-            "usd": 2729.7
-          },
-          {
-            "price": 0.69,
-            "usd": 4695.3
-          },
-          {
-            "price": 0.68,
-            "usd": 142.8
-          },
-          {
-            "price": 0.67,
-            "usd": 964.8
-          }
-        ],
-        "topAsks": [
-          {
-            "price": 0.75,
-            "usd": 10571.5
-          },
-          {
-            "price": 0.76,
-            "usd": 173527.5
-          },
-          {
-            "price": 0.77,
-            "usd": 1702716.7
-          },
-          {
-            "price": 0.78,
-            "usd": 7272.9
-          },
-          {
-            "price": 0.79,
-            "usd": 3686.1
-          },
-          {
-            "price": 0.8,
-            "usd": 7021.6
-          },
-          {
-            "price": 0.81,
-            "usd": 4050.0
-          },
-          {
-            "price": 0.82,
-            "usd": 4108.2
-          }
-        ]
-      },
       {
         "label": "Fed Decision in January? (25 bps decrease)",
         "bestBid": 0.006,
         "bestAsk": 0.007,
         "mid": 0.0065,
         "spreadBps": 10.0,
-        "bidDepth100bps": 14425.19,
-        "askDepth100bps": 1953.33,
-        "slippage5kBuyBps": 95.3,
-        "slippage25kBuyBps": 582.8,
-        "slippage100kBuyBps": 2065.6,
+        "bidDepth100bps": 14423.57,
+        "askDepth100bps": 1948.08,
+        "slippage5kBuyBps": 95.7,
+        "slippage25kBuyBps": 584.1,
+        "slippage100kBuyBps": 2069.1,
         "topBids": [
           {
             "price": 0.006,
-            "usd": 2921.5
+            "usd": 2919.9
           },
           {
             "price": 0.005,
@@ -8956,11 +8876,11 @@
         "topAsks": [
           {
             "price": 0.007,
-            "usd": 540.6
+            "usd": 535.4
           },
           {
             "price": 0.008,
-            "usd": 595.2
+            "usd": 594.9
           },
           {
             "price": 0.009,
@@ -8984,7 +8904,87 @@
           },
           {
             "price": 0.014,
-            "usd": 14.5
+            "usd": 14.8
+          }
+        ]
+      },
+      {
+        "label": "Fed Decision in January? (25 bps increase)",
+        "bestBid": 0.74,
+        "bestAsk": 0.75,
+        "mid": 0.745,
+        "spreadBps": 100.0,
+        "bidDepth100bps": 133300.51,
+        "askDepth100bps": 10399.75,
+        "slippage5kBuyBps": 50.0,
+        "slippage25kBuyBps": 108.1,
+        "slippage100kBuyBps": 139.5,
+        "topBids": [
+          {
+            "price": 0.74,
+            "usd": 133300.5
+          },
+          {
+            "price": 0.73,
+            "usd": 90877.7
+          },
+          {
+            "price": 0.72,
+            "usd": 68741.5
+          },
+          {
+            "price": 0.71,
+            "usd": 4219.5
+          },
+          {
+            "price": 0.7,
+            "usd": 2729.7
+          },
+          {
+            "price": 0.69,
+            "usd": 4695.3
+          },
+          {
+            "price": 0.68,
+            "usd": 142.8
+          },
+          {
+            "price": 0.67,
+            "usd": 964.8
+          }
+        ],
+        "topAsks": [
+          {
+            "price": 0.75,
+            "usd": 10399.7
+          },
+          {
+            "price": 0.76,
+            "usd": 133570.2
+          },
+          {
+            "price": 0.77,
+            "usd": 1528091.8
+          },
+          {
+            "price": 0.78,
+            "usd": 7335.3
+          },
+          {
+            "price": 0.79,
+            "usd": 3639.5
+          },
+          {
+            "price": 0.8,
+            "usd": 6860.8
+          },
+          {
+            "price": 0.81,
+            "usd": 4050.0
+          },
+          {
+            "price": 0.82,
+            "usd": 4108.2
           }
         ]
       },
@@ -8994,23 +8994,23 @@
         "bestAsk": 0.007,
         "mid": 0.006,
         "spreadBps": 20.0,
-        "bidDepth100bps": 11060.08,
-        "askDepth100bps": 738.5,
-        "slippage5kBuyBps": 248.5,
-        "slippage25kBuyBps": 1068.1,
-        "slippage100kBuyBps": 3245.8,
+        "bidDepth100bps": 11090.08,
+        "askDepth100bps": 740.07,
+        "slippage5kBuyBps": 248.3,
+        "slippage25kBuyBps": 1067.5,
+        "slippage100kBuyBps": 3244.5,
         "topBids": [
           {
             "price": 0.005,
-            "usd": 1997.6
+            "usd": 2009.6
           },
           {
             "price": 0.004,
-            "usd": 488.6
+            "usd": 497.6
           },
           {
             "price": 0.003,
-            "usd": 1387.1
+            "usd": 1396.1
           },
           {
             "price": 0.002,
@@ -9028,7 +9028,7 @@
           },
           {
             "price": 0.008,
-            "usd": 67.7
+            "usd": 67.5
           },
           {
             "price": 0.009,
@@ -9040,7 +9040,7 @@
           },
           {
             "price": 0.011,
-            "usd": 77.6
+            "usd": 78.9
           },
           {
             "price": 0.012,
@@ -9048,7 +9048,7 @@
           },
           {
             "price": 0.013,
-            "usd": 4.7
+            "usd": 5.2
           },
           {
             "price": 0.014,
@@ -9062,27 +9062,27 @@
         "bestAsk": 0.24,
         "mid": 0.235,
         "spreadBps": 100.0,
-        "bidDepth100bps": 5425.15,
-        "askDepth100bps": 5358.0,
+        "bidDepth100bps": 5432.24,
+        "askDepth100bps": 21145.55,
         "slippage5kBuyBps": 50.0,
-        "slippage25kBuyBps": 127.9,
-        "slippage100kBuyBps": 376.7,
+        "slippage25kBuyBps": 64.9,
+        "slippage100kBuyBps": 282.3,
         "topBids": [
           {
             "price": 0.23,
-            "usd": 5425.2
+            "usd": 5432.2
           },
           {
             "price": 0.22,
-            "usd": 55381.3
+            "usd": 54361.3
           },
           {
             "price": 0.21,
-            "usd": 470377.3
+            "usd": 454168.4
           },
           {
             "price": 0.2,
-            "usd": 1104.5
+            "usd": 1102.1
           },
           {
             "price": 0.19,
@@ -9104,35 +9104,35 @@
         "topAsks": [
           {
             "price": 0.24,
-            "usd": 5358.0
+            "usd": 21145.5
           },
           {
             "price": 0.25,
-            "usd": 41256.9
+            "usd": 31201.0
           },
           {
             "price": 0.26,
-            "usd": 25296.8
+            "usd": 26785.3
           },
           {
             "price": 0.27,
-            "usd": 1552.2
+            "usd": 1603.0
           },
           {
             "price": 0.28,
-            "usd": 1699.2
+            "usd": 1139.2
           },
           {
             "price": 0.29,
-            "usd": 1793.2
+            "usd": 1860.2
           },
           {
             "price": 0.3,
-            "usd": 3450.2
+            "usd": 1950.2
           },
           {
             "price": 0.31,
-            "usd": 2290.0
+            "usd": 2352.0
           }
         ]
       },
@@ -9142,11 +9142,11 @@
         "bestAsk": 0.013,
         "mid": 0.0125,
         "spreadBps": 10.0,
-        "bidDepth100bps": 8895.54,
-        "askDepth100bps": 282.66,
-        "slippage5kBuyBps": 346.6,
-        "slippage25kBuyBps": 1220.5,
-        "slippage100kBuyBps": 3628.4,
+        "bidDepth100bps": 8693.44,
+        "askDepth100bps": 281.34,
+        "slippage5kBuyBps": 346.8,
+        "slippage25kBuyBps": 1221.0,
+        "slippage100kBuyBps": 3629.6,
         "topBids": [
           {
             "price": 0.012,
@@ -9154,11 +9154,11 @@
           },
           {
             "price": 0.011,
-            "usd": 842.7
+            "usd": 644.7
           },
           {
             "price": 0.01,
-            "usd": 874.1
+            "usd": 873.1
           },
           {
             "price": 0.009,
@@ -9192,11 +9192,11 @@
           },
           {
             "price": 0.015,
-            "usd": 47.6
+            "usd": 46.9
           },
           {
             "price": 0.016,
-            "usd": 67.5
+            "usd": 67.2
           },
           {
             "price": 0.017,
@@ -9261,7 +9261,7 @@
   },
   "options": {
     "tlt": {
-      "asOf": "2026-12-12",
+      "asOf": "2026-12-13",
       "symbol": "TLT",
       "spot": 81.78,
       "expiration": "2027-01-15",
@@ -9544,7 +9544,7 @@
       ]
     },
     "spy": {
-      "asOf": "2026-12-12",
+      "asOf": "2026-12-13",
       "symbol": "SPY",
       "spot": 705.29,
       "expiration": "2027-01-15",
@@ -11477,7 +11477,7 @@
     }
   ],
   "scorecard": {
-    "policyAlignment": 85.6,
+    "policyAlignment": 60.0,
     "macroGrowth": 72.5,
     "fundingLiquidity": 75.0,
     "creditAppetite": 0.5,
