@@ -63,16 +63,36 @@ nav a:hover, .site-footer a:hover { text-decoration: underline; }
 .about { display: grid; grid-template-columns: 1fr 2fr; gap: 1rem; padding: 2.4rem 0 3rem; }
 .about p { max-width: 61ch; color: var(--muted); }
 .site-footer { display: flex; justify-content: space-between; align-items: baseline; gap: .55rem 1.1rem; flex-wrap: wrap; border-top: 1px solid var(--rule); padding: 1rem 0 1.6rem; font-size: .8rem; color: var(--muted); }
-.study-intro { max-width: 850px; padding: 3rem 0 1.3rem; }
-.study-intro h1 { font: 400 clamp(3.6rem, 7.6vw, 7.2rem)/.94 var(--serif); letter-spacing: -.035em; margin: .5rem 0 .8rem; }
-.study-intro > p:last-child { color: var(--muted); max-width: 62ch; }
-.finding { background: var(--panel); border-left: 3px solid var(--accent); padding: 1rem 1.15rem; }
+.study-hero {
+  margin: 2rem 0 1.5rem;
+  padding: clamp(1.4rem, 5vw, 3.5rem);
+  background: var(--ink);
+  color: var(--white);
+}
+
+.study-hero .eyebrow { color: #f0a592; }
+
+.study-hero h1 {
+  max-width: 23ch;
+  margin: .42rem 0 1rem;
+  font: 400 clamp(2.9rem, 6.5vw, 6rem)/.95 var(--serif);
+  letter-spacing: -.032em;
+  text-wrap: balance;
+}
+
+.study-hero > p:not(.eyebrow) {
+  max-width: 67ch;
+  color: #d8e0da;
+  font-size: clamp(.91rem, 1.6vw, 1.04rem);
+}
+
+.finding { background: var(--panel); border-inline-start: 3px solid #336864; padding: 1rem 1.15rem; }
 .finding p:last-child { margin-top: .25rem; }
 .study-section { padding: 2.15rem 0; border-bottom: 1px solid var(--rule); }
 .section-heading { display: flex; justify-content: space-between; align-items: baseline; flex-wrap: wrap; gap: .4rem 1rem; }
 .study-section p + p, .study-section h2 + p, .section-heading + p { margin-top: .55rem; }
 .study-section p { max-width: 78ch; }
-.chart-frame { margin-top: 1rem; padding: 1rem 1.25rem; background: #fffdf7; border: 1px solid var(--rule); }
+.chart-frame { min-width: 0; margin-top: 1rem; padding: clamp(.8rem, 2.5vw, 1.65rem); background: var(--white); border: 1px solid var(--rule); }
 .chart-actions { display: flex; align-items: center; flex-wrap: wrap; gap: .5rem; }
 .chart-actions button { background: transparent; color: var(--ink); border: 1px solid var(--rule); border-radius: 2px; padding: .4rem .65rem; font: 700 .78rem var(--sans); cursor: pointer; }
 .chart-actions button[aria-pressed="true"] { color: var(--white); background: var(--ink); border-color: var(--ink); }
@@ -85,9 +105,9 @@ nav a:hover, .site-footer a:hover { text-decoration: underline; }
 table { border-collapse: collapse; margin-top: .5rem; font-size: .85rem; font-variant-numeric: tabular-nums; }
 th, td { padding: .32rem .65rem .32rem 0; border-bottom: 1px solid var(--rule); text-align: right; }
 th:first-child, td:first-child { text-align: left; }
-.metrics { display: grid; grid-template-columns: repeat(4, minmax(0, 1fr)); margin: .9rem 0; border-block: 1px solid var(--rule); }
-.metrics div { min-width: 0; padding: .7rem .75rem .75rem 0; }
-.metrics div + div { padding-left: .75rem; border-left: 1px solid var(--rule); }
+.metrics { display: grid; grid-template-columns: repeat(auto-fit, minmax(min(165px, 100%), 1fr)); margin: .9rem 0; border-block: 1px solid var(--rule); }
+.metrics div { min-width: 0; padding: .9rem 1rem; }
+.metrics div + div { border-inline-start: 1px solid var(--rule); }
 .metrics dt { color: var(--muted); font-size: .77rem; }
 .metrics dd { font: 400 clamp(1.65rem, 4vw, 2.75rem)/1.1 var(--serif); margin-top: .15rem; }
 .methodology { border-bottom: 0; }
@@ -112,13 +132,16 @@ th:first-child, td:first-child { text-align: left; }
   .wordmark span { width: 24px; height: 24px; font-size: 15px; }
   nav { gap: .65rem; }
   nav a { font-size: .73rem; }
-  .chart-frame { padding: .8rem; }
   .chart { height: 245px; }
   .preview-chart { height: 175px; }
   .metrics { grid-template-columns: repeat(2, minmax(0, 1fr)); }
-  .metrics div:nth-child(3) { border-left: 0; padding-left: 0; }
+  .metrics div:nth-child(2n + 1) { border-inline-start: 0; }
   .metrics div:nth-child(n + 3) { border-top: 1px solid var(--rule); }
 }
+@media (max-width: 660px) {
+  .study-hero { margin-top: 1rem; }
+}
+
 @media (prefers-reduced-motion: reduce) {
   html { scroll-behavior: auto; }
 }
@@ -127,17 +150,38 @@ th:first-child, td:first-child { text-align: left; }
 .project-tools { font-size: .75rem; font-weight: 600; }
 .featured-copy > .project-tools { margin-top: .7rem; }
 .project > .project-tools { color: var(--muted); margin: 0 0 .8rem; }
-.study-nav { flex-wrap: wrap; row-gap: .25rem; }
+.study-nav { flex-wrap: wrap; gap: .25rem clamp(.75rem, 2vw, 1.5rem); }
+.study-nav a { padding-block: .45rem; }
 .study-nav a[aria-current="page"] { color: var(--accent); text-decoration: underline; }
-.study-header .header-inner { flex-wrap: wrap; padding-block: .65rem; }
+.study-header .header-inner { flex-wrap: wrap; gap: .65rem 1.5rem; padding-block: .65rem; }
 .study-header .wordmark { white-space: nowrap; }
-.chart-frame figcaption { font-weight: 600; }
+.chart-frame figcaption {
+  font: 400 clamp(1.6rem, 3vw, 2.35rem)/1.05 var(--serif);
+  letter-spacing: -.018em;
+}
+@media (max-width: 460px) {
+  .study-hero h1 { font-size: clamp(2.25rem, 10.4vw, 2.85rem); }
+  .study-nav {
+    width: 100%;
+    display: grid;
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+  }
+  .study-nav a { padding-block: .3rem; }
+}
 .legend .threshold::before { border-top: 2px dashed #8b6331; }
 .legend .third::before { border-top: 2px solid #695a91; }
 .legend .fourth::before { border-top: 2px dotted #8b6331; }
-.lab-controls { display: grid; gap: 1.25rem; grid-template-columns: repeat(auto-fit, minmax(min(230px, 100%), 1fr)); margin-block: 1rem; }
+.lab-controls {
+  display: grid;
+  gap: 1rem 1.35rem;
+  grid-template-columns: repeat(auto-fit, minmax(min(200px, 100%), 1fr));
+  margin-block: 1rem;
+  padding: .9rem 1rem;
+  background: var(--panel);
+}
 .lab-controls label { display: grid; gap: .55rem; font-size: .88rem; }
 .lab-controls input { width: 100%; accent-color: var(--accent); }
+.lab-controls input:focus-visible { outline: 2px solid var(--accent); outline-offset: 3px; }
 .lab-controls output { color: var(--accent); font-size: 1rem; font-weight: 700; }
 .data-table { overflow-x: auto; }
 .data-table table { width: 100%; }
