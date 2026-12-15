@@ -1,36 +1,20 @@
 {
   "meta": {
-    "generatedAtUtc": "2026-12-13 18:22 UTC",
-    "latestMarketDate": "2026-12-10",
-    "historyStart": "2025-12-11"
+    "generatedAtUtc": "2026-12-15 16:02 UTC",
+    "latestMarketDate": "2026-12-14",
+    "historyStart": "2025-12-15"
   },
   "snapshot": {
-    "date": "2026-12-10",
-    "sofr": 4.15,
+    "date": "2026-12-14",
+    "sofr": 4.14,
     "iorb": 4.15,
     "effr": 4.14,
-    "sofrMinusIorbBps": 0.0,
-    "sofrMinusEffrBps": 1.0,
-    "sofrMinusIorbPctile": 67.1,
+    "sofrMinusIorbBps": -1.0,
+    "sofrMinusEffrBps": 0.0,
+    "sofrMinusIorbPctile": 51.0,
     "spreadP90Bps": 4.0
   },
   "history": [
-    {
-      "date": "2025-12-11",
-      "sofr": 3.66,
-      "iorb": 3.65,
-      "effr": 3.64,
-      "sofrMinusIorbBps": 1.0,
-      "sofrMinusEffrBps": 2.0
-    },
-    {
-      "date": "2025-12-12",
-      "sofr": 3.67,
-      "iorb": 3.65,
-      "effr": 3.64,
-      "sofrMinusIorbBps": 2.0,
-      "sofrMinusEffrBps": 3.0
-    },
     {
       "date": "2025-12-15",
       "sofr": 3.75,
@@ -2006,6 +1990,22 @@
       "effr": 4.14,
       "sofrMinusIorbBps": 0.0,
       "sofrMinusEffrBps": 1.0
+    },
+    {
+      "date": "2026-12-11",
+      "sofr": 4.13,
+      "iorb": 4.15,
+      "effr": 4.14,
+      "sofrMinusIorbBps": -2.0,
+      "sofrMinusEffrBps": -1.0
+    },
+    {
+      "date": "2026-12-14",
+      "sofr": 4.14,
+      "iorb": 4.15,
+      "effr": 4.14,
+      "sofrMinusIorbBps": -1.0,
+      "sofrMinusEffrBps": 0.0
     }
   ],
   "eventStudy": {
