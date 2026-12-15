@@ -1,6 +1,6 @@
 {
   "meta": {
-    "generatedAtUtc": "2026-12-15 16:02 UTC",
+    "generatedAtUtc": "2026-12-15 16:07 UTC",
     "latestMarketDate": "2026-12-11",
     "cpiDate": "2026-11-01",
     "tipsDate": "2026-12-11",
@@ -11,9 +11,9 @@
     "tips10": 2.79,
     "tips10Pctile": 92.1,
     "breakeven10": 2.08,
-    "gldLatest": 338.46,
-    "gdxLatest": 76.69,
-    "slvLatest": 38.72,
+    "gldLatest": 338.59,
+    "gdxLatest": 76.8,
+    "slvLatest": 38.785,
     "rollingBetaLatest": -0.248,
     "rollingGdxBetaLatest": -0.434,
     "residual60dPct": -11.118,
