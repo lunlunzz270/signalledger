@@ -9,11 +9,6 @@ on:
     paths-ignore:
       - 'data/**'
 
-permissions:
-  contents: write
-  pages: write
-  id-token: write
-
 concurrency:
   group: signal-ledger-pages
   cancel-in-progress: false
@@ -23,9 +18,8 @@ jobs:
     if: github.ref_name == github.event.repository.default_branch
     runs-on: ubuntu-latest
     timeout-minutes: 20
-    environment:
-      name: github-pages
-      url: ${{ steps.deployment.outputs.page_url }}
+    permissions:
+      contents: write
     steps:
       - uses: actions/checkout@v4
       - uses: actions/setup-python@v5
@@ -59,7 +53,6 @@ jobs:
             git -c user.name="github-actions[bot]" -c user.email="github-actions[bot]@users.noreply.github.com" commit -m "chore: refresh market data"
             git push origin "HEAD:$GITHUB_REF_NAME"
           fi
-      - uses: actions/configure-pages@v5
       - name: Stage website files
         run: |
           mkdir -p _site
@@ -68,6 +61,27 @@ jobs:
       - uses: actions/upload-pages-artifact@v4
         with:
           path: _site
+
+  deploy:
+    needs: update-data
+    runs-on: ubuntu-latest
+    timeout-minutes: 25
+    permissions:
+      pages: write
+      id-token: write
+    environment:
+      name: github-pages
+      url: ${{ steps.deployment.outputs.page_url || steps.retry.outputs.page_url }}
+    steps:
+      - uses: actions/configure-pages@v5
       - name: Deploy refreshed website
         id: deployment
+        continue-on-error: true
+        uses: actions/deploy-pages@v4
+      - name: Wait before retrying Pages deployment
+        if: steps.deployment.outcome == 'failure'
+        run: sleep 60
+      - name: Retry Pages deployment
+        id: retry
+        if: steps.deployment.outcome == 'failure'
         uses: actions/deploy-pages@v4
