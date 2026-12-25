@@ -1,20 +1,20 @@
 {
   "meta": {
-    "generatedAtUtc": "2026-12-24 02:39 UTC",
+    "generatedAtUtc": "2026-12-25 02:35 UTC",
     "latestMarketDate": "2026-12-22",
     "lastPairedDate": "2026-12-22",
     "optionsSource": "Yahoo Finance",
     "recessionModel": "Daily approximation of the NY Fed monthly yield-curve model",
-    "predictionMarketDate": "2026-12-23",
-    "fundingDate": "2026-12-22"
+    "predictionMarketDate": "2026-12-24",
+    "fundingDate": "2026-12-23"
   },
   "snapshot": {
-    "sofr": 4.17,
+    "sofr": 4.19,
     "effr": 4.14,
     "iorb": 4.15,
-    "onRrpBn": 1.415,
-    "zqImpliedRate": 4.0675,
-    "ffImpliedMoveBps": -7.2,
+    "onRrpBn": 0.85,
+    "zqImpliedRate": 4.17,
+    "ffImpliedMoveBps": 3.0,
     "dgs10": 5.02,
     "dgs2": 4.85,
     "dgs3mo": 4.45,
@@ -23,18 +23,18 @@
     "probitRecessionProb": 0.1527,
     "tips10": 2.86,
     "breakeven10": 2.17,
-    "hyOasPct": 3.58,
-    "hyOasPercentile": 95.3,
-    "vix": 15.68,
+    "hyOasPct": 3.55,
+    "hyOasPercentile": 94.8,
+    "vix": 14.82,
     "cpiYoYPct": 3.73,
     "basisZScore": 1.27,
-    "sofrMinusIorbBps": 2.0
+    "sofrMinusIorbBps": 4.0
   },
   "polymarket": {
     "fedCutsEvent": {
       "title": "How many Fed rate cuts in 2026?",
       "endDate": "2027-01-01",
-      "volumeTotal": 57759463.0,
+      "volumeTotal": 57761770.0,
       "expectedCutsBps": 0.85,
       "buckets": [
         {
@@ -42,7 +42,7 @@
           "prob": 0.9975,
           "bps": 0,
           "spreadBps": 10.0,
-          "volume24h": 8491.79,
+          "volume24h": 498.73,
           "tokenId": "12403602920039269077597917340921667997547115084613238528792639013246536343316"
         },
         {
@@ -50,7 +50,7 @@
           "prob": 0.0015,
           "bps": 25,
           "spreadBps": 10.0,
-          "volume24h": 1663.15,
+          "volume24h": 3331.71,
           "tokenId": "113379839734351069617987084078322474966003108854908079701423911002443710490196"
         },
         {
@@ -58,7 +58,7 @@
           "prob": 0.0005,
           "bps": 50,
           "spreadBps": 10.0,
-          "volume24h": 4.0,
+          "volume24h": 0.0,
           "tokenId": "72535544017897924722695722172278828562733090748474862987195303914909938482758"
         },
         {
@@ -66,7 +66,7 @@
           "prob": 0.0005,
           "bps": 75,
           "spreadBps": 10.0,
-          "volume24h": 7.4,
+          "volume24h": 205.23,
           "tokenId": "95835705062472305459663741402900736177330733688944910993896545106260819635212"
         },
         {
@@ -82,7 +82,7 @@
           "prob": 0.0005,
           "bps": 125,
           "spreadBps": 10.0,
-          "volume24h": 0.0,
+          "volume24h": 25.0,
           "tokenId": "29213252446661789250484965446100709214117256176608501943249094649759520097655"
         },
         {
@@ -108,12 +108,12 @@
       "prob": 0.305,
       "endDate": "2027-12-31",
       "slug": "us-recession-by-end-of-2027-20260807185409760",
-      "asOf": "2026-12-23",
+      "asOf": "2026-12-24",
       "bestBid": 0.3,
       "bestAsk": 0.31,
       "spreadBps": 100.0,
-      "volumeTotal": 76767.0,
-      "volume24h": 51.0
+      "volumeTotal": 76769.0,
+      "volume24h": 1.43
     },
     "treasuryTargets": [
       {
@@ -1466,7 +1466,7 @@
         "strikePct": 5.5,
         "prob": 0.006,
         "spreadBps": 40.0,
-        "volume24h": 5.0,
+        "volume24h": 0.0,
         "tokenId": "108315584853799729838614333748063377472256875592940383916811669252949563879956",
         "historicalHitProbabilityByDay": [
           0.0,
@@ -1729,11 +1729,11 @@
         "endDate": "2027-01-01",
         "question": "Will the 10-year Treasury yield hit 5.7% before 2027?",
         "bestBid": 0.002,
-        "bestAsk": 0.018,
+        "bestAsk": 0.016,
         "label": "5.7%",
         "strikePct": 5.7,
-        "prob": 0.01,
-        "spreadBps": 160.0,
+        "prob": 0.009,
+        "spreadBps": 140.0,
         "volume24h": 0.0,
         "tokenId": "19807745274820218436318664068726385243490453006769046292026430944247457642518",
         "historicalHitProbabilityByDay": [
@@ -2002,7 +2002,7 @@
         "strikePct": 6.0,
         "prob": 0.0015,
         "spreadBps": 10.0,
-        "volume24h": 336.39,
+        "volume24h": 0.0,
         "tokenId": "33659372827600316727835785655881220724422400527200618608139639039116681963297",
         "historicalHitProbabilityByDay": [
           0.0,
@@ -3068,12 +3068,12 @@
         "direction": "High",
         "endDate": "2027-01-01",
         "question": "Will the 10-year Treasury yield hit 5.4% before 2027?",
-        "bestBid": 0.006,
+        "bestBid": 0.004,
         "bestAsk": 0.017,
         "label": "5.4%",
         "strikePct": 5.4,
-        "prob": 0.0115,
-        "spreadBps": 110.0,
+        "prob": 0.0105,
+        "spreadBps": 130.0,
         "volume24h": 0.0,
         "tokenId": "107662465612284217008576526052833129774571850056557216303209539315938038146517",
         "historicalHitProbabilityByDay": [
@@ -3610,7 +3610,7 @@
         "strikePct": 5.3,
         "prob": 0.015,
         "spreadBps": 180.0,
-        "volume24h": 20.99,
+        "volume24h": 0.0,
         "tokenId": "50916940167452423230111583416637354596299099392796523512349392426299850287396",
         "historicalHitProbabilityByDay": [
           0.0,
@@ -4140,13 +4140,13 @@
         "direction": "Low",
         "endDate": "2026-12-31",
         "question": "Will the 10-year Treasury yield dip below 3.5% before 2027?",
-        "bestBid": 0.003,
-        "bestAsk": 0.01,
+        "bestBid": 0.001,
+        "bestAsk": 0.008,
         "label": "Below 3.5%",
         "strikePct": 3.5,
-        "prob": 0.0065,
+        "prob": 0.0045,
         "spreadBps": 70.0,
-        "volume24h": 0.0,
+        "volume24h": 244.76,
         "tokenId": "22843583070085866499779544111634722619527116140422802430947064336485548248817",
         "historicalHitProbabilityByDay": [
           0.0,
@@ -4676,13 +4676,13 @@
         "direction": "Low",
         "endDate": "2026-12-31",
         "question": "Will the 10-year Treasury yield dip below 2.0% before 2027?",
-        "bestBid": 0.003,
+        "bestBid": 0.002,
         "bestAsk": 0.009,
         "label": "Below 2.0%",
         "strikePct": 2.0,
-        "prob": 0.006,
-        "spreadBps": 60.0,
-        "volume24h": 5.94,
+        "prob": 0.0055,
+        "spreadBps": 70.0,
+        "volume24h": 144.06,
         "tokenId": "52157149300174818059363426658218018250717387200396727951520298136135654337625",
         "historicalHitProbabilityByDay": [
           0.0,
@@ -4950,7 +4950,7 @@
         "strikePct": 1.0,
         "prob": 0.004,
         "spreadBps": 40.0,
-        "volume24h": 666.67,
+        "volume24h": 28.31,
         "tokenId": "57362872515996779646330392792968364197447194546322339120726729263378672989286",
         "historicalHitProbabilityByDay": [
           0.0,
@@ -5481,12 +5481,12 @@
         "endDate": "2026-12-31",
         "question": "Will the 10-year Treasury yield dip below 3.7% before 2027?",
         "bestBid": 0.002,
-        "bestAsk": 0.007,
+        "bestAsk": 0.006,
         "label": "Below 3.7%",
         "strikePct": 3.7,
-        "prob": 0.0045,
-        "spreadBps": 50.0,
-        "volume24h": 443.16,
+        "prob": 0.004,
+        "spreadBps": 40.0,
+        "volume24h": 0.0,
         "tokenId": "47444534299909833523895770503794407142886446645714999566458266374804914542946",
         "historicalHitProbabilityByDay": [
           0.0,
@@ -5749,12 +5749,12 @@
         "endDate": "2026-12-31",
         "question": "Will the 10-year Treasury yield dip below 3.8% before 2027?",
         "bestBid": 0.003,
-        "bestAsk": 0.008,
+        "bestAsk": 0.02,
         "label": "Below 3.8%",
         "strikePct": 3.8,
-        "prob": 0.0055,
-        "spreadBps": 50.0,
-        "volume24h": 157.39,
+        "prob": 0.0115,
+        "spreadBps": 170.0,
+        "volume24h": 361.88,
         "tokenId": "9347111990487733900636918391489984417162545174162283131843493265461066742663",
         "historicalHitProbabilityByDay": [
           0.0,
@@ -6016,13 +6016,13 @@
         "direction": "Low",
         "endDate": "2026-12-31",
         "question": "Will the 10-year Treasury yield dip below 3.9% before 2027?",
-        "bestBid": 0.003,
-        "bestAsk": 0.007,
+        "bestBid": 0.002,
+        "bestAsk": 0.011,
         "label": "Below 3.9%",
         "strikePct": 3.9,
-        "prob": 0.005,
-        "spreadBps": 40.0,
-        "volume24h": 80.9,
+        "prob": 0.0065,
+        "spreadBps": 90.0,
+        "volume24h": 109.97,
         "tokenId": "98460221163491257582561784482909447764170654893388981688283099290558156631581",
         "historicalHitProbabilityByDay": [
           0.0,
@@ -6284,13 +6284,13 @@
         "direction": "Low",
         "endDate": "2026-12-31",
         "question": "Will the 10-year Treasury yield dip below 4.6% before 2027?",
-        "bestBid": 0.005,
-        "bestAsk": 0.021,
+        "bestBid": 0.007,
+        "bestAsk": 0.042,
         "label": "Below 4.6%",
         "strikePct": 4.6,
-        "prob": 0.013,
-        "spreadBps": 160.0,
-        "volume24h": 575.85,
+        "prob": 0.0245,
+        "spreadBps": 350.0,
+        "volume24h": 57.93,
         "tokenId": "14458236935441980416702298545156691943978416610154669252189355802825560494869",
         "historicalHitProbabilityByDay": [
           0.0,
@@ -6552,13 +6552,13 @@
         "direction": "Low",
         "endDate": "2026-12-31",
         "question": "Will the 10-year Treasury yield dip below 4.7% before 2027?",
-        "bestBid": 0.021,
-        "bestAsk": 0.034,
+        "bestBid": 0.02,
+        "bestAsk": 0.021,
         "label": "Below 4.7%",
         "strikePct": 4.7,
-        "prob": 0.0275,
-        "spreadBps": 130.0,
-        "volume24h": 818.02,
+        "prob": 0.0205,
+        "spreadBps": 10.0,
+        "volume24h": 332.93,
         "tokenId": "105575247226199211851144666383079625619226355982423363763955341652109592949985",
         "historicalHitProbabilityByDay": [
           0.0,
@@ -6821,12 +6821,12 @@
         "endDate": "2026-12-31",
         "question": "Will the 10-year Treasury yield dip below 4.1% before 2027?",
         "bestBid": 0.001,
-        "bestAsk": 0.015,
+        "bestAsk": 0.016,
         "label": "Below 4.1%",
         "strikePct": 4.1,
-        "prob": 0.008,
-        "spreadBps": 140.0,
-        "volume24h": 223.91,
+        "prob": 0.0085,
+        "spreadBps": 150.0,
+        "volume24h": 0.0,
         "tokenId": "11797829177249130751321130966633883625216578029615811573786065330150961482600",
         "historicalHitProbabilityByDay": [
           0.0,
@@ -7088,13 +7088,13 @@
         "direction": "Low",
         "endDate": "2026-12-31",
         "question": "Will the 10-year Treasury yield dip below 4.4% before 2027?",
-        "bestBid": 0.009,
-        "bestAsk": 0.039,
+        "bestBid": 0.002,
+        "bestAsk": 0.03,
         "label": "Below 4.4%",
         "strikePct": 4.4,
-        "prob": 0.024,
-        "spreadBps": 300.0,
-        "volume24h": 1056.04,
+        "prob": 0.016,
+        "spreadBps": 280.0,
+        "volume24h": 13.83,
         "tokenId": "91031976950191216975776783306691350602085701210559510601233870478855839692221",
         "historicalHitProbabilityByDay": [
           0.0,
@@ -7356,13 +7356,13 @@
         "direction": "Low",
         "endDate": "2026-12-31",
         "question": "Will the 10-year Treasury yield dip below 4.2% before 2027?",
-        "bestBid": 0.009,
-        "bestAsk": 0.027,
+        "bestBid": 0.01,
+        "bestAsk": 0.02,
         "label": "Below 4.2%",
         "strikePct": 4.2,
-        "prob": 0.018,
-        "spreadBps": 180.0,
-        "volume24h": 8256.38,
+        "prob": 0.015,
+        "spreadBps": 100.0,
+        "volume24h": 248.83,
         "tokenId": "42840903890643766721780657230749146728767244709620425387047732937391587397865",
         "historicalHitProbabilityByDay": [
           0.0,
@@ -7624,13 +7624,13 @@
         "direction": "Low",
         "endDate": "2026-12-31",
         "question": "Will the 10-year Treasury yield dip below 4.5% before 2027?",
-        "bestBid": 0.011,
-        "bestAsk": 0.031,
+        "bestBid": 0.008,
+        "bestAsk": 0.028,
         "label": "Below 4.5%",
         "strikePct": 4.5,
-        "prob": 0.021,
+        "prob": 0.018,
         "spreadBps": 200.0,
-        "volume24h": 6661.53,
+        "volume24h": 80.25,
         "tokenId": "115587788967667516104318780807296106046039485087805648329724993757322582324117",
         "historicalHitProbabilityByDay": [
           0.0,
@@ -7892,13 +7892,13 @@
         "direction": "Low",
         "endDate": "2026-12-31",
         "question": "Will the 10-year Treasury yield dip below 4.3% before 2027?",
-        "bestBid": 0.011,
-        "bestAsk": 0.046,
+        "bestBid": 0.007,
+        "bestAsk": 0.04,
         "label": "Below 4.3%",
         "strikePct": 4.3,
-        "prob": 0.0285,
-        "spreadBps": 350.0,
-        "volume24h": 1824.5,
+        "prob": 0.0235,
+        "spreadBps": 330.0,
+        "volume24h": 20.0,
         "tokenId": "34230006887909506414497009695749527712807325690979659822077655532057850515702",
         "historicalHitProbabilityByDay": [
           0.0,
@@ -8160,13 +8160,13 @@
         "direction": "Low",
         "endDate": "2027-01-01",
         "question": "Will the 10-year Treasury yield dip below 4.8% before 2027?",
-        "bestBid": 0.015,
-        "bestAsk": 0.066,
+        "bestBid": 0.008,
+        "bestAsk": 0.038,
         "label": "Below 4.8%",
         "strikePct": 4.8,
-        "prob": 0.0405,
-        "spreadBps": 510.0,
-        "volume24h": 0.0,
+        "prob": 0.023,
+        "spreadBps": 300.0,
+        "volume24h": 298.89,
         "tokenId": "46392425875322659455120659140993711053391546329063839911326661297654105525456",
         "historicalHitProbabilityByDay": [
           0.0,
@@ -8695,384 +8695,296 @@
     ],
     "microstructureTop": [
       {
-        "name": "Fed Decision in January? (50+ bps increase)",
-        "prob": 0.0095,
-        "spreadBps": 10.0,
-        "volume24h": 432327.79,
-        "liquidity": 238053.47
-      },
-      {
-        "name": "Fed Decision in January? (No change)",
-        "prob": 0.105,
-        "spreadBps": 100.0,
-        "volume24h": 362274.21,
-        "liquidity": 1103974.61
-      },
-      {
         "name": "Fed Decision in January? (25 bps increase)",
         "prob": 0.875,
         "spreadBps": 100.0,
-        "volume24h": 278267.6,
-        "liquidity": 1473059.12
+        "volume24h": 327010.06,
+        "liquidity": 1478801.55
+      },
+      {
+        "name": "US recession by end of 2026?",
+        "prob": 0.0065,
+        "spreadBps": 10.0,
+        "volume24h": 86121.62,
+        "liquidity": 99038.02
       },
       {
         "name": "Fed Decision in January? (25 bps decrease)",
         "prob": 0.0035,
         "spreadBps": 10.0,
-        "volume24h": 149196.19,
-        "liquidity": 676733.84
+        "volume24h": 60499.07,
+        "liquidity": 630964.43
       },
       {
         "name": "Fed Decision in January? (50+ bps decrease)",
         "prob": 0.0045,
         "spreadBps": 10.0,
-        "volume24h": 132621.9,
-        "liquidity": 312563.52
+        "volume24h": 54616.53,
+        "liquidity": 275938.66
       },
       {
-        "name": "Fed Decision in March? (50+ bps increase)",
-        "prob": 0.008,
+        "name": "Fed Decision in January? (No change)",
+        "prob": 0.115,
+        "spreadBps": 100.0,
+        "volume24h": 41837.25,
+        "liquidity": 1123120.88
+      },
+      {
+        "name": "Largest Company end of December 2026? (NVIDIA)",
+        "prob": 0.0025,
+        "spreadBps": 10.0,
+        "volume24h": 26588.43,
+        "liquidity": 159426.49
+      },
+      {
+        "name": "How many Fed rate cuts in 2027?",
+        "prob": 0.475,
+        "spreadBps": 100.0,
+        "volume24h": 17078.35,
+        "liquidity": 69223.18
+      },
+      {
+        "name": "Largest Company end of December 2026? (Apple)",
+        "prob": 0.9935,
+        "spreadBps": 10.0,
+        "volume24h": 13576.2,
+        "liquidity": 74114.69
+      },
+      {
+        "name": "Fed Decision in January? (50+ bps increase)",
+        "prob": 0.0085,
+        "spreadBps": 10.0,
+        "volume24h": 10757.38,
+        "liquidity": 264683.42
+      },
+      {
+        "name": "Will China unban Bitcoin by 2027?",
+        "prob": 0.004,
         "spreadBps": 20.0,
-        "volume24h": 43004.0,
-        "liquidity": 114007.79
+        "volume24h": 6972.4,
+        "liquidity": 27578.53
       },
       {
-        "name": "Fed Decision in March? (25 bps increase)",
-        "prob": 0.615,
-        "spreadBps": 100.0,
-        "volume24h": 34628.27,
-        "liquidity": 86123.05
-      },
-      {
-        "name": "Fed Decision in March? (No change)",
-        "prob": 0.335,
-        "spreadBps": 100.0,
-        "volume24h": 26649.67,
-        "liquidity": 120186.12
-      },
-      {
-        "name": "Trump tries to fire Warsh by...? (December 31, 2027)",
-        "prob": 0.095,
+        "name": "How many Fed rate cuts in 2027? (3)",
+        "prob": 0.075,
         "spreadBps": 300.0,
-        "volume24h": 14388.18,
-        "liquidity": 33652.49
+        "volume24h": 6274.63,
+        "liquidity": 72956.23
+      },
+      {
+        "name": "Fed Decision in June? (No change)",
+        "prob": 0.64,
+        "spreadBps": 200.0,
+        "volume24h": 5983.32,
+        "liquidity": 311882.66
+      },
+      {
+        "name": "Fed decisions December 2026 to March 2027? (Hike-Hike-Hike)",
+        "prob": 0.575,
+        "spreadBps": 300.0,
+        "volume24h": 4742.97,
+        "liquidity": 53036.22
+      },
+      {
+        "name": "How many Fed rate cuts in 2026? (1 (25 bps))",
+        "prob": 0.0015,
+        "spreadBps": 10.0,
+        "volume24h": 3331.71,
+        "liquidity": 82092.48
+      },
+      {
+        "name": "Fed Decision in June? (50+ bps increase)",
+        "prob": 0.0075,
+        "spreadBps": 10.0,
+        "volume24h": 3288.01,
+        "liquidity": 142690.18
+      },
+      {
+        "name": "Fed emergency rate cut before 2027?",
+        "prob": 0.0025,
+        "spreadBps": 30.0,
+        "volume24h": 3128.59,
+        "liquidity": 52593.32
+      },
+      {
+        "name": "Fed Decision in June? (25 bps increase)",
+        "prob": 0.285,
+        "spreadBps": 100.0,
+        "volume24h": 3016.15,
+        "liquidity": 225704.16
+      },
+      {
+        "name": "Fed decisions (Oct-Jan) (Pause-Hike-Hike)",
+        "prob": 0.881,
+        "spreadBps": 100.0,
+        "volume24h": 2698.94,
+        "liquidity": 95145.63
       },
       {
         "name": "Fed Decision in March? (25 bps decrease)",
         "prob": 0.0315,
         "spreadBps": 10.0,
-        "volume24h": 13807.37,
-        "liquidity": 163556.93
-      },
-      {
-        "name": "Fed Decision in March? (50+ bps decrease)",
-        "prob": 0.011,
-        "spreadBps": 20.0,
-        "volume24h": 11768.83,
-        "liquidity": 127324.44
-      },
-      {
-        "name": "Fed emergency rate cut before 2027?",
-        "prob": 0.0035,
-        "spreadBps": 10.0,
-        "volume24h": 11698.72,
-        "liquidity": 39049.42
-      },
-      {
-        "name": "How many Fed rate cuts in 2026? (0 (0 bps))",
-        "prob": 0.9975,
-        "spreadBps": 10.0,
-        "volume24h": 8491.79,
-        "liquidity": 128558.95
-      },
-      {
-        "name": "How low will 10-year Treasury yield get before 2027? (Below 4.2%)",
-        "prob": 0.018,
-        "spreadBps": 180.0,
-        "volume24h": 8256.38,
-        "liquidity": 19150.77
-      },
-      {
-        "name": "Fed rate cut by...? (March 2027 Meeting)",
-        "prob": 0.0445,
-        "spreadBps": 90.0,
-        "volume24h": 7968.96,
-        "liquidity": 6584.85
-      },
-      {
-        "name": "How low will 10-year Treasury yield get before 2027? (Below 4.5%)",
-        "prob": 0.021,
-        "spreadBps": 200.0,
-        "volume24h": 6661.53,
-        "liquidity": 20947.9
-      },
-      {
-        "name": "How many Fed rate cuts in 2027?",
-        "prob": 0.525,
-        "spreadBps": 100.0,
-        "volume24h": 6220.61,
-        "liquidity": 41853.22
-      },
-      {
-        "name": "Largest Company end of December 2026? (SpaceX)",
-        "prob": 0.0005,
-        "spreadBps": 10.0,
-        "volume24h": 5015.0,
-        "liquidity": 194803.76
-      },
-      {
-        "name": "Largest Company end of December 2026? (Tesla)",
-        "prob": 0.0005,
-        "spreadBps": 10.0,
-        "volume24h": 5000.0,
-        "liquidity": 175962.81
+        "volume24h": 2468.55,
+        "liquidity": 133062.89
       },
       {
         "name": "Largest Company end of December 2026? (Microsoft)",
         "prob": 0.0015,
         "spreadBps": 10.0,
-        "volume24h": 4896.79,
-        "liquidity": 183755.86
+        "volume24h": 2423.93,
+        "liquidity": 183685.11
       }
     ],
     "orderbookDepths": [
-      {
-        "label": "Fed Decision in January? (50+ bps increase)",
-        "bestBid": 0.009,
-        "bestAsk": 0.01,
-        "mid": 0.0095,
-        "spreadBps": 10.0,
-        "bidDepth100bps": 12197.53,
-        "askDepth100bps": 1396.75,
-        "slippage5kBuyBps": 198.2,
-        "slippage25kBuyBps": 1075.6,
-        "slippage100kBuyBps": 3318.1,
-        "topBids": [
-          {
-            "price": 0.009,
-            "usd": 6.5
-          },
-          {
-            "price": 0.008,
-            "usd": 49.1
-          },
-          {
-            "price": 0.007,
-            "usd": 927.0
-          },
-          {
-            "price": 0.006,
-            "usd": 579.4
-          },
-          {
-            "price": 0.005,
-            "usd": 1219.8
-          },
-          {
-            "price": 0.004,
-            "usd": 1065.9
-          },
-          {
-            "price": 0.003,
-            "usd": 1246.6
-          },
-          {
-            "price": 0.002,
-            "usd": 4751.9
-          }
-        ],
-        "topAsks": [
-          {
-            "price": 0.01,
-            "usd": 3.2
-          },
-          {
-            "price": 0.011,
-            "usd": 2.5
-          },
-          {
-            "price": 0.012,
-            "usd": 44.8
-          },
-          {
-            "price": 0.013,
-            "usd": 156.3
-          },
-          {
-            "price": 0.014,
-            "usd": 372.6
-          },
-          {
-            "price": 0.015,
-            "usd": 93.2
-          },
-          {
-            "price": 0.016,
-            "usd": 643.2
-          },
-          {
-            "price": 0.017,
-            "usd": 3.4
-          }
-        ]
-      },
-      {
-        "label": "Fed Decision in January? (No change)",
-        "bestBid": 0.1,
-        "bestAsk": 0.11,
-        "mid": 0.105,
-        "spreadBps": 100.0,
-        "bidDepth100bps": 3564.82,
-        "askDepth100bps": 3231.39,
-        "slippage5kBuyBps": 83.4,
-        "slippage25kBuyBps": 136.1,
-        "slippage100kBuyBps": 573.6,
-        "topBids": [
-          {
-            "price": 0.1,
-            "usd": 3564.8
-          },
-          {
-            "price": 0.09,
-            "usd": 412997.7
-          },
-          {
-            "price": 0.08,
-            "usd": 73161.6
-          },
-          {
-            "price": 0.07,
-            "usd": 919.0
-          },
-          {
-            "price": 0.06,
-            "usd": 1164.8
-          },
-          {
-            "price": 0.05,
-            "usd": 1303.7
-          },
-          {
-            "price": 0.04,
-            "usd": 1440.1
-          },
-          {
-            "price": 0.03,
-            "usd": 461.5
-          }
-        ],
-        "topAsks": [
-          {
-            "price": 0.11,
-            "usd": 3231.4
-          },
-          {
-            "price": 0.12,
-            "usd": 29812.0
-          },
-          {
-            "price": 0.13,
-            "usd": 18153.0
-          },
-          {
-            "price": 0.14,
-            "usd": 7582.2
-          },
-          {
-            "price": 0.15,
-            "usd": 4084.1
-          },
-          {
-            "price": 0.16,
-            "usd": 1999.7
-          },
-          {
-            "price": 0.17,
-            "usd": 2877.7
-          },
-          {
-            "price": 0.18,
-            "usd": 910.1
-          }
-        ]
-      },
       {
         "label": "Fed Decision in January? (25 bps increase)",
         "bestBid": 0.87,
         "bestAsk": 0.88,
         "mid": 0.875,
         "spreadBps": 100.0,
-        "bidDepth100bps": 322753.8,
-        "askDepth100bps": 60357.84,
+        "bidDepth100bps": 241154.75,
+        "askDepth100bps": 50009.48,
         "slippage5kBuyBps": 50.0,
         "slippage25kBuyBps": 50.0,
-        "slippage100kBuyBps": 89.4,
+        "slippage100kBuyBps": 99.7,
         "topBids": [
           {
             "price": 0.87,
-            "usd": 322753.8
+            "usd": 241154.8
           },
           {
             "price": 0.86,
-            "usd": 225584.3
+            "usd": 265925.6
           },
           {
             "price": 0.85,
-            "usd": 61942.9
+            "usd": 39273.9
           },
           {
             "price": 0.84,
-            "usd": 27346.6
+            "usd": 9877.6
           },
           {
             "price": 0.83,
-            "usd": 19384.3
+            "usd": 4160.2
           },
           {
             "price": 0.82,
-            "usd": 14148.0
+            "usd": 287.9
           },
           {
             "price": 0.81,
-            "usd": 1764.1
+            "usd": 3394.0
           },
           {
             "price": 0.8,
-            "usd": 94118.5
+            "usd": 94114.5
           }
         ],
         "topAsks": [
           {
             "price": 0.88,
-            "usd": 60357.8
+            "usd": 50009.5
           },
           {
             "price": 0.89,
-            "usd": 4066002.3
+            "usd": 4254221.2
           },
           {
             "price": 0.9,
-            "usd": 638072.7
+            "usd": 1369573.9
           },
           {
             "price": 0.91,
-            "usd": 25650.5
+            "usd": 16682.7
           },
           {
             "price": 0.92,
-            "usd": 19518.0
+            "usd": 9125.8
           },
           {
             "price": 0.93,
-            "usd": 17213.8
+            "usd": 9999.6
           },
           {
             "price": 0.94,
-            "usd": 28362.8
+            "usd": 8369.6
           },
           {
             "price": 0.95,
-            "usd": 19788.4
+            "usd": 7763.7
+          }
+        ]
+      },
+      {
+        "label": "US recession by end of 2026?",
+        "bestBid": 0.006,
+        "bestAsk": 0.007,
+        "mid": 0.0065,
+        "spreadBps": 10.0,
+        "bidDepth100bps": 137.19,
+        "askDepth100bps": 168.06,
+        "slippage5kBuyBps": 457.1,
+        "slippage25kBuyBps": 2007.0,
+        "slippage100kBuyBps": 5034.8,
+        "topBids": [
+          {
+            "price": 0.006,
+            "usd": 30.6
+          },
+          {
+            "price": 0.005,
+            "usd": 13.7
+          },
+          {
+            "price": 0.004,
+            "usd": 21.0
+          },
+          {
+            "price": 0.003,
+            "usd": 23.1
+          },
+          {
+            "price": 0.002,
+            "usd": 21.8
+          },
+          {
+            "price": 0.001,
+            "usd": 27.0
+          }
+        ],
+        "topAsks": [
+          {
+            "price": 0.007,
+            "usd": 105.9
+          },
+          {
+            "price": 0.008,
+            "usd": 0.7
+          },
+          {
+            "price": 0.009,
+            "usd": 3.2
+          },
+          {
+            "price": 0.01,
+            "usd": 7.3
+          },
+          {
+            "price": 0.012,
+            "usd": 7.2
+          },
+          {
+            "price": 0.014,
+            "usd": 11.0
+          },
+          {
+            "price": 0.015,
+            "usd": 32.8
+          },
+          {
+            "price": 0.02,
+            "usd": 7.6
           }
         ]
       },
@@ -9082,45 +8994,45 @@
         "bestAsk": 0.004,
         "mid": 0.0035,
         "spreadBps": 10.0,
-        "bidDepth100bps": 5546.68,
-        "askDepth100bps": 2905.86,
-        "slippage5kBuyBps": 50.7,
-        "slippage25kBuyBps": 338.7,
-        "slippage100kBuyBps": 1301.2,
+        "bidDepth100bps": 5420.25,
+        "askDepth100bps": 2655.86,
+        "slippage5kBuyBps": 58.6,
+        "slippage25kBuyBps": 368.4,
+        "slippage100kBuyBps": 1387.5,
         "topBids": [
           {
             "price": 0.003,
-            "usd": 2566.9
+            "usd": 2540.5
           },
           {
             "price": 0.002,
-            "usd": 1950.3
+            "usd": 1650.3
           },
           {
             "price": 0.001,
-            "usd": 1029.4
+            "usd": 1229.4
           }
         ],
         "topAsks": [
           {
             "price": 0.004,
-            "usd": 383.3
+            "usd": 194.2
           },
           {
             "price": 0.005,
-            "usd": 768.8
+            "usd": 768.0
           },
           {
             "price": 0.006,
-            "usd": 714.6
+            "usd": 653.6
           },
           {
             "price": 0.007,
-            "usd": 275.4
+            "usd": 275.2
           },
           {
             "price": 0.008,
-            "usd": 112.9
+            "usd": 113.1
           },
           {
             "price": 0.009,
@@ -9132,7 +9044,7 @@
           },
           {
             "price": 0.011,
-            "usd": 116.8
+            "usd": 116.9
           }
         ]
       },
@@ -9142,15 +9054,15 @@
         "bestAsk": 0.005,
         "mid": 0.0045,
         "spreadBps": 10.0,
-        "bidDepth100bps": 9132.96,
-        "askDepth100bps": 1361.81,
-        "slippage5kBuyBps": 145.0,
-        "slippage25kBuyBps": 773.6,
-        "slippage100kBuyBps": 2563.5,
+        "bidDepth100bps": 9163.88,
+        "askDepth100bps": 1088.37,
+        "slippage5kBuyBps": 188.8,
+        "slippage25kBuyBps": 902.2,
+        "slippage100kBuyBps": 2862.6,
         "topBids": [
           {
             "price": 0.004,
-            "usd": 526.0
+            "usd": 556.8
           },
           {
             "price": 0.003,
@@ -9162,25 +9074,29 @@
           },
           {
             "price": 0.001,
-            "usd": 2375.2
+            "usd": 2375.3
           }
         ],
         "topAsks": [
           {
             "price": 0.005,
-            "usd": 183.0
+            "usd": 23.5
           },
           {
             "price": 0.006,
-            "usd": 108.5
+            "usd": 25.9
           },
           {
             "price": 0.007,
-            "usd": 897.3
+            "usd": 863.0
           },
           {
             "price": 0.008,
-            "usd": 41.3
+            "usd": 40.5
+          },
+          {
+            "price": 0.009,
+            "usd": 1.3
           },
           {
             "price": 0.01,
@@ -9192,11 +9108,87 @@
           },
           {
             "price": 0.012,
-            "usd": 22.8
+            "usd": 22.7
+          }
+        ]
+      },
+      {
+        "label": "Fed Decision in January? (No change)",
+        "bestBid": 0.11,
+        "bestAsk": 0.12,
+        "mid": 0.115,
+        "spreadBps": 100.0,
+        "bidDepth100bps": 133.91,
+        "askDepth100bps": 4450.73,
+        "slippage5kBuyBps": 60.2,
+        "slippage25kBuyBps": 131.0,
+        "slippage100kBuyBps": 663.7,
+        "topBids": [
+          {
+            "price": 0.11,
+            "usd": 133.9
           },
           {
-            "price": 0.013,
-            "usd": 2.6
+            "price": 0.1,
+            "usd": 38252.9
+          },
+          {
+            "price": 0.09,
+            "usd": 528702.6
+          },
+          {
+            "price": 0.08,
+            "usd": 569.6
+          },
+          {
+            "price": 0.07,
+            "usd": 589.5
+          },
+          {
+            "price": 0.06,
+            "usd": 395.0
+          },
+          {
+            "price": 0.05,
+            "usd": 466.1
+          },
+          {
+            "price": 0.04,
+            "usd": 708.4
+          }
+        ],
+        "topAsks": [
+          {
+            "price": 0.12,
+            "usd": 4450.7
+          },
+          {
+            "price": 0.13,
+            "usd": 36428.0
+          },
+          {
+            "price": 0.14,
+            "usd": 8490.4
+          },
+          {
+            "price": 0.15,
+            "usd": 5418.8
+          },
+          {
+            "price": 0.16,
+            "usd": 1738.6
+          },
+          {
+            "price": 0.17,
+            "usd": 2880.9
+          },
+          {
+            "price": 0.18,
+            "usd": 1807.7
+          },
+          {
+            "price": 0.19,
+            "usd": 969.6
           }
         ]
       }
@@ -9245,1862 +9237,2262 @@
   },
   "options": {
     "tlt": {
-      "asOf": "2026-12-23",
+      "asOf": "2026-12-24",
       "symbol": "TLT",
-      "spot": 79.89,
-      "expiration": "2027-01-22",
-      "dte": 28.9,
-      "atmIvPct": 10.89,
-      "skew25dPct": -0.59,
+      "spot": 79.67,
+      "expiration": "2027-01-29",
+      "dte": 34.9,
+      "atmIvPct": 10.05,
+      "skew25dPct": -1.51,
       "smile": [
         {
           "strike": 70.0,
-          "moneyness": 0.8762,
-          "ivPct": 20.7
-        },
-        {
-          "strike": 71.0,
-          "moneyness": 0.8887,
-          "ivPct": 18.75
+          "moneyness": 0.8786,
+          "ivPct": 19.73
         },
         {
           "strike": 72.0,
-          "moneyness": 0.9012,
-          "ivPct": 16.8
+          "moneyness": 0.9037,
+          "ivPct": 15.92
         },
         {
           "strike": 73.0,
-          "moneyness": 0.9138,
-          "ivPct": 15.82
-        },
-        {
-          "strike": 74.0,
-          "moneyness": 0.9263,
-          "ivPct": 13.77
-        },
-        {
-          "strike": 74.5,
-          "moneyness": 0.9325,
-          "ivPct": 13.38
-        },
-        {
-          "strike": 75.0,
-          "moneyness": 0.9388,
-          "ivPct": 12.31
-        },
-        {
-          "strike": 75.5,
-          "moneyness": 0.945,
-          "ivPct": 11.72
-        },
-        {
-          "strike": 76.0,
-          "moneyness": 0.9513,
-          "ivPct": 11.43
-        },
-        {
-          "strike": 76.5,
-          "moneyness": 0.9576,
-          "ivPct": 10.84
-        },
-        {
-          "strike": 77.0,
-          "moneyness": 0.9638,
-          "ivPct": 10.6
-        },
-        {
-          "strike": 77.5,
-          "moneyness": 0.9701,
-          "ivPct": 10.25
-        },
-        {
-          "strike": 78.0,
-          "moneyness": 0.9763,
-          "ivPct": 9.91
-        },
-        {
-          "strike": 78.5,
-          "moneyness": 0.9826,
-          "ivPct": 9.67
-        },
-        {
-          "strike": 79.0,
-          "moneyness": 0.9889,
-          "ivPct": 9.38
-        },
-        {
-          "strike": 79.5,
-          "moneyness": 0.9951,
-          "ivPct": 9.23
-        },
-        {
-          "strike": 80.0,
-          "moneyness": 1.0014,
-          "ivPct": 12.18
-        },
-        {
-          "strike": 80.5,
-          "moneyness": 1.0076,
-          "ivPct": 11.87
-        },
-        {
-          "strike": 81.0,
-          "moneyness": 1.0139,
-          "ivPct": 11.79
-        },
-        {
-          "strike": 81.5,
-          "moneyness": 1.0202,
-          "ivPct": 11.82
-        },
-        {
-          "strike": 82.0,
-          "moneyness": 1.0264,
-          "ivPct": 11.84
-        },
-        {
-          "strike": 82.5,
-          "moneyness": 1.0327,
-          "ivPct": 11.94
-        },
-        {
-          "strike": 83.0,
-          "moneyness": 1.0389,
-          "ivPct": 12.21
-        },
-        {
-          "strike": 83.5,
-          "moneyness": 1.0452,
-          "ivPct": 12.65
-        },
-        {
-          "strike": 84.0,
-          "moneyness": 1.0514,
-          "ivPct": 13.09
-        },
-        {
-          "strike": 84.5,
-          "moneyness": 1.0577,
-          "ivPct": 13.38
-        },
-        {
-          "strike": 85.0,
-          "moneyness": 1.064,
+          "moneyness": 0.9163,
           "ivPct": 14.06
         },
         {
+          "strike": 74.0,
+          "moneyness": 0.9288,
+          "ivPct": 12.79
+        },
+        {
+          "strike": 74.5,
+          "moneyness": 0.9351,
+          "ivPct": 12.31
+        },
+        {
+          "strike": 75.0,
+          "moneyness": 0.9414,
+          "ivPct": 11.72
+        },
+        {
+          "strike": 75.5,
+          "moneyness": 0.9477,
+          "ivPct": 11.38
+        },
+        {
+          "strike": 76.0,
+          "moneyness": 0.9539,
+          "ivPct": 10.84
+        },
+        {
+          "strike": 76.5,
+          "moneyness": 0.9602,
+          "ivPct": 10.4
+        },
+        {
+          "strike": 77.0,
+          "moneyness": 0.9665,
+          "ivPct": 9.94
+        },
+        {
+          "strike": 77.5,
+          "moneyness": 0.9728,
+          "ivPct": 9.57
+        },
+        {
+          "strike": 78.0,
+          "moneyness": 0.979,
+          "ivPct": 9.38
+        },
+        {
+          "strike": 78.5,
+          "moneyness": 0.9853,
+          "ivPct": 9.16
+        },
+        {
+          "strike": 79.0,
+          "moneyness": 0.9916,
+          "ivPct": 8.8
+        },
+        {
+          "strike": 79.5,
+          "moneyness": 0.9979,
+          "ivPct": 8.86
+        },
+        {
+          "strike": 80.0,
+          "moneyness": 1.0041,
+          "ivPct": 11.87
+        },
+        {
+          "strike": 80.5,
+          "moneyness": 1.0104,
+          "ivPct": 11.55
+        },
+        {
+          "strike": 81.0,
+          "moneyness": 1.0167,
+          "ivPct": 11.7
+        },
+        {
+          "strike": 81.5,
+          "moneyness": 1.023,
+          "ivPct": 11.65
+        },
+        {
+          "strike": 82.0,
+          "moneyness": 1.0292,
+          "ivPct": 11.74
+        },
+        {
+          "strike": 82.5,
+          "moneyness": 1.0355,
+          "ivPct": 11.96
+        },
+        {
+          "strike": 83.0,
+          "moneyness": 1.0418,
+          "ivPct": 12.26
+        },
+        {
+          "strike": 83.5,
+          "moneyness": 1.0481,
+          "ivPct": 12.67
+        },
+        {
+          "strike": 84.0,
+          "moneyness": 1.0543,
+          "ivPct": 12.94
+        },
+        {
+          "strike": 84.5,
+          "moneyness": 1.0606,
+          "ivPct": 13.48
+        },
+        {
+          "strike": 85.0,
+          "moneyness": 1.0669,
+          "ivPct": 13.92
+        },
+        {
           "strike": 85.5,
-          "moneyness": 1.0702,
-          "ivPct": 14.75
+          "moneyness": 1.0732,
+          "ivPct": 14.55
         },
         {
           "strike": 86.0,
-          "moneyness": 1.0765,
-          "ivPct": 15.33
+          "moneyness": 1.0795,
+          "ivPct": 15.14
+        },
+        {
+          "strike": 86.5,
+          "moneyness": 1.0857,
+          "ivPct": 15.67
         },
         {
           "strike": 87.0,
-          "moneyness": 1.089,
-          "ivPct": 16.7
+          "moneyness": 1.092,
+          "ivPct": 16.11
         },
         {
           "strike": 88.0,
-          "moneyness": 1.1015,
-          "ivPct": 17.97
+          "moneyness": 1.1046,
+          "ivPct": 17.29
         },
         {
           "strike": 89.0,
-          "moneyness": 1.114,
-          "ivPct": 18.95
+          "moneyness": 1.1171,
+          "ivPct": 18.36
         },
         {
           "strike": 90.0,
-          "moneyness": 1.1265,
-          "ivPct": 19.73
+          "moneyness": 1.1297,
+          "ivPct": 19.14
         }
       ],
       "impliedPdf": [
         {
-          "strike": 75.0,
-          "retPct": -6.12,
-          "densityPct": 2.48
-        },
-        {
-          "strike": 75.5,
-          "retPct": -5.5,
-          "densityPct": 2.48
-        },
-        {
           "strike": 76.0,
-          "retPct": -4.87,
-          "densityPct": 0.0
-        },
-        {
-          "strike": 76.5,
-          "retPct": -4.24,
-          "densityPct": 1.99
+          "retPct": -4.61,
+          "densityPct": 29.86
         },
         {
           "strike": 77.0,
-          "retPct": -3.62,
-          "densityPct": 5.46
+          "retPct": -3.35,
+          "densityPct": 0.0
         },
         {
           "strike": 77.5,
-          "retPct": -2.99,
-          "densityPct": 4.96
+          "retPct": -2.72,
+          "densityPct": 17.55
         },
         {
           "strike": 78.0,
-          "retPct": -2.37,
-          "densityPct": 5.21
+          "retPct": -2.1,
+          "densityPct": 4.08
         },
         {
           "strike": 78.5,
-          "retPct": -1.74,
-          "densityPct": 5.46
+          "retPct": -1.47,
+          "densityPct": 4.55
         },
         {
           "strike": 79.0,
-          "retPct": -1.11,
-          "densityPct": 7.69
+          "retPct": -0.84,
+          "densityPct": 5.17
         },
         {
           "strike": 79.5,
-          "retPct": -0.49,
-          "densityPct": 8.44
+          "retPct": -0.21,
+          "densityPct": 5.17
         },
         {
           "strike": 80.0,
-          "retPct": 0.14,
-          "densityPct": 8.44
+          "retPct": 0.41,
+          "densityPct": 5.96
         },
         {
           "strike": 80.5,
-          "retPct": 0.76,
-          "densityPct": 9.43
+          "retPct": 1.04,
+          "densityPct": 5.96
         },
         {
           "strike": 81.0,
-          "retPct": 1.39,
-          "densityPct": 8.19
+          "retPct": 1.67,
+          "densityPct": 4.55
         },
         {
           "strike": 81.5,
-          "retPct": 2.02,
-          "densityPct": 6.7
+          "retPct": 2.3,
+          "densityPct": 3.92
         },
         {
           "strike": 82.0,
-          "retPct": 2.64,
-          "densityPct": 6.2
+          "retPct": 2.92,
+          "densityPct": 3.45
         },
         {
           "strike": 82.5,
-          "retPct": 3.27,
-          "densityPct": 5.21
+          "retPct": 3.55,
+          "densityPct": 2.51
         },
         {
           "strike": 83.0,
-          "retPct": 3.89,
-          "densityPct": 3.72
+          "retPct": 4.18,
+          "densityPct": 1.88
         },
         {
           "strike": 83.5,
-          "retPct": 4.52,
-          "densityPct": 1.99
+          "retPct": 4.81,
+          "densityPct": 1.41
         },
         {
           "strike": 84.0,
-          "retPct": 5.14,
-          "densityPct": 1.49
+          "retPct": 5.43,
+          "densityPct": 1.25
         },
         {
           "strike": 84.5,
-          "retPct": 5.77,
-          "densityPct": 1.99
+          "retPct": 6.06,
+          "densityPct": 0.94
         },
         {
           "strike": 85.0,
-          "retPct": 6.4,
-          "densityPct": 0.99
+          "retPct": 6.69,
+          "densityPct": 0.47
         },
         {
           "strike": 85.5,
-          "retPct": 7.02,
-          "densityPct": 0.0
+          "retPct": 7.32,
+          "densityPct": 0.31
         },
         {
           "strike": 86.0,
-          "retPct": 7.65,
-          "densityPct": 0.99
+          "retPct": 7.95,
+          "densityPct": 0.16
+        },
+        {
+          "strike": 86.5,
+          "retPct": 8.57,
+          "densityPct": 0.0
         },
         {
           "strike": 87.0,
-          "retPct": 8.9,
-          "densityPct": 0.25
+          "retPct": 9.2,
+          "densityPct": 0.63
         },
         {
           "strike": 88.0,
-          "retPct": 10.15,
-          "densityPct": 0.25
+          "retPct": 10.46,
+          "densityPct": 0.08
         },
         {
           "strike": 89.0,
-          "retPct": 11.4,
-          "densityPct": 0.0
+          "retPct": 11.71,
+          "densityPct": 0.16
         }
       ]
     },
     "spy": {
-      "asOf": "2026-12-23",
+      "asOf": "2026-12-24",
       "symbol": "SPY",
-      "spot": 734.44,
-      "expiration": "2027-01-22",
-      "dte": 28.9,
-      "atmIvPct": 12.76,
-      "skew25dPct": 8.25,
+      "spot": 740.23,
+      "expiration": "2027-01-29",
+      "dte": 34.9,
+      "atmIvPct": 12.65,
+      "skew25dPct": 7.9,
       "smile": [
         {
-          "strike": 605.0,
-          "moneyness": 0.8238,
-          "ivPct": 32.47
-        },
-        {
           "strike": 610.0,
-          "moneyness": 0.8306,
-          "ivPct": 31.59
+          "moneyness": 0.8241,
+          "ivPct": 30.71
         },
         {
           "strike": 615.0,
-          "moneyness": 0.8374,
-          "ivPct": 30.7
+          "moneyness": 0.8308,
+          "ivPct": 29.85
         },
         {
           "strike": 620.0,
-          "moneyness": 0.8442,
-          "ivPct": 29.79
+          "moneyness": 0.8376,
+          "ivPct": 29.05
         },
         {
           "strike": 625.0,
-          "moneyness": 0.851,
-          "ivPct": 28.92
+          "moneyness": 0.8443,
+          "ivPct": 28.3
         },
         {
           "strike": 630.0,
-          "moneyness": 0.8578,
-          "ivPct": 28.03
+          "moneyness": 0.8511,
+          "ivPct": 27.5
         },
         {
           "strike": 635.0,
-          "moneyness": 0.8646,
-          "ivPct": 27.17
+          "moneyness": 0.8578,
+          "ivPct": 26.56
         },
         {
           "strike": 640.0,
-          "moneyness": 0.8714,
-          "ivPct": 26.29
+          "moneyness": 0.8646,
+          "ivPct": 25.89
         },
         {
           "strike": 645.0,
-          "moneyness": 0.8782,
-          "ivPct": 25.43
+          "moneyness": 0.8714,
+          "ivPct": 25.12
         },
         {
           "strike": 650.0,
-          "moneyness": 0.885,
-          "ivPct": 24.57
+          "moneyness": 0.8781,
+          "ivPct": 24.4
         },
         {
           "strike": 655.0,
-          "moneyness": 0.8918,
-          "ivPct": 23.68
+          "moneyness": 0.8849,
+          "ivPct": 23.63
         },
         {
           "strike": 660.0,
-          "moneyness": 0.8986,
-          "ivPct": 22.83
+          "moneyness": 0.8916,
+          "ivPct": 22.73
         },
         {
           "strike": 661.0,
-          "moneyness": 0.9,
-          "ivPct": 22.71
+          "moneyness": 0.893,
+          "ivPct": 22.74
         },
         {
           "strike": 662.0,
-          "moneyness": 0.9014,
-          "ivPct": 22.54
+          "moneyness": 0.8943,
+          "ivPct": 22.57
         },
         {
           "strike": 663.0,
-          "moneyness": 0.9027,
-          "ivPct": 22.37
+          "moneyness": 0.8957,
+          "ivPct": 22.41
         },
         {
           "strike": 664.0,
-          "moneyness": 0.9041,
-          "ivPct": 22.19
+          "moneyness": 0.897,
+          "ivPct": 22.28
         },
         {
           "strike": 665.0,
-          "moneyness": 0.9055,
-          "ivPct": 22.02
+          "moneyness": 0.8984,
+          "ivPct": 21.99
         },
         {
           "strike": 666.0,
-          "moneyness": 0.9068,
-          "ivPct": 21.88
+          "moneyness": 0.8997,
+          "ivPct": 21.97
         },
         {
           "strike": 667.0,
-          "moneyness": 0.9082,
-          "ivPct": 21.69
+          "moneyness": 0.9011,
+          "ivPct": 21.61
         },
         {
           "strike": 668.0,
-          "moneyness": 0.9095,
-          "ivPct": 21.55
+          "moneyness": 0.9024,
+          "ivPct": 21.69
         },
         {
           "strike": 669.0,
-          "moneyness": 0.9109,
-          "ivPct": 21.4
+          "moneyness": 0.9038,
+          "ivPct": 21.55
         },
         {
           "strike": 670.0,
-          "moneyness": 0.9123,
-          "ivPct": 21.2
+          "moneyness": 0.9051,
+          "ivPct": 21.36
         },
         {
           "strike": 671.0,
-          "moneyness": 0.9136,
-          "ivPct": 21.05
+          "moneyness": 0.9065,
+          "ivPct": 21.18
         },
         {
           "strike": 672.0,
-          "moneyness": 0.915,
-          "ivPct": 20.89
+          "moneyness": 0.9078,
+          "ivPct": 21.06
         },
         {
           "strike": 673.0,
-          "moneyness": 0.9163,
-          "ivPct": 20.73
+          "moneyness": 0.9092,
+          "ivPct": 20.87
         },
         {
           "strike": 674.0,
-          "moneyness": 0.9177,
-          "ivPct": 20.56
+          "moneyness": 0.9105,
+          "ivPct": 20.75
         },
         {
           "strike": 675.0,
-          "moneyness": 0.9191,
-          "ivPct": 20.43
+          "moneyness": 0.9119,
+          "ivPct": 20.66
         },
         {
           "strike": 676.0,
-          "moneyness": 0.9204,
-          "ivPct": 20.26
+          "moneyness": 0.9132,
+          "ivPct": 20.52
         },
         {
           "strike": 677.0,
-          "moneyness": 0.9218,
-          "ivPct": 20.11
+          "moneyness": 0.9146,
+          "ivPct": 20.36
         },
         {
           "strike": 678.0,
-          "moneyness": 0.9232,
-          "ivPct": 19.93
+          "moneyness": 0.9159,
+          "ivPct": 20.22
         },
         {
           "strike": 679.0,
-          "moneyness": 0.9245,
-          "ivPct": 19.78
+          "moneyness": 0.9173,
+          "ivPct": 20.04
         },
         {
           "strike": 680.0,
-          "moneyness": 0.9259,
-          "ivPct": 19.62
+          "moneyness": 0.9186,
+          "ivPct": 19.95
         },
         {
           "strike": 681.0,
-          "moneyness": 0.9272,
-          "ivPct": 19.46
+          "moneyness": 0.92,
+          "ivPct": 19.83
         },
         {
           "strike": 682.0,
-          "moneyness": 0.9286,
-          "ivPct": 19.3
+          "moneyness": 0.9213,
+          "ivPct": 19.7
         },
         {
           "strike": 683.0,
-          "moneyness": 0.93,
-          "ivPct": 19.16
+          "moneyness": 0.9227,
+          "ivPct": 19.52
         },
         {
           "strike": 684.0,
-          "moneyness": 0.9313,
-          "ivPct": 18.99
+          "moneyness": 0.924,
+          "ivPct": 19.2
         },
         {
           "strike": 685.0,
-          "moneyness": 0.9327,
-          "ivPct": 18.84
+          "moneyness": 0.9254,
+          "ivPct": 19.25
         },
         {
           "strike": 686.0,
-          "moneyness": 0.934,
-          "ivPct": 18.69
+          "moneyness": 0.9267,
+          "ivPct": 19.13
         },
         {
           "strike": 687.0,
-          "moneyness": 0.9354,
-          "ivPct": 18.53
+          "moneyness": 0.9281,
+          "ivPct": 18.96
         },
         {
           "strike": 688.0,
-          "moneyness": 0.9368,
-          "ivPct": 18.37
+          "moneyness": 0.9294,
+          "ivPct": 18.83
         },
         {
           "strike": 689.0,
-          "moneyness": 0.9381,
-          "ivPct": 18.23
+          "moneyness": 0.9308,
+          "ivPct": 18.67
         },
         {
           "strike": 690.0,
-          "moneyness": 0.9395,
-          "ivPct": 18.05
+          "moneyness": 0.9321,
+          "ivPct": 18.54
         },
         {
           "strike": 691.0,
-          "moneyness": 0.9409,
-          "ivPct": 17.9
+          "moneyness": 0.9335,
+          "ivPct": 18.4
         },
         {
           "strike": 692.0,
-          "moneyness": 0.9422,
-          "ivPct": 17.77
+          "moneyness": 0.9348,
+          "ivPct": 18.28
         },
         {
           "strike": 693.0,
-          "moneyness": 0.9436,
-          "ivPct": 17.58
+          "moneyness": 0.9362,
+          "ivPct": 18.13
         },
         {
           "strike": 694.0,
-          "moneyness": 0.9449,
-          "ivPct": 17.46
+          "moneyness": 0.9375,
+          "ivPct": 18.0
         },
         {
           "strike": 695.0,
-          "moneyness": 0.9463,
-          "ivPct": 17.28
+          "moneyness": 0.9389,
+          "ivPct": 17.9
         },
         {
           "strike": 696.0,
-          "moneyness": 0.9477,
-          "ivPct": 17.12
+          "moneyness": 0.9402,
+          "ivPct": 17.72
         },
         {
           "strike": 697.0,
-          "moneyness": 0.949,
-          "ivPct": 16.98
+          "moneyness": 0.9416,
+          "ivPct": 17.57
         },
         {
           "strike": 698.0,
-          "moneyness": 0.9504,
-          "ivPct": 16.81
+          "moneyness": 0.943,
+          "ivPct": 17.44
         },
         {
           "strike": 699.0,
-          "moneyness": 0.9517,
-          "ivPct": 16.65
+          "moneyness": 0.9443,
+          "ivPct": 17.28
         },
         {
           "strike": 700.0,
-          "moneyness": 0.9531,
-          "ivPct": 16.49
+          "moneyness": 0.9457,
+          "ivPct": 17.2
         },
         {
           "strike": 701.0,
-          "moneyness": 0.9545,
-          "ivPct": 16.35
+          "moneyness": 0.947,
+          "ivPct": 17.07
         },
         {
           "strike": 702.0,
-          "moneyness": 0.9558,
-          "ivPct": 16.19
+          "moneyness": 0.9484,
+          "ivPct": 16.95
         },
         {
           "strike": 703.0,
-          "moneyness": 0.9572,
-          "ivPct": 16.03
+          "moneyness": 0.9497,
+          "ivPct": 16.83
         },
         {
           "strike": 704.0,
-          "moneyness": 0.9586,
-          "ivPct": 15.88
+          "moneyness": 0.9511,
+          "ivPct": 16.7
         },
         {
           "strike": 705.0,
-          "moneyness": 0.9599,
-          "ivPct": 15.72
+          "moneyness": 0.9524,
+          "ivPct": 16.55
         },
         {
           "strike": 706.0,
-          "moneyness": 0.9613,
-          "ivPct": 15.57
+          "moneyness": 0.9538,
+          "ivPct": 16.4
         },
         {
           "strike": 707.0,
-          "moneyness": 0.9626,
-          "ivPct": 15.42
+          "moneyness": 0.9551,
+          "ivPct": 16.26
         },
         {
           "strike": 708.0,
-          "moneyness": 0.964,
-          "ivPct": 15.24
+          "moneyness": 0.9565,
+          "ivPct": 16.12
         },
         {
           "strike": 709.0,
-          "moneyness": 0.9654,
-          "ivPct": 15.08
+          "moneyness": 0.9578,
+          "ivPct": 15.99
         },
         {
           "strike": 710.0,
-          "moneyness": 0.9667,
-          "ivPct": 14.92
+          "moneyness": 0.9592,
+          "ivPct": 15.78
         },
         {
           "strike": 711.0,
-          "moneyness": 0.9681,
-          "ivPct": 14.77
+          "moneyness": 0.9605,
+          "ivPct": 15.69
         },
         {
           "strike": 712.0,
-          "moneyness": 0.9694,
-          "ivPct": 14.6
+          "moneyness": 0.9619,
+          "ivPct": 15.52
         },
         {
           "strike": 713.0,
-          "moneyness": 0.9708,
-          "ivPct": 14.44
+          "moneyness": 0.9632,
+          "ivPct": 15.4
         },
         {
           "strike": 714.0,
-          "moneyness": 0.9722,
-          "ivPct": 14.3
+          "moneyness": 0.9646,
+          "ivPct": 15.06
         },
         {
           "strike": 715.0,
-          "moneyness": 0.9735,
-          "ivPct": 14.13
+          "moneyness": 0.9659,
+          "ivPct": 14.95
         },
         {
           "strike": 716.0,
-          "moneyness": 0.9749,
-          "ivPct": 13.96
+          "moneyness": 0.9673,
+          "ivPct": 14.94
         },
         {
           "strike": 717.0,
-          "moneyness": 0.9763,
-          "ivPct": 13.8
+          "moneyness": 0.9686,
+          "ivPct": 14.81
         },
         {
           "strike": 718.0,
-          "moneyness": 0.9776,
-          "ivPct": 13.65
+          "moneyness": 0.97,
+          "ivPct": 14.68
         },
         {
           "strike": 719.0,
-          "moneyness": 0.979,
-          "ivPct": 13.47
+          "moneyness": 0.9713,
+          "ivPct": 14.55
         },
         {
           "strike": 720.0,
-          "moneyness": 0.9803,
-          "ivPct": 13.32
-        },
-        {
-          "strike": 721.0,
-          "moneyness": 0.9817,
-          "ivPct": 13.15
-        },
-        {
-          "strike": 722.0,
-          "moneyness": 0.9831,
-          "ivPct": 12.98
-        },
-        {
-          "strike": 723.0,
-          "moneyness": 0.9844,
-          "ivPct": 12.83
-        },
-        {
-          "strike": 724.0,
-          "moneyness": 0.9858,
-          "ivPct": 12.66
-        },
-        {
-          "strike": 725.0,
-          "moneyness": 0.9871,
-          "ivPct": 12.5
-        },
-        {
-          "strike": 726.0,
-          "moneyness": 0.9885,
-          "ivPct": 12.34
-        },
-        {
-          "strike": 727.0,
-          "moneyness": 0.9899,
-          "ivPct": 12.17
-        },
-        {
-          "strike": 728.0,
-          "moneyness": 0.9912,
-          "ivPct": 12.0
-        },
-        {
-          "strike": 729.0,
-          "moneyness": 0.9926,
-          "ivPct": 11.82
-        },
-        {
-          "strike": 730.0,
-          "moneyness": 0.994,
-          "ivPct": 11.67
-        },
-        {
-          "strike": 731.0,
-          "moneyness": 0.9953,
-          "ivPct": 11.5
-        },
-        {
-          "strike": 732.0,
-          "moneyness": 0.9967,
-          "ivPct": 11.37
-        },
-        {
-          "strike": 733.0,
-          "moneyness": 0.998,
-          "ivPct": 11.16
-        },
-        {
-          "strike": 734.0,
-          "moneyness": 0.9994,
-          "ivPct": 10.99
-        },
-        {
-          "strike": 735.0,
-          "moneyness": 1.0008,
-          "ivPct": 14.62
-        },
-        {
-          "strike": 736.0,
-          "moneyness": 1.0021,
+          "moneyness": 0.9727,
           "ivPct": 14.38
         },
         {
-          "strike": 737.0,
-          "moneyness": 1.0035,
-          "ivPct": 14.18
+          "strike": 721.0,
+          "moneyness": 0.974,
+          "ivPct": 14.19
         },
         {
-          "strike": 738.0,
-          "moneyness": 1.0048,
-          "ivPct": 14.01
+          "strike": 722.0,
+          "moneyness": 0.9754,
+          "ivPct": 14.06
         },
         {
-          "strike": 739.0,
-          "moneyness": 1.0062,
-          "ivPct": 13.83
+          "strike": 723.0,
+          "moneyness": 0.9767,
+          "ivPct": 14.0
         },
         {
-          "strike": 740.0,
-          "moneyness": 1.0076,
-          "ivPct": 13.66
+          "strike": 724.0,
+          "moneyness": 0.9781,
+          "ivPct": 13.79
         },
         {
-          "strike": 741.0,
-          "moneyness": 1.0089,
-          "ivPct": 13.49
+          "strike": 725.0,
+          "moneyness": 0.9794,
+          "ivPct": 13.63
         },
         {
-          "strike": 742.0,
-          "moneyness": 1.0103,
-          "ivPct": 13.33
+          "strike": 726.0,
+          "moneyness": 0.9808,
+          "ivPct": 13.47
         },
         {
-          "strike": 743.0,
-          "moneyness": 1.0117,
-          "ivPct": 13.17
+          "strike": 727.0,
+          "moneyness": 0.9821,
+          "ivPct": 13.34
         },
         {
-          "strike": 744.0,
-          "moneyness": 1.013,
-          "ivPct": 13.02
+          "strike": 728.0,
+          "moneyness": 0.9835,
+          "ivPct": 13.19
         },
         {
-          "strike": 745.0,
-          "moneyness": 1.0144,
-          "ivPct": 12.86
+          "strike": 729.0,
+          "moneyness": 0.9848,
+          "ivPct": 13.06
         },
         {
-          "strike": 746.0,
-          "moneyness": 1.0157,
-          "ivPct": 12.73
+          "strike": 730.0,
+          "moneyness": 0.9862,
+          "ivPct": 12.96
         },
         {
-          "strike": 747.0,
-          "moneyness": 1.0171,
-          "ivPct": 12.59
+          "strike": 731.0,
+          "moneyness": 0.9875,
+          "ivPct": 12.94
         },
         {
-          "strike": 748.0,
-          "moneyness": 1.0185,
-          "ivPct": 12.45
+          "strike": 732.0,
+          "moneyness": 0.9889,
+          "ivPct": 12.62
         },
         {
-          "strike": 749.0,
-          "moneyness": 1.0198,
+          "strike": 733.0,
+          "moneyness": 0.9902,
+          "ivPct": 12.48
+        },
+        {
+          "strike": 734.0,
+          "moneyness": 0.9916,
           "ivPct": 12.31
         },
         {
+          "strike": 735.0,
+          "moneyness": 0.9929,
+          "ivPct": 12.25
+        },
+        {
+          "strike": 736.0,
+          "moneyness": 0.9943,
+          "ivPct": 12.06
+        },
+        {
+          "strike": 737.0,
+          "moneyness": 0.9956,
+          "ivPct": 11.89
+        },
+        {
+          "strike": 738.0,
+          "moneyness": 0.997,
+          "ivPct": 11.83
+        },
+        {
+          "strike": 739.0,
+          "moneyness": 0.9983,
+          "ivPct": 11.6
+        },
+        {
+          "strike": 740.0,
+          "moneyness": 0.9997,
+          "ivPct": 11.56
+        },
+        {
+          "strike": 741.0,
+          "moneyness": 1.001,
+          "ivPct": 13.76
+        },
+        {
+          "strike": 742.0,
+          "moneyness": 1.0024,
+          "ivPct": 13.58
+        },
+        {
+          "strike": 743.0,
+          "moneyness": 1.0037,
+          "ivPct": 13.54
+        },
+        {
+          "strike": 744.0,
+          "moneyness": 1.0051,
+          "ivPct": 13.37
+        },
+        {
+          "strike": 745.0,
+          "moneyness": 1.0064,
+          "ivPct": 13.15
+        },
+        {
+          "strike": 746.0,
+          "moneyness": 1.0078,
+          "ivPct": 13.08
+        },
+        {
+          "strike": 747.0,
+          "moneyness": 1.0091,
+          "ivPct": 12.94
+        },
+        {
+          "strike": 748.0,
+          "moneyness": 1.0105,
+          "ivPct": 12.85
+        },
+        {
+          "strike": 749.0,
+          "moneyness": 1.0118,
+          "ivPct": 12.62
+        },
+        {
           "strike": 750.0,
-          "moneyness": 1.0212,
-          "ivPct": 12.19
+          "moneyness": 1.0132,
+          "ivPct": 12.6
         },
         {
           "strike": 751.0,
-          "moneyness": 1.0225,
-          "ivPct": 12.1
+          "moneyness": 1.0145,
+          "ivPct": 12.4
         },
         {
           "strike": 752.0,
-          "moneyness": 1.0239,
-          "ivPct": 11.98
+          "moneyness": 1.0159,
+          "ivPct": 12.32
         },
         {
           "strike": 753.0,
-          "moneyness": 1.0253,
-          "ivPct": 11.88
+          "moneyness": 1.0173,
+          "ivPct": 12.23
         },
         {
           "strike": 754.0,
-          "moneyness": 1.0266,
-          "ivPct": 11.77
+          "moneyness": 1.0186,
+          "ivPct": 12.08
         },
         {
           "strike": 755.0,
-          "moneyness": 1.028,
-          "ivPct": 11.68
+          "moneyness": 1.02,
+          "ivPct": 11.97
         },
         {
           "strike": 756.0,
-          "moneyness": 1.0294,
-          "ivPct": 11.59
+          "moneyness": 1.0213,
+          "ivPct": 11.88
         },
         {
           "strike": 757.0,
-          "moneyness": 1.0307,
-          "ivPct": 11.5
+          "moneyness": 1.0227,
+          "ivPct": 11.84
         },
         {
           "strike": 758.0,
-          "moneyness": 1.0321,
-          "ivPct": 11.42
+          "moneyness": 1.024,
+          "ivPct": 11.7
         },
         {
           "strike": 759.0,
-          "moneyness": 1.0334,
-          "ivPct": 11.34
+          "moneyness": 1.0254,
+          "ivPct": 11.66
         },
         {
           "strike": 760.0,
-          "moneyness": 1.0348,
-          "ivPct": 11.28
+          "moneyness": 1.0267,
+          "ivPct": 11.58
         },
         {
           "strike": 761.0,
-          "moneyness": 1.0362,
-          "ivPct": 11.23
+          "moneyness": 1.0281,
+          "ivPct": 11.49
         },
         {
           "strike": 762.0,
-          "moneyness": 1.0375,
-          "ivPct": 11.15
+          "moneyness": 1.0294,
+          "ivPct": 11.46
         },
         {
           "strike": 763.0,
-          "moneyness": 1.0389,
-          "ivPct": 11.12
+          "moneyness": 1.0308,
+          "ivPct": 11.34
         },
         {
           "strike": 764.0,
-          "moneyness": 1.0402,
-          "ivPct": 11.07
+          "moneyness": 1.0321,
+          "ivPct": 11.29
         },
         {
           "strike": 765.0,
-          "moneyness": 1.0416,
-          "ivPct": 11.02
+          "moneyness": 1.0335,
+          "ivPct": 11.25
         },
         {
           "strike": 766.0,
-          "moneyness": 1.043,
-          "ivPct": 10.99
+          "moneyness": 1.0348,
+          "ivPct": 11.19
         },
         {
           "strike": 767.0,
-          "moneyness": 1.0443,
-          "ivPct": 10.95
+          "moneyness": 1.0362,
+          "ivPct": 11.1
         },
         {
           "strike": 768.0,
-          "moneyness": 1.0457,
-          "ivPct": 10.91
+          "moneyness": 1.0375,
+          "ivPct": 11.11
         },
         {
           "strike": 769.0,
-          "moneyness": 1.0471,
-          "ivPct": 10.92
+          "moneyness": 1.0389,
+          "ivPct": 11.01
         },
         {
           "strike": 770.0,
-          "moneyness": 1.0484,
-          "ivPct": 10.9
+          "moneyness": 1.0402,
+          "ivPct": 11.02
         },
         {
           "strike": 771.0,
-          "moneyness": 1.0498,
-          "ivPct": 10.87
+          "moneyness": 1.0416,
+          "ivPct": 11.0
         },
         {
           "strike": 772.0,
-          "moneyness": 1.0511,
-          "ivPct": 10.89
+          "moneyness": 1.0429,
+          "ivPct": 10.96
         },
         {
           "strike": 773.0,
-          "moneyness": 1.0525,
+          "moneyness": 1.0443,
           "ivPct": 10.9
         },
         {
           "strike": 774.0,
-          "moneyness": 1.0539,
-          "ivPct": 10.88
-        },
-        {
-          "strike": 775.0,
-          "moneyness": 1.0552,
+          "moneyness": 1.0456,
           "ivPct": 10.9
         },
         {
+          "strike": 775.0,
+          "moneyness": 1.047,
+          "ivPct": 10.87
+        },
+        {
           "strike": 776.0,
-          "moneyness": 1.0566,
-          "ivPct": 10.95
+          "moneyness": 1.0483,
+          "ivPct": 10.85
         },
         {
           "strike": 777.0,
-          "moneyness": 1.0579,
-          "ivPct": 10.93
+          "moneyness": 1.0497,
+          "ivPct": 10.79
         },
         {
           "strike": 778.0,
-          "moneyness": 1.0593,
-          "ivPct": 10.95
+          "moneyness": 1.051,
+          "ivPct": 10.79
         },
         {
           "strike": 779.0,
-          "moneyness": 1.0607,
-          "ivPct": 11.02
+          "moneyness": 1.0524,
+          "ivPct": 10.78
         },
         {
           "strike": 780.0,
-          "moneyness": 1.062,
-          "ivPct": 11.01
+          "moneyness": 1.0537,
+          "ivPct": 10.79
         },
         {
           "strike": 781.0,
-          "moneyness": 1.0634,
-          "ivPct": 11.06
+          "moneyness": 1.0551,
+          "ivPct": 10.77
         },
         {
           "strike": 782.0,
-          "moneyness": 1.0648,
-          "ivPct": 11.17
+          "moneyness": 1.0564,
+          "ivPct": 10.78
         },
         {
           "strike": 783.0,
-          "moneyness": 1.0661,
-          "ivPct": 11.19
+          "moneyness": 1.0578,
+          "ivPct": 10.82
         },
         {
           "strike": 784.0,
-          "moneyness": 1.0675,
-          "ivPct": 11.21
+          "moneyness": 1.0591,
+          "ivPct": 10.8
         },
         {
           "strike": 785.0,
-          "moneyness": 1.0688,
-          "ivPct": 11.3
+          "moneyness": 1.0605,
+          "ivPct": 10.85
         },
         {
           "strike": 786.0,
-          "moneyness": 1.0702,
-          "ivPct": 11.38
+          "moneyness": 1.0618,
+          "ivPct": 10.85
         },
         {
           "strike": 787.0,
-          "moneyness": 1.0716,
-          "ivPct": 11.45
+          "moneyness": 1.0632,
+          "ivPct": 10.99
         },
         {
           "strike": 788.0,
-          "moneyness": 1.0729,
-          "ivPct": 11.52
+          "moneyness": 1.0645,
+          "ivPct": 10.9
         },
         {
           "strike": 789.0,
-          "moneyness": 1.0743,
-          "ivPct": 11.6
+          "moneyness": 1.0659,
+          "ivPct": 10.98
         },
         {
           "strike": 790.0,
-          "moneyness": 1.0756,
-          "ivPct": 11.65
+          "moneyness": 1.0672,
+          "ivPct": 11.04
         },
         {
           "strike": 791.0,
-          "moneyness": 1.077,
-          "ivPct": 11.7
+          "moneyness": 1.0686,
+          "ivPct": 10.95
         },
         {
           "strike": 792.0,
-          "moneyness": 1.0784,
-          "ivPct": 11.87
+          "moneyness": 1.0699,
+          "ivPct": 10.99
         },
         {
           "strike": 793.0,
-          "moneyness": 1.0797,
-          "ivPct": 11.89
+          "moneyness": 1.0713,
+          "ivPct": 11.08
         },
         {
           "strike": 794.0,
-          "moneyness": 1.0811,
-          "ivPct": 12.06
+          "moneyness": 1.0726,
+          "ivPct": 11.18
         },
         {
           "strike": 795.0,
-          "moneyness": 1.0825,
-          "ivPct": 12.06
+          "moneyness": 1.074,
+          "ivPct": 11.18
         },
         {
           "strike": 796.0,
-          "moneyness": 1.0838,
-          "ivPct": 12.23
+          "moneyness": 1.0753,
+          "ivPct": 11.18
         },
         {
           "strike": 797.0,
-          "moneyness": 1.0852,
-          "ivPct": 12.23
+          "moneyness": 1.0767,
+          "ivPct": 11.43
         },
         {
           "strike": 798.0,
-          "moneyness": 1.0865,
-          "ivPct": 12.4
+          "moneyness": 1.078,
+          "ivPct": 11.32
         },
         {
           "strike": 799.0,
-          "moneyness": 1.0879,
-          "ivPct": 12.38
+          "moneyness": 1.0794,
+          "ivPct": 11.48
         },
         {
           "strike": 800.0,
-          "moneyness": 1.0893,
-          "ivPct": 12.55
+          "moneyness": 1.0807,
+          "ivPct": 11.43
+        },
+        {
+          "strike": 801.0,
+          "moneyness": 1.0821,
+          "ivPct": 11.6
+        },
+        {
+          "strike": 802.0,
+          "moneyness": 1.0834,
+          "ivPct": 11.62
+        },
+        {
+          "strike": 803.0,
+          "moneyness": 1.0848,
+          "ivPct": 11.55
+        },
+        {
+          "strike": 804.0,
+          "moneyness": 1.0861,
+          "ivPct": 11.57
         },
         {
           "strike": 805.0,
-          "moneyness": 1.0961,
-          "ivPct": 13.14
+          "moneyness": 1.0875,
+          "ivPct": 11.72
+        },
+        {
+          "strike": 806.0,
+          "moneyness": 1.0889,
+          "ivPct": 11.72
+        },
+        {
+          "strike": 807.0,
+          "moneyness": 1.0902,
+          "ivPct": 12.01
+        },
+        {
+          "strike": 808.0,
+          "moneyness": 1.0916,
+          "ivPct": 12.01
+        },
+        {
+          "strike": 809.0,
+          "moneyness": 1.0929,
+          "ivPct": 12.01
         },
         {
           "strike": 810.0,
-          "moneyness": 1.1029,
-          "ivPct": 13.67
+          "moneyness": 1.0943,
+          "ivPct": 11.96
+        },
+        {
+          "strike": 811.0,
+          "moneyness": 1.0956,
+          "ivPct": 12.11
+        },
+        {
+          "strike": 812.0,
+          "moneyness": 1.097,
+          "ivPct": 12.06
+        },
+        {
+          "strike": 813.0,
+          "moneyness": 1.0983,
+          "ivPct": 12.4
+        },
+        {
+          "strike": 814.0,
+          "moneyness": 1.0997,
+          "ivPct": 12.35
         },
         {
           "strike": 815.0,
-          "moneyness": 1.1097,
-          "ivPct": 14.11
+          "moneyness": 1.101,
+          "ivPct": 12.48
+        },
+        {
+          "strike": 816.0,
+          "moneyness": 1.1024,
+          "ivPct": 12.6
+        },
+        {
+          "strike": 817.0,
+          "moneyness": 1.1037,
+          "ivPct": 12.75
+        },
+        {
+          "strike": 818.0,
+          "moneyness": 1.1051,
+          "ivPct": 12.4
+        },
+        {
+          "strike": 819.0,
+          "moneyness": 1.1064,
+          "ivPct": 12.79
         },
         {
           "strike": 820.0,
-          "moneyness": 1.1165,
-          "ivPct": 14.5
+          "moneyness": 1.1078,
+          "ivPct": 12.94
+        },
+        {
+          "strike": 821.0,
+          "moneyness": 1.1091,
+          "ivPct": 12.79
+        },
+        {
+          "strike": 822.0,
+          "moneyness": 1.1105,
+          "ivPct": 12.94
+        },
+        {
+          "strike": 823.0,
+          "moneyness": 1.1118,
+          "ivPct": 13.09
+        },
+        {
+          "strike": 824.0,
+          "moneyness": 1.1132,
+          "ivPct": 12.89
+        },
+        {
+          "strike": 825.0,
+          "moneyness": 1.1145,
+          "ivPct": 13.33
+        },
+        {
+          "strike": 826.0,
+          "moneyness": 1.1159,
+          "ivPct": 13.48
+        },
+        {
+          "strike": 827.0,
+          "moneyness": 1.1172,
+          "ivPct": 13.62
+        },
+        {
+          "strike": 828.0,
+          "moneyness": 1.1186,
+          "ivPct": 13.43
+        },
+        {
+          "strike": 829.0,
+          "moneyness": 1.1199,
+          "ivPct": 13.58
+        },
+        {
+          "strike": 830.0,
+          "moneyness": 1.1213,
+          "ivPct": 13.67
+        },
+        {
+          "strike": 831.0,
+          "moneyness": 1.1226,
+          "ivPct": 13.77
+        },
+        {
+          "strike": 832.0,
+          "moneyness": 1.124,
+          "ivPct": 13.97
+        },
+        {
+          "strike": 833.0,
+          "moneyness": 1.1253,
+          "ivPct": 14.06
+        },
+        {
+          "strike": 834.0,
+          "moneyness": 1.1267,
+          "ivPct": 13.77
+        },
+        {
+          "strike": 835.0,
+          "moneyness": 1.128,
+          "ivPct": 14.31
+        },
+        {
+          "strike": 836.0,
+          "moneyness": 1.1294,
+          "ivPct": 14.45
+        },
+        {
+          "strike": 837.0,
+          "moneyness": 1.1307,
+          "ivPct": 14.16
+        },
+        {
+          "strike": 838.0,
+          "moneyness": 1.1321,
+          "ivPct": 14.26
+        },
+        {
+          "strike": 839.0,
+          "moneyness": 1.1334,
+          "ivPct": 14.36
         },
         {
           "strike": 840.0,
-          "moneyness": 1.1437,
-          "ivPct": 16.8
+          "moneyness": 1.1348,
+          "ivPct": 14.55
         },
         {
           "strike": 845.0,
-          "moneyness": 1.1505,
-          "ivPct": 17.48
+          "moneyness": 1.1415,
+          "ivPct": 15.14
         },
         {
           "strike": 850.0,
-          "moneyness": 1.1573,
-          "ivPct": 17.38
+          "moneyness": 1.1483,
+          "ivPct": 15.72
         },
         {
           "strike": 855.0,
-          "moneyness": 1.1642,
-          "ivPct": 18.16
+          "moneyness": 1.155,
+          "ivPct": 15.72
         },
         {
           "strike": 860.0,
-          "moneyness": 1.171,
-          "ivPct": 18.75
+          "moneyness": 1.1618,
+          "ivPct": 16.31
         },
         {
           "strike": 865.0,
-          "moneyness": 1.1778,
-          "ivPct": 19.34
+          "moneyness": 1.1686,
+          "ivPct": 16.8
+        },
+        {
+          "strike": 870.0,
+          "moneyness": 1.1753,
+          "ivPct": 17.38
         }
       ],
       "impliedPdf": [
         {
           "strike": 615.0,
-          "retPct": -16.26,
-          "densityPct": 4.28
+          "retPct": -16.92,
+          "densityPct": 0.0
+        },
+        {
+          "strike": 620.0,
+          "retPct": -16.24,
+          "densityPct": 0.0
         },
         {
           "strike": 625.0,
-          "retPct": -14.9,
-          "densityPct": 0.02
+          "retPct": -15.57,
+          "densityPct": 0.3
+        },
+        {
+          "strike": 630.0,
+          "retPct": -14.89,
+          "densityPct": 0.18
         },
         {
           "strike": 635.0,
-          "retPct": -13.54,
+          "retPct": -14.22,
           "densityPct": 0.0
         },
         {
           "strike": 640.0,
-          "retPct": -12.86,
-          "densityPct": 2.85
+          "retPct": -13.54,
+          "densityPct": 0.05
         },
         {
           "strike": 645.0,
-          "retPct": -12.18,
-          "densityPct": 0.0
+          "retPct": -12.86,
+          "densityPct": 0.37
         },
         {
           "strike": 650.0,
-          "retPct": -11.5,
-          "densityPct": 6.8
+          "retPct": -12.19,
+          "densityPct": 0.55
+        },
+        {
+          "strike": 655.0,
+          "retPct": -11.51,
+          "densityPct": 2.69
         },
         {
           "strike": 660.0,
-          "retPct": -10.14,
+          "retPct": -10.84,
           "densityPct": 0.0
         },
         {
-          "strike": 661.0,
-          "retPct": -10.0,
-          "densityPct": 29.59
+          "strike": 662.0,
+          "retPct": -10.57,
+          "densityPct": 8.11
         },
         {
-          "strike": 663.0,
-          "retPct": -9.73,
+          "strike": 664.0,
+          "retPct": -10.3,
           "densityPct": 0.0
         },
         {
           "strike": 665.0,
-          "retPct": -9.45,
-          "densityPct": 6.31
+          "retPct": -10.16,
+          "densityPct": 5.64
+        },
+        {
+          "strike": 666.0,
+          "retPct": -10.03,
+          "densityPct": 2.03
+        },
+        {
+          "strike": 667.0,
+          "retPct": -9.89,
+          "densityPct": 0.09
+        },
+        {
+          "strike": 668.0,
+          "retPct": -9.76,
+          "densityPct": 0.0
         },
         {
           "strike": 669.0,
-          "retPct": -8.91,
-          "densityPct": 0.0
+          "retPct": -9.62,
+          "densityPct": 0.9
         },
         {
           "strike": 670.0,
-          "retPct": -8.77,
-          "densityPct": 8.45
+          "retPct": -9.49,
+          "densityPct": 1.57
         },
         {
           "strike": 671.0,
-          "retPct": -8.64,
-          "densityPct": 0.0
+          "retPct": -9.35,
+          "densityPct": 0.23
         },
         {
           "strike": 672.0,
-          "retPct": -8.5,
-          "densityPct": 5.55
+          "retPct": -9.22,
+          "densityPct": 0.0
+        },
+        {
+          "strike": 673.0,
+          "retPct": -9.08,
+          "densityPct": 0.0
         },
         {
           "strike": 674.0,
-          "retPct": -8.23,
+          "retPct": -8.95,
           "densityPct": 0.0
         },
         {
           "strike": 675.0,
-          "retPct": -8.09,
-          "densityPct": 11.1
+          "retPct": -8.81,
+          "densityPct": 0.95
+        },
+        {
+          "strike": 676.0,
+          "retPct": -8.68,
+          "densityPct": 1.76
+        },
+        {
+          "strike": 677.0,
+          "retPct": -8.54,
+          "densityPct": 0.0
         },
         {
           "strike": 678.0,
-          "retPct": -7.68,
+          "retPct": -8.41,
+          "densityPct": 0.0
+        },
+        {
+          "strike": 679.0,
+          "retPct": -8.27,
           "densityPct": 0.0
         },
         {
           "strike": 680.0,
-          "retPct": -7.41,
-          "densityPct": 2.81
+          "retPct": -8.14,
+          "densityPct": 0.0
+        },
+        {
+          "strike": 681.0,
+          "retPct": -8.0,
+          "densityPct": 0.0
         },
         {
           "strike": 682.0,
-          "retPct": -7.14,
+          "retPct": -7.87,
           "densityPct": 0.0
         },
         {
           "strike": 683.0,
-          "retPct": -7.0,
-          "densityPct": 2.74
+          "retPct": -7.73,
+          "densityPct": 3.83
         },
         {
           "strike": 684.0,
-          "retPct": -6.87,
-          "densityPct": 0.03
+          "retPct": -7.6,
+          "densityPct": 2.73
         },
         {
           "strike": 685.0,
-          "retPct": -6.73,
-          "densityPct": 0.01
+          "retPct": -7.46,
+          "densityPct": 0.0
         },
         {
           "strike": 686.0,
-          "retPct": -6.6,
+          "retPct": -7.33,
           "densityPct": 0.0
         },
         {
           "strike": 687.0,
-          "retPct": -6.46,
-          "densityPct": 0.03
+          "retPct": -7.19,
+          "densityPct": 0.02
         },
         {
           "strike": 688.0,
-          "retPct": -6.32,
-          "densityPct": 0.1
+          "retPct": -7.06,
+          "densityPct": 2.63
         },
         {
           "strike": 689.0,
-          "retPct": -6.19,
-          "densityPct": 0.03
+          "retPct": -6.92,
+          "densityPct": 0.0
         },
         {
           "strike": 690.0,
-          "retPct": -6.05,
-          "densityPct": 0.0
+          "retPct": -6.79,
+          "densityPct": 1.85
         },
         {
           "strike": 691.0,
-          "retPct": -5.91,
-          "densityPct": 0.0
+          "retPct": -6.65,
+          "densityPct": 0.99
         },
         {
           "strike": 692.0,
-          "retPct": -5.78,
-          "densityPct": 0.12
-        },
-        {
-          "strike": 693.0,
-          "retPct": -5.64,
-          "densityPct": 0.09
-        },
-        {
-          "strike": 694.0,
-          "retPct": -5.51,
-          "densityPct": 0.03
-        },
-        {
-          "strike": 695.0,
-          "retPct": -5.37,
-          "densityPct": 0.1
-        },
-        {
-          "strike": 696.0,
-          "retPct": -5.23,
-          "densityPct": 0.03
-        },
-        {
-          "strike": 697.0,
-          "retPct": -5.1,
+          "retPct": -6.52,
           "densityPct": 0.0
         },
         {
+          "strike": 693.0,
+          "retPct": -6.38,
+          "densityPct": 0.0
+        },
+        {
+          "strike": 694.0,
+          "retPct": -6.25,
+          "densityPct": 0.0
+        },
+        {
+          "strike": 695.0,
+          "retPct": -6.11,
+          "densityPct": 0.0
+        },
+        {
+          "strike": 696.0,
+          "retPct": -5.98,
+          "densityPct": 2.33
+        },
+        {
+          "strike": 697.0,
+          "retPct": -5.84,
+          "densityPct": 2.08
+        },
+        {
           "strike": 698.0,
-          "retPct": -4.96,
-          "densityPct": 0.01
+          "retPct": -5.7,
+          "densityPct": 1.62
         },
         {
           "strike": 699.0,
-          "retPct": -4.83,
-          "densityPct": 0.04
+          "retPct": -5.57,
+          "densityPct": 1.89
         },
         {
           "strike": 700.0,
-          "retPct": -4.69,
-          "densityPct": 0.04
+          "retPct": -5.43,
+          "densityPct": 0.0
         },
         {
           "strike": 701.0,
-          "retPct": -4.55,
-          "densityPct": 0.04
+          "retPct": -5.3,
+          "densityPct": 0.0
         },
         {
           "strike": 702.0,
-          "retPct": -4.42,
-          "densityPct": 0.07
+          "retPct": -5.16,
+          "densityPct": 1.29
         },
         {
           "strike": 703.0,
-          "retPct": -4.28,
-          "densityPct": 0.07
+          "retPct": -5.03,
+          "densityPct": 7.23
         },
         {
           "strike": 704.0,
-          "retPct": -4.14,
-          "densityPct": 0.01
+          "retPct": -4.89,
+          "densityPct": 0.0
         },
         {
           "strike": 705.0,
-          "retPct": -4.01,
+          "retPct": -4.76,
           "densityPct": 0.0
         },
         {
           "strike": 706.0,
-          "retPct": -3.87,
-          "densityPct": 0.06
-        },
-        {
-          "strike": 707.0,
-          "retPct": -3.74,
-          "densityPct": 0.09
-        },
-        {
-          "strike": 708.0,
-          "retPct": -3.6,
+          "retPct": -4.62,
           "densityPct": 0.0
         },
         {
+          "strike": 707.0,
+          "retPct": -4.49,
+          "densityPct": 2.86
+        },
+        {
+          "strike": 708.0,
+          "retPct": -4.35,
+          "densityPct": 2.84
+        },
+        {
           "strike": 709.0,
-          "retPct": -3.46,
-          "densityPct": 0.06
+          "retPct": -4.22,
+          "densityPct": 0.0
         },
         {
           "strike": 710.0,
-          "retPct": -3.33,
-          "densityPct": 2.66
+          "retPct": -4.08,
+          "densityPct": 3.63
         },
         {
           "strike": 711.0,
-          "retPct": -3.19,
-          "densityPct": 0.06
+          "retPct": -3.95,
+          "densityPct": 2.84
         },
         {
           "strike": 712.0,
-          "retPct": -3.06,
+          "retPct": -3.81,
           "densityPct": 0.0
         },
         {
           "strike": 713.0,
-          "retPct": -2.92,
-          "densityPct": 0.04
+          "retPct": -3.68,
+          "densityPct": 0.0
         },
         {
           "strike": 714.0,
-          "retPct": -2.78,
-          "densityPct": 0.07
+          "retPct": -3.54,
+          "densityPct": 4.2
         },
         {
           "strike": 715.0,
-          "retPct": -2.65,
-          "densityPct": 0.09
+          "retPct": -3.41,
+          "densityPct": 0.72
         },
         {
           "strike": 716.0,
-          "retPct": -2.51,
-          "densityPct": 0.09
+          "retPct": -3.27,
+          "densityPct": 0.0
         },
         {
           "strike": 717.0,
-          "retPct": -2.37,
-          "densityPct": 0.09
+          "retPct": -3.14,
+          "densityPct": 0.0
         },
         {
           "strike": 718.0,
-          "retPct": -2.24,
-          "densityPct": 0.07
+          "retPct": -3.0,
+          "densityPct": 2.79
         },
         {
           "strike": 719.0,
-          "retPct": -2.1,
-          "densityPct": 0.09
+          "retPct": -2.87,
+          "densityPct": 0.0
         },
         {
           "strike": 720.0,
-          "retPct": -1.97,
-          "densityPct": 0.1
+          "retPct": -2.73,
+          "densityPct": 0.0
         },
         {
           "strike": 721.0,
-          "retPct": -1.83,
-          "densityPct": 0.92
+          "retPct": -2.6,
+          "densityPct": 2.33
         },
         {
           "strike": 722.0,
-          "retPct": -1.69,
-          "densityPct": 0.09
+          "retPct": -2.46,
+          "densityPct": 3.35
         },
         {
           "strike": 723.0,
-          "retPct": -1.56,
+          "retPct": -2.33,
           "densityPct": 0.0
         },
         {
           "strike": 724.0,
-          "retPct": -1.42,
-          "densityPct": 0.12
+          "retPct": -2.19,
+          "densityPct": 0.21
         },
         {
           "strike": 725.0,
-          "retPct": -1.29,
-          "densityPct": 4.54
+          "retPct": -2.06,
+          "densityPct": 1.41
         },
         {
           "strike": 726.0,
-          "retPct": -1.15,
-          "densityPct": 0.19
+          "retPct": -1.92,
+          "densityPct": 0.25
         },
         {
           "strike": 727.0,
-          "retPct": -1.01,
+          "retPct": -1.79,
           "densityPct": 0.0
         },
         {
           "strike": 728.0,
-          "retPct": -0.88,
-          "densityPct": 0.0
+          "retPct": -1.65,
+          "densityPct": 0.62
         },
         {
           "strike": 729.0,
-          "retPct": -0.74,
-          "densityPct": 0.13
+          "retPct": -1.52,
+          "densityPct": 2.56
         },
         {
           "strike": 730.0,
-          "retPct": -0.6,
-          "densityPct": 0.91
+          "retPct": -1.38,
+          "densityPct": 0.0
         },
         {
           "strike": 731.0,
-          "retPct": -0.47,
-          "densityPct": 0.22
+          "retPct": -1.25,
+          "densityPct": 0.0
         },
         {
           "strike": 732.0,
-          "retPct": -0.33,
-          "densityPct": 0.0
+          "retPct": -1.11,
+          "densityPct": 0.49
         },
         {
           "strike": 733.0,
-          "retPct": -0.2,
-          "densityPct": 0.1
+          "retPct": -0.98,
+          "densityPct": 0.14
         },
         {
           "strike": 734.0,
-          "retPct": -0.06,
-          "densityPct": 0.5
+          "retPct": -0.84,
+          "densityPct": 0.0
         },
         {
           "strike": 735.0,
-          "retPct": 0.08,
-          "densityPct": 0.12
+          "retPct": -0.71,
+          "densityPct": 0.25
         },
         {
           "strike": 736.0,
-          "retPct": 0.21,
-          "densityPct": 0.0
+          "retPct": -0.57,
+          "densityPct": 0.49
         },
         {
           "strike": 737.0,
-          "retPct": 0.35,
-          "densityPct": 0.29
+          "retPct": -0.44,
+          "densityPct": 0.25
         },
         {
           "strike": 738.0,
-          "retPct": 0.48,
-          "densityPct": 0.23
+          "retPct": -0.3,
+          "densityPct": 0.0
         },
         {
           "strike": 739.0,
-          "retPct": 0.62,
-          "densityPct": 0.17
-        },
-        {
-          "strike": 740.0,
-          "retPct": 0.76,
-          "densityPct": 0.22
-        },
-        {
-          "strike": 741.0,
-          "retPct": 0.89,
-          "densityPct": 0.22
-        },
-        {
-          "strike": 742.0,
-          "retPct": 1.03,
-          "densityPct": 0.22
-        },
-        {
-          "strike": 743.0,
-          "retPct": 1.17,
-          "densityPct": 0.27
-        },
-        {
-          "strike": 744.0,
-          "retPct": 1.3,
-          "densityPct": 0.23
-        },
-        {
-          "strike": 745.0,
-          "retPct": 1.44,
-          "densityPct": 0.2
-        },
-        {
-          "strike": 746.0,
-          "retPct": 1.57,
-          "densityPct": 0.23
-        },
-        {
-          "strike": 747.0,
-          "retPct": 1.71,
-          "densityPct": 0.24
-        },
-        {
-          "strike": 748.0,
-          "retPct": 1.85,
-          "densityPct": 0.26
-        },
-        {
-          "strike": 749.0,
-          "retPct": 1.98,
-          "densityPct": 0.29
-        },
-        {
-          "strike": 750.0,
-          "retPct": 2.12,
-          "densityPct": 0.24
-        },
-        {
-          "strike": 751.0,
-          "retPct": 2.25,
-          "densityPct": 0.16
-        },
-        {
-          "strike": 752.0,
-          "retPct": 2.39,
-          "densityPct": 0.2
-        },
-        {
-          "strike": 753.0,
-          "retPct": 2.53,
-          "densityPct": 0.26
-        },
-        {
-          "strike": 754.0,
-          "retPct": 2.66,
-          "densityPct": 0.24
-        },
-        {
-          "strike": 755.0,
-          "retPct": 2.8,
-          "densityPct": 0.16
-        },
-        {
-          "strike": 756.0,
-          "retPct": 2.94,
-          "densityPct": 0.19
-        },
-        {
-          "strike": 757.0,
-          "retPct": 3.07,
-          "densityPct": 0.29
-        },
-        {
-          "strike": 758.0,
-          "retPct": 3.21,
-          "densityPct": 0.19
-        },
-        {
-          "strike": 759.0,
-          "retPct": 3.34,
-          "densityPct": 0.13
-        },
-        {
-          "strike": 760.0,
-          "retPct": 3.48,
-          "densityPct": 0.16
-        },
-        {
-          "strike": 761.0,
-          "retPct": 3.62,
-          "densityPct": 0.17
-        },
-        {
-          "strike": 762.0,
-          "retPct": 3.75,
-          "densityPct": 0.17
-        },
-        {
-          "strike": 763.0,
-          "retPct": 3.89,
-          "densityPct": 0.12
-        },
-        {
-          "strike": 764.0,
-          "retPct": 4.02,
-          "densityPct": 0.12
-        },
-        {
-          "strike": 765.0,
-          "retPct": 4.16,
-          "densityPct": 0.13
-        },
-        {
-          "strike": 766.0,
-          "retPct": 4.3,
-          "densityPct": 0.12
-        },
-        {
-          "strike": 767.0,
-          "retPct": 4.43,
-          "densityPct": 0.12
-        },
-        {
-          "strike": 768.0,
-          "retPct": 4.57,
-          "densityPct": 0.1
-        },
-        {
-          "strike": 769.0,
-          "retPct": 4.71,
-          "densityPct": 0.07
-        },
-        {
-          "strike": 770.0,
-          "retPct": 4.84,
-          "densityPct": 0.07
-        },
-        {
-          "strike": 771.0,
-          "retPct": 4.98,
+          "retPct": -0.17,
           "densityPct": 0.09
         },
         {
+          "strike": 740.0,
+          "retPct": -0.03,
+          "densityPct": 0.35
+        },
+        {
+          "strike": 741.0,
+          "retPct": 0.1,
+          "densityPct": 0.81
+        },
+        {
+          "strike": 742.0,
+          "retPct": 0.24,
+          "densityPct": 0.69
+        },
+        {
+          "strike": 743.0,
+          "retPct": 0.37,
+          "densityPct": 0.0
+        },
+        {
+          "strike": 744.0,
+          "retPct": 0.51,
+          "densityPct": 0.0
+        },
+        {
+          "strike": 745.0,
+          "retPct": 0.64,
+          "densityPct": 0.92
+        },
+        {
+          "strike": 746.0,
+          "retPct": 0.78,
+          "densityPct": 0.55
+        },
+        {
+          "strike": 747.0,
+          "retPct": 0.91,
+          "densityPct": 0.0
+        },
+        {
+          "strike": 748.0,
+          "retPct": 1.05,
+          "densityPct": 0.23
+        },
+        {
+          "strike": 749.0,
+          "retPct": 1.18,
+          "densityPct": 0.67
+        },
+        {
+          "strike": 750.0,
+          "retPct": 1.32,
+          "densityPct": 0.0
+        },
+        {
+          "strike": 751.0,
+          "retPct": 1.45,
+          "densityPct": 0.32
+        },
+        {
+          "strike": 752.0,
+          "retPct": 1.59,
+          "densityPct": 0.55
+        },
+        {
+          "strike": 753.0,
+          "retPct": 1.73,
+          "densityPct": 0.0
+        },
+        {
+          "strike": 754.0,
+          "retPct": 1.86,
+          "densityPct": 0.39
+        },
+        {
+          "strike": 755.0,
+          "retPct": 2.0,
+          "densityPct": 0.88
+        },
+        {
+          "strike": 756.0,
+          "retPct": 2.13,
+          "densityPct": 0.39
+        },
+        {
+          "strike": 757.0,
+          "retPct": 2.27,
+          "densityPct": 0.05
+        },
+        {
+          "strike": 758.0,
+          "retPct": 2.4,
+          "densityPct": 0.44
+        },
+        {
+          "strike": 759.0,
+          "retPct": 2.54,
+          "densityPct": 0.28
+        },
+        {
+          "strike": 760.0,
+          "retPct": 2.67,
+          "densityPct": 0.14
+        },
+        {
+          "strike": 761.0,
+          "retPct": 2.81,
+          "densityPct": 0.32
+        },
+        {
+          "strike": 762.0,
+          "retPct": 2.94,
+          "densityPct": 0.23
+        },
+        {
+          "strike": 763.0,
+          "retPct": 3.08,
+          "densityPct": 0.42
+        },
+        {
+          "strike": 764.0,
+          "retPct": 3.21,
+          "densityPct": 0.42
+        },
+        {
+          "strike": 765.0,
+          "retPct": 3.35,
+          "densityPct": 0.09
+        },
+        {
+          "strike": 766.0,
+          "retPct": 3.48,
+          "densityPct": 0.23
+        },
+        {
+          "strike": 767.0,
+          "retPct": 3.62,
+          "densityPct": 0.32
+        },
+        {
+          "strike": 768.0,
+          "retPct": 3.75,
+          "densityPct": 0.25
+        },
+        {
+          "strike": 769.0,
+          "retPct": 3.89,
+          "densityPct": 0.37
+        },
+        {
+          "strike": 770.0,
+          "retPct": 4.02,
+          "densityPct": 0.25
+        },
+        {
+          "strike": 771.0,
+          "retPct": 4.16,
+          "densityPct": 0.02
+        },
+        {
           "strike": 772.0,
-          "retPct": 5.11,
-          "densityPct": 0.07
+          "retPct": 4.29,
+          "densityPct": 0.0
         },
         {
           "strike": 773.0,
-          "retPct": 5.25,
-          "densityPct": 0.06
+          "retPct": 4.43,
+          "densityPct": 0.23
         },
         {
           "strike": 774.0,
-          "retPct": 5.39,
-          "densityPct": 0.06
+          "retPct": 4.56,
+          "densityPct": 0.3
         },
         {
           "strike": 775.0,
-          "retPct": 5.52,
-          "densityPct": 0.04
+          "retPct": 4.7,
+          "densityPct": 0.07
         },
         {
           "strike": 776.0,
-          "retPct": 5.66,
-          "densityPct": 0.04
+          "retPct": 4.83,
+          "densityPct": 0.05
         },
         {
           "strike": 777.0,
-          "retPct": 5.79,
-          "densityPct": 0.06
+          "retPct": 4.97,
+          "densityPct": 0.14
         },
         {
           "strike": 778.0,
-          "retPct": 5.93,
-          "densityPct": 0.03
+          "retPct": 5.1,
+          "densityPct": 0.18
         },
         {
           "strike": 779.0,
-          "retPct": 6.07,
-          "densityPct": 0.01
+          "retPct": 5.24,
+          "densityPct": 0.14
         },
         {
           "strike": 780.0,
-          "retPct": 6.2,
-          "densityPct": 0.04
+          "retPct": 5.37,
+          "densityPct": 0.12
         },
         {
           "strike": 781.0,
-          "retPct": 6.34,
-          "densityPct": 0.03
+          "retPct": 5.51,
+          "densityPct": 0.14
         },
         {
           "strike": 782.0,
-          "retPct": 6.48,
-          "densityPct": 0.0
+          "retPct": 5.64,
+          "densityPct": 0.07
         },
         {
           "strike": 783.0,
-          "retPct": 6.61,
-          "densityPct": 0.03
+          "retPct": 5.78,
+          "densityPct": 0.05
         },
         {
           "strike": 784.0,
-          "retPct": 6.75,
-          "densityPct": 0.03
+          "retPct": 5.91,
+          "densityPct": 0.09
         },
         {
           "strike": 785.0,
-          "retPct": 6.88,
-          "densityPct": 0.0
+          "retPct": 6.05,
+          "densityPct": 0.09
         },
         {
           "strike": 786.0,
-          "retPct": 7.02,
-          "densityPct": 0.01
+          "retPct": 6.18,
+          "densityPct": 0.05
         },
         {
           "strike": 787.0,
-          "retPct": 7.16,
-          "densityPct": 0.03
-        },
-        {
-          "strike": 788.0,
-          "retPct": 7.29,
-          "densityPct": 0.01
-        },
-        {
-          "strike": 789.0,
-          "retPct": 7.43,
+          "retPct": 6.32,
           "densityPct": 0.0
         },
         {
+          "strike": 788.0,
+          "retPct": 6.45,
+          "densityPct": 0.09
+        },
+        {
+          "strike": 789.0,
+          "retPct": 6.59,
+          "densityPct": 0.05
+        },
+        {
           "strike": 790.0,
-          "retPct": 7.56,
+          "retPct": 6.72,
           "densityPct": 0.0
         },
         {
           "strike": 791.0,
-          "retPct": 7.7,
-          "densityPct": 0.03
+          "retPct": 6.86,
+          "densityPct": 0.09
         },
         {
           "strike": 792.0,
-          "retPct": 7.84,
-          "densityPct": 0.01
+          "retPct": 6.99,
+          "densityPct": 0.14
         },
         {
           "strike": 793.0,
-          "retPct": 7.97,
+          "retPct": 7.13,
           "densityPct": 0.0
         },
         {
           "strike": 794.0,
-          "retPct": 8.11,
+          "retPct": 7.26,
           "densityPct": 0.0
         },
         {
           "strike": 795.0,
-          "retPct": 8.25,
-          "densityPct": 0.0
+          "retPct": 7.4,
+          "densityPct": 0.02
         },
         {
           "strike": 796.0,
-          "retPct": 8.38,
-          "densityPct": 0.01
+          "retPct": 7.53,
+          "densityPct": 0.05
         },
         {
           "strike": 797.0,
-          "retPct": 8.52,
-          "densityPct": 0.0
+          "retPct": 7.67,
+          "densityPct": 0.02
         },
         {
           "strike": 798.0,
-          "retPct": 8.65,
-          "densityPct": 0.0
+          "retPct": 7.8,
+          "densityPct": 0.05
         },
         {
           "strike": 799.0,
-          "retPct": 8.79,
-          "densityPct": 0.0
+          "retPct": 7.94,
+          "densityPct": 0.02
         },
         {
           "strike": 800.0,
-          "retPct": 8.93,
+          "retPct": 8.07,
+          "densityPct": 0.02
+        },
+        {
+          "strike": 801.0,
+          "retPct": 8.21,
+          "densityPct": 0.0
+        },
+        {
+          "strike": 802.0,
+          "retPct": 8.34,
+          "densityPct": 0.0
+        },
+        {
+          "strike": 803.0,
+          "retPct": 8.48,
+          "densityPct": 0.09
+        },
+        {
+          "strike": 804.0,
+          "retPct": 8.61,
           "densityPct": 0.05
         },
         {
           "strike": 805.0,
-          "retPct": 9.61,
+          "retPct": 8.75,
+          "densityPct": 0.05
+        },
+        {
+          "strike": 806.0,
+          "retPct": 8.89,
+          "densityPct": 0.07
+        },
+        {
+          "strike": 807.0,
+          "retPct": 9.02,
           "densityPct": 0.0
         },
         {
+          "strike": 808.0,
+          "retPct": 9.16,
+          "densityPct": 0.0
+        },
+        {
+          "strike": 809.0,
+          "retPct": 9.29,
+          "densityPct": 0.05
+        },
+        {
           "strike": 810.0,
-          "retPct": 10.29,
-          "densityPct": 0.01
+          "retPct": 9.43,
+          "densityPct": 0.02
+        },
+        {
+          "strike": 811.0,
+          "retPct": 9.56,
+          "densityPct": 0.05
+        },
+        {
+          "strike": 812.0,
+          "retPct": 9.7,
+          "densityPct": 0.02
+        },
+        {
+          "strike": 813.0,
+          "retPct": 9.83,
+          "densityPct": 0.0
+        },
+        {
+          "strike": 814.0,
+          "retPct": 9.97,
+          "densityPct": 0.02
         },
         {
           "strike": 815.0,
-          "retPct": 10.97,
+          "retPct": 10.1,
+          "densityPct": 0.05
+        },
+        {
+          "strike": 816.0,
+          "retPct": 10.24,
+          "densityPct": 0.0
+        },
+        {
+          "strike": 817.0,
+          "retPct": 10.37,
+          "densityPct": 0.0
+        },
+        {
+          "strike": 818.0,
+          "retPct": 10.51,
+          "densityPct": 0.14
+        },
+        {
+          "strike": 819.0,
+          "retPct": 10.64,
           "densityPct": 0.0
         },
         {
           "strike": 820.0,
-          "retPct": 11.65,
+          "retPct": 10.78,
+          "densityPct": 0.0
+        },
+        {
+          "strike": 821.0,
+          "retPct": 10.91,
+          "densityPct": 0.05
+        },
+        {
+          "strike": 822.0,
+          "retPct": 11.05,
+          "densityPct": 0.0
+        },
+        {
+          "strike": 823.0,
+          "retPct": 11.18,
+          "densityPct": 0.0
+        },
+        {
+          "strike": 824.0,
+          "retPct": 11.32,
+          "densityPct": 0.07
+        },
+        {
+          "strike": 825.0,
+          "retPct": 11.45,
+          "densityPct": 0.0
+        },
+        {
+          "strike": 826.0,
+          "retPct": 11.59,
+          "densityPct": 0.0
+        },
+        {
+          "strike": 827.0,
+          "retPct": 11.72,
+          "densityPct": 0.0
+        },
+        {
+          "strike": 828.0,
+          "retPct": 11.86,
           "densityPct": 0.02
         },
         {
+          "strike": 829.0,
+          "retPct": 11.99,
+          "densityPct": 0.02
+        },
+        {
+          "strike": 830.0,
+          "retPct": 12.13,
+          "densityPct": 0.0
+        },
+        {
+          "strike": 831.0,
+          "retPct": 12.26,
+          "densityPct": 0.0
+        },
+        {
+          "strike": 832.0,
+          "retPct": 12.4,
+          "densityPct": 0.0
+        },
+        {
+          "strike": 833.0,
+          "retPct": 12.53,
+          "densityPct": 0.0
+        },
+        {
+          "strike": 834.0,
+          "retPct": 12.67,
+          "densityPct": 0.02
+        },
+        {
+          "strike": 835.0,
+          "retPct": 12.8,
+          "densityPct": 0.0
+        },
+        {
+          "strike": 836.0,
+          "retPct": 12.94,
+          "densityPct": 0.0
+        },
+        {
+          "strike": 837.0,
+          "retPct": 13.07,
+          "densityPct": 0.05
+        },
+        {
+          "strike": 838.0,
+          "retPct": 13.21,
+          "densityPct": 0.02
+        },
+        {
+          "strike": 839.0,
+          "retPct": 13.34,
+          "densityPct": 0.0
+        },
+        {
           "strike": 840.0,
-          "retPct": 14.37,
+          "retPct": 13.48,
           "densityPct": 0.0
         },
         {
           "strike": 845.0,
-          "retPct": 15.05,
-          "densityPct": 0.01
-        },
-        {
-          "strike": 850.0,
-          "retPct": 15.73,
-          "densityPct": 0.01
-        },
-        {
-          "strike": 855.0,
-          "retPct": 16.42,
+          "retPct": 14.15,
           "densityPct": 0.0
         },
         {
+          "strike": 850.0,
+          "retPct": 14.83,
+          "densityPct": 0.0
+        },
+        {
+          "strike": 855.0,
+          "retPct": 15.5,
+          "densityPct": 0.01
+        },
+        {
           "strike": 860.0,
-          "retPct": 17.1,
+          "retPct": 16.18,
+          "densityPct": 0.0
+        },
+        {
+          "strike": 865.0,
+          "retPct": 16.86,
           "densityPct": 0.0
         }
       ]
@@ -12526,10 +12918,10 @@
     }
   ],
   "scorecard": {
-    "policyAlignment": 85.6,
+    "policyAlignment": 94.0,
     "macroGrowth": 72.5,
-    "fundingLiquidity": 67.0,
-    "creditAppetite": 4.7,
+    "fundingLiquidity": 59.0,
+    "creditAppetite": 5.2,
     "inflationAnchor": 53.2
   }
 }
