@@ -1,11 +1,11 @@
 {
   "meta": {
-    "generatedAtUtc": "2026-12-25 02:35 UTC",
+    "generatedAtUtc": "2026-12-26 02:21 UTC",
     "latestMarketDate": "2026-12-22",
     "lastPairedDate": "2026-12-22",
     "optionsSource": "Yahoo Finance",
     "recessionModel": "Daily approximation of the NY Fed monthly yield-curve model",
-    "predictionMarketDate": "2026-12-24",
+    "predictionMarketDate": "2026-12-25",
     "fundingDate": "2026-12-23"
   },
   "snapshot": {
@@ -13,8 +13,8 @@
     "effr": 4.14,
     "iorb": 4.15,
     "onRrpBn": 0.85,
-    "zqImpliedRate": 4.17,
-    "ffImpliedMoveBps": 3.0,
+    "zqImpliedRate": 4.07,
+    "ffImpliedMoveBps": -7.0,
     "dgs10": 5.02,
     "dgs2": 4.85,
     "dgs3mo": 4.45,
@@ -34,7 +34,7 @@
     "fedCutsEvent": {
       "title": "How many Fed rate cuts in 2026?",
       "endDate": "2027-01-01",
-      "volumeTotal": 57761770.0,
+      "volumeTotal": 57765210.0,
       "expectedCutsBps": 0.85,
       "buckets": [
         {
@@ -42,7 +42,7 @@
           "prob": 0.9975,
           "bps": 0,
           "spreadBps": 10.0,
-          "volume24h": 498.73,
+          "volume24h": 1106.08,
           "tokenId": "12403602920039269077597917340921667997547115084613238528792639013246536343316"
         },
         {
@@ -50,7 +50,7 @@
           "prob": 0.0015,
           "bps": 25,
           "spreadBps": 10.0,
-          "volume24h": 3331.71,
+          "volume24h": 1633.92,
           "tokenId": "113379839734351069617987084078322474966003108854908079701423911002443710490196"
         },
         {
@@ -66,7 +66,7 @@
           "prob": 0.0005,
           "bps": 75,
           "spreadBps": 10.0,
-          "volume24h": 205.23,
+          "volume24h": 0.0,
           "tokenId": "95835705062472305459663741402900736177330733688944910993896545106260819635212"
         },
         {
@@ -82,7 +82,7 @@
           "prob": 0.0005,
           "bps": 125,
           "spreadBps": 10.0,
-          "volume24h": 25.0,
+          "volume24h": 0.0,
           "tokenId": "29213252446661789250484965446100709214117256176608501943249094649759520097655"
         },
         {
@@ -108,12 +108,12 @@
       "prob": 0.305,
       "endDate": "2027-12-31",
       "slug": "us-recession-by-end-of-2027-20260807185409760",
-      "asOf": "2026-12-24",
+      "asOf": "2026-12-25",
       "bestBid": 0.3,
       "bestAsk": 0.31,
       "spreadBps": 100.0,
-      "volumeTotal": 76769.0,
-      "volume24h": 1.43
+      "volumeTotal": 77199.0,
+      "volume24h": 429.97
     },
     "treasuryTargets": [
       {
@@ -1460,12 +1460,12 @@
         "direction": "High",
         "endDate": "2027-01-01",
         "question": "Will the 10-year Treasury yield hit 5.5% before 2027?",
-        "bestBid": 0.004,
+        "bestBid": 0.005,
         "bestAsk": 0.008,
         "label": "5.5%",
         "strikePct": 5.5,
-        "prob": 0.006,
-        "spreadBps": 40.0,
+        "prob": 0.0065,
+        "spreadBps": 30.0,
         "volume24h": 0.0,
         "tokenId": "108315584853799729838614333748063377472256875592940383916811669252949563879956",
         "historicalHitProbabilityByDay": [
@@ -3069,11 +3069,11 @@
         "endDate": "2027-01-01",
         "question": "Will the 10-year Treasury yield hit 5.4% before 2027?",
         "bestBid": 0.004,
-        "bestAsk": 0.017,
+        "bestAsk": 0.016,
         "label": "5.4%",
         "strikePct": 5.4,
-        "prob": 0.0105,
-        "spreadBps": 130.0,
+        "prob": 0.01,
+        "spreadBps": 120.0,
         "volume24h": 0.0,
         "tokenId": "107662465612284217008576526052833129774571850056557216303209539315938038146517",
         "historicalHitProbabilityByDay": [
@@ -3605,11 +3605,11 @@
         "endDate": "2027-01-01",
         "question": "Will the 10-year Treasury yield hit 5.3% before 2027?",
         "bestBid": 0.006,
-        "bestAsk": 0.024,
+        "bestAsk": 0.022,
         "label": "5.3%",
         "strikePct": 5.3,
-        "prob": 0.015,
-        "spreadBps": 180.0,
+        "prob": 0.014,
+        "spreadBps": 160.0,
         "volume24h": 0.0,
         "tokenId": "50916940167452423230111583416637354596299099392796523512349392426299850287396",
         "historicalHitProbabilityByDay": [
@@ -4140,13 +4140,13 @@
         "direction": "Low",
         "endDate": "2026-12-31",
         "question": "Will the 10-year Treasury yield dip below 3.5% before 2027?",
-        "bestBid": 0.001,
-        "bestAsk": 0.008,
+        "bestBid": 0.002,
+        "bestAsk": 0.011,
         "label": "Below 3.5%",
         "strikePct": 3.5,
-        "prob": 0.0045,
-        "spreadBps": 70.0,
-        "volume24h": 244.76,
+        "prob": 0.0065,
+        "spreadBps": 90.0,
+        "volume24h": 57.56,
         "tokenId": "22843583070085866499779544111634722619527116140422802430947064336485548248817",
         "historicalHitProbabilityByDay": [
           0.0,
@@ -4682,7 +4682,7 @@
         "strikePct": 2.0,
         "prob": 0.0055,
         "spreadBps": 70.0,
-        "volume24h": 144.06,
+        "volume24h": 0.0,
         "tokenId": "52157149300174818059363426658218018250717387200396727951520298136135654337625",
         "historicalHitProbabilityByDay": [
           0.0,
@@ -4945,12 +4945,12 @@
         "endDate": "2026-12-31",
         "question": "Will the 10-year Treasury yield dip below 1.0% before 2027?",
         "bestBid": 0.002,
-        "bestAsk": 0.006,
+        "bestAsk": 0.008,
         "label": "Below 1.0%",
         "strikePct": 1.0,
-        "prob": 0.004,
-        "spreadBps": 40.0,
-        "volume24h": 28.31,
+        "prob": 0.005,
+        "spreadBps": 60.0,
+        "volume24h": 151.0,
         "tokenId": "57362872515996779646330392792968364197447194546322339120726729263378672989286",
         "historicalHitProbabilityByDay": [
           0.0,
@@ -5481,12 +5481,12 @@
         "endDate": "2026-12-31",
         "question": "Will the 10-year Treasury yield dip below 3.7% before 2027?",
         "bestBid": 0.002,
-        "bestAsk": 0.006,
+        "bestAsk": 0.007,
         "label": "Below 3.7%",
         "strikePct": 3.7,
-        "prob": 0.004,
-        "spreadBps": 40.0,
-        "volume24h": 0.0,
+        "prob": 0.0045,
+        "spreadBps": 50.0,
+        "volume24h": 10.0,
         "tokenId": "47444534299909833523895770503794407142886446645714999566458266374804914542946",
         "historicalHitProbabilityByDay": [
           0.0,
@@ -5748,13 +5748,13 @@
         "direction": "Low",
         "endDate": "2026-12-31",
         "question": "Will the 10-year Treasury yield dip below 3.8% before 2027?",
-        "bestBid": 0.003,
-        "bestAsk": 0.02,
+        "bestBid": 0.001,
+        "bestAsk": 0.011,
         "label": "Below 3.8%",
         "strikePct": 3.8,
-        "prob": 0.0115,
-        "spreadBps": 170.0,
-        "volume24h": 361.88,
+        "prob": 0.006,
+        "spreadBps": 100.0,
+        "volume24h": 1393.51,
         "tokenId": "9347111990487733900636918391489984417162545174162283131843493265461066742663",
         "historicalHitProbabilityByDay": [
           0.0,
@@ -6022,7 +6022,7 @@
         "strikePct": 3.9,
         "prob": 0.0065,
         "spreadBps": 90.0,
-        "volume24h": 109.97,
+        "volume24h": 0.0,
         "tokenId": "98460221163491257582561784482909447764170654893388981688283099290558156631581",
         "historicalHitProbabilityByDay": [
           0.0,
@@ -6284,13 +6284,13 @@
         "direction": "Low",
         "endDate": "2026-12-31",
         "question": "Will the 10-year Treasury yield dip below 4.6% before 2027?",
-        "bestBid": 0.007,
-        "bestAsk": 0.042,
+        "bestBid": 0.005,
+        "bestAsk": 0.031,
         "label": "Below 4.6%",
         "strikePct": 4.6,
-        "prob": 0.0245,
-        "spreadBps": 350.0,
-        "volume24h": 57.93,
+        "prob": 0.018,
+        "spreadBps": 260.0,
+        "volume24h": 0.0,
         "tokenId": "14458236935441980416702298545156691943978416610154669252189355802825560494869",
         "historicalHitProbabilityByDay": [
           0.0,
@@ -6552,13 +6552,13 @@
         "direction": "Low",
         "endDate": "2026-12-31",
         "question": "Will the 10-year Treasury yield dip below 4.7% before 2027?",
-        "bestBid": 0.02,
-        "bestAsk": 0.021,
+        "bestBid": 0.003,
+        "bestAsk": 0.007,
         "label": "Below 4.7%",
         "strikePct": 4.7,
-        "prob": 0.0205,
-        "spreadBps": 10.0,
-        "volume24h": 332.93,
+        "prob": 0.005,
+        "spreadBps": 40.0,
+        "volume24h": 277.62,
         "tokenId": "105575247226199211851144666383079625619226355982423363763955341652109592949985",
         "historicalHitProbabilityByDay": [
           0.0,
@@ -6821,11 +6821,11 @@
         "endDate": "2026-12-31",
         "question": "Will the 10-year Treasury yield dip below 4.1% before 2027?",
         "bestBid": 0.001,
-        "bestAsk": 0.016,
+        "bestAsk": 0.006,
         "label": "Below 4.1%",
         "strikePct": 4.1,
-        "prob": 0.0085,
-        "spreadBps": 150.0,
+        "prob": 0.0035,
+        "spreadBps": 50.0,
         "volume24h": 0.0,
         "tokenId": "11797829177249130751321130966633883625216578029615811573786065330150961482600",
         "historicalHitProbabilityByDay": [
@@ -7088,13 +7088,13 @@
         "direction": "Low",
         "endDate": "2026-12-31",
         "question": "Will the 10-year Treasury yield dip below 4.4% before 2027?",
-        "bestBid": 0.002,
-        "bestAsk": 0.03,
+        "bestBid": 0.003,
+        "bestAsk": 0.026,
         "label": "Below 4.4%",
         "strikePct": 4.4,
-        "prob": 0.016,
-        "spreadBps": 280.0,
-        "volume24h": 13.83,
+        "prob": 0.0145,
+        "spreadBps": 230.0,
+        "volume24h": 0.0,
         "tokenId": "91031976950191216975776783306691350602085701210559510601233870478855839692221",
         "historicalHitProbabilityByDay": [
           0.0,
@@ -7356,13 +7356,13 @@
         "direction": "Low",
         "endDate": "2026-12-31",
         "question": "Will the 10-year Treasury yield dip below 4.2% before 2027?",
-        "bestBid": 0.01,
-        "bestAsk": 0.02,
+        "bestBid": 0.002,
+        "bestAsk": 0.01,
         "label": "Below 4.2%",
         "strikePct": 4.2,
-        "prob": 0.015,
-        "spreadBps": 100.0,
-        "volume24h": 248.83,
+        "prob": 0.006,
+        "spreadBps": 80.0,
+        "volume24h": 689.08,
         "tokenId": "42840903890643766721780657230749146728767244709620425387047732937391587397865",
         "historicalHitProbabilityByDay": [
           0.0,
@@ -7624,13 +7624,13 @@
         "direction": "Low",
         "endDate": "2026-12-31",
         "question": "Will the 10-year Treasury yield dip below 4.5% before 2027?",
-        "bestBid": 0.008,
-        "bestAsk": 0.028,
+        "bestBid": 0.007,
+        "bestAsk": 0.016,
         "label": "Below 4.5%",
         "strikePct": 4.5,
-        "prob": 0.018,
-        "spreadBps": 200.0,
-        "volume24h": 80.25,
+        "prob": 0.0115,
+        "spreadBps": 90.0,
+        "volume24h": 145.26,
         "tokenId": "115587788967667516104318780807296106046039485087805648329724993757322582324117",
         "historicalHitProbabilityByDay": [
           0.0,
@@ -7892,13 +7892,13 @@
         "direction": "Low",
         "endDate": "2026-12-31",
         "question": "Will the 10-year Treasury yield dip below 4.3% before 2027?",
-        "bestBid": 0.007,
-        "bestAsk": 0.04,
+        "bestBid": 0.005,
+        "bestAsk": 0.015,
         "label": "Below 4.3%",
         "strikePct": 4.3,
-        "prob": 0.0235,
-        "spreadBps": 330.0,
-        "volume24h": 20.0,
+        "prob": 0.01,
+        "spreadBps": 100.0,
+        "volume24h": 284.2,
         "tokenId": "34230006887909506414497009695749527712807325690979659822077655532057850515702",
         "historicalHitProbabilityByDay": [
           0.0,
@@ -8160,13 +8160,13 @@
         "direction": "Low",
         "endDate": "2027-01-01",
         "question": "Will the 10-year Treasury yield dip below 4.8% before 2027?",
-        "bestBid": 0.008,
-        "bestAsk": 0.038,
+        "bestBid": 0.012,
+        "bestAsk": 0.046,
         "label": "Below 4.8%",
         "strikePct": 4.8,
-        "prob": 0.023,
-        "spreadBps": 300.0,
-        "volume24h": 298.89,
+        "prob": 0.029,
+        "spreadBps": 340.0,
+        "volume24h": 116.12,
         "tokenId": "46392425875322659455120659140993711053391546329063839911326661297654105525456",
         "historicalHitProbabilityByDay": [
           0.0,
@@ -8696,295 +8696,223 @@
     "microstructureTop": [
       {
         "name": "Fed Decision in January? (25 bps increase)",
-        "prob": 0.875,
+        "prob": 0.885,
         "spreadBps": 100.0,
-        "volume24h": 327010.06,
-        "liquidity": 1478801.55
-      },
-      {
-        "name": "US recession by end of 2026?",
-        "prob": 0.0065,
-        "spreadBps": 10.0,
-        "volume24h": 86121.62,
-        "liquidity": 99038.02
+        "volume24h": 61696.08,
+        "liquidity": 1549836.7
       },
       {
         "name": "Fed Decision in January? (25 bps decrease)",
         "prob": 0.0035,
         "spreadBps": 10.0,
-        "volume24h": 60499.07,
-        "liquidity": 630964.43
+        "volume24h": 59077.99,
+        "liquidity": 668999.87
       },
       {
         "name": "Fed Decision in January? (50+ bps decrease)",
-        "prob": 0.0045,
+        "prob": 0.0065,
         "spreadBps": 10.0,
-        "volume24h": 54616.53,
-        "liquidity": 275938.66
+        "volume24h": 37516.32,
+        "liquidity": 251389.96
       },
       {
         "name": "Fed Decision in January? (No change)",
-        "prob": 0.115,
+        "prob": 0.105,
         "spreadBps": 100.0,
-        "volume24h": 41837.25,
-        "liquidity": 1123120.88
+        "volume24h": 24411.07,
+        "liquidity": 1201073.23
       },
       {
-        "name": "Largest Company end of December 2026? (NVIDIA)",
+        "name": "Lisa Cook officially out as Fed Governor by...? (December 31)",
         "prob": 0.0025,
         "spreadBps": 10.0,
-        "volume24h": 26588.43,
-        "liquidity": 159426.49
+        "volume24h": 15452.58,
+        "liquidity": 34864.27
+      },
+      {
+        "name": "Largest Company end of December 2026? (Apple)",
+        "prob": 0.9925,
+        "spreadBps": 10.0,
+        "volume24h": 11015.02,
+        "liquidity": 64830.43
+      },
+      {
+        "name": "US recession by end of 2026?",
+        "prob": 0.0065,
+        "spreadBps": 10.0,
+        "volume24h": 9938.25,
+        "liquidity": 88731.57
       },
       {
         "name": "How many Fed rate cuts in 2027?",
         "prob": 0.475,
         "spreadBps": 100.0,
-        "volume24h": 17078.35,
-        "liquidity": 69223.18
+        "volume24h": 7165.4,
+        "liquidity": 95503.08
       },
       {
-        "name": "Largest Company end of December 2026? (Apple)",
-        "prob": 0.9935,
-        "spreadBps": 10.0,
-        "volume24h": 13576.2,
-        "liquidity": 74114.69
+        "name": "Fed Decision in March? (25 bps increase)",
+        "prob": 0.635,
+        "spreadBps": 100.0,
+        "volume24h": 6240.08,
+        "liquidity": 117798.37
+      },
+      {
+        "name": "Fed Decision in March? (No change)",
+        "prob": 0.325,
+        "spreadBps": 100.0,
+        "volume24h": 5573.43,
+        "liquidity": 141805.3
       },
       {
         "name": "Fed Decision in January? (50+ bps increase)",
         "prob": 0.0085,
         "spreadBps": 10.0,
-        "volume24h": 10757.38,
-        "liquidity": 264683.42
-      },
-      {
-        "name": "Will China unban Bitcoin by 2027?",
-        "prob": 0.004,
-        "spreadBps": 20.0,
-        "volume24h": 6972.4,
-        "liquidity": 27578.53
-      },
-      {
-        "name": "How many Fed rate cuts in 2027? (3)",
-        "prob": 0.075,
-        "spreadBps": 300.0,
-        "volume24h": 6274.63,
-        "liquidity": 72956.23
-      },
-      {
-        "name": "Fed Decision in June? (No change)",
-        "prob": 0.64,
-        "spreadBps": 200.0,
-        "volume24h": 5983.32,
-        "liquidity": 311882.66
-      },
-      {
-        "name": "Fed decisions December 2026 to March 2027? (Hike-Hike-Hike)",
-        "prob": 0.575,
-        "spreadBps": 300.0,
-        "volume24h": 4742.97,
-        "liquidity": 53036.22
-      },
-      {
-        "name": "How many Fed rate cuts in 2026? (1 (25 bps))",
-        "prob": 0.0015,
-        "spreadBps": 10.0,
-        "volume24h": 3331.71,
-        "liquidity": 82092.48
-      },
-      {
-        "name": "Fed Decision in June? (50+ bps increase)",
-        "prob": 0.0075,
-        "spreadBps": 10.0,
-        "volume24h": 3288.01,
-        "liquidity": 142690.18
-      },
-      {
-        "name": "Fed emergency rate cut before 2027?",
-        "prob": 0.0025,
-        "spreadBps": 30.0,
-        "volume24h": 3128.59,
-        "liquidity": 52593.32
-      },
-      {
-        "name": "Fed Decision in June? (25 bps increase)",
-        "prob": 0.285,
-        "spreadBps": 100.0,
-        "volume24h": 3016.15,
-        "liquidity": 225704.16
-      },
-      {
-        "name": "Fed decisions (Oct-Jan) (Pause-Hike-Hike)",
-        "prob": 0.881,
-        "spreadBps": 100.0,
-        "volume24h": 2698.94,
-        "liquidity": 95145.63
+        "volume24h": 4729.4,
+        "liquidity": 271336.5
       },
       {
         "name": "Fed Decision in March? (25 bps decrease)",
         "prob": 0.0315,
         "spreadBps": 10.0,
-        "volume24h": 2468.55,
-        "liquidity": 133062.89
+        "volume24h": 4150.96,
+        "liquidity": 170128.8
       },
       {
-        "name": "Largest Company end of December 2026? (Microsoft)",
+        "name": "Fed Decision in March? (50+ bps decrease)",
+        "prob": 0.0115,
+        "spreadBps": 30.0,
+        "volume24h": 4058.32,
+        "liquidity": 134553.09
+      },
+      {
+        "name": "Fed Decision in June? (50+ bps decrease)",
+        "prob": 0.017,
+        "spreadBps": 80.0,
+        "volume24h": 3758.24,
+        "liquidity": 74909.24
+      },
+      {
+        "name": "Fed Funds Rate Hit In 2027? (\u2191 5.0%)",
+        "prob": 0.3,
+        "spreadBps": 200.0,
+        "volume24h": 3713.51,
+        "liquidity": 41027.38
+      },
+      {
+        "name": "Which CEOs will be out before 2027? (Sam Altman - OpenAI)",
+        "prob": 0.006,
+        "spreadBps": 60.0,
+        "volume24h": 3518.78,
+        "liquidity": 5033.27
+      },
+      {
+        "name": "Largest Company end of December 2026? (Alphabet)",
         "prob": 0.0015,
         "spreadBps": 10.0,
-        "volume24h": 2423.93,
-        "liquidity": 183685.11
+        "volume24h": 3254.9,
+        "liquidity": 155636.63
+      },
+      {
+        "name": "Largest Company end of December 2026? (NVIDIA)",
+        "prob": 0.0025,
+        "spreadBps": 10.0,
+        "volume24h": 3106.62,
+        "liquidity": 156263.34
+      },
+      {
+        "name": "Fed Decision in March? (50+ bps increase)",
+        "prob": 0.008,
+        "spreadBps": 20.0,
+        "volume24h": 3026.49,
+        "liquidity": 138202.15
+      },
+      {
+        "name": "Trump publicly insults Warsh by...? (December 31)",
+        "prob": 0.0105,
+        "spreadBps": 10.0,
+        "volume24h": 2143.09,
+        "liquidity": 9785.53
       }
     ],
     "orderbookDepths": [
       {
         "label": "Fed Decision in January? (25 bps increase)",
-        "bestBid": 0.87,
-        "bestAsk": 0.88,
-        "mid": 0.875,
+        "bestBid": 0.88,
+        "bestAsk": 0.89,
+        "mid": 0.885,
         "spreadBps": 100.0,
-        "bidDepth100bps": 241154.75,
-        "askDepth100bps": 50009.48,
+        "bidDepth100bps": 203348.36,
+        "askDepth100bps": 386845.17,
         "slippage5kBuyBps": 50.0,
         "slippage25kBuyBps": 50.0,
-        "slippage100kBuyBps": 99.7,
+        "slippage100kBuyBps": 50.0,
         "topBids": [
           {
+            "price": 0.88,
+            "usd": 203348.4
+          },
+          {
             "price": 0.87,
-            "usd": 241154.8
+            "usd": 379648.5
           },
           {
             "price": 0.86,
-            "usd": 265925.6
+            "usd": 57943.8
           },
           {
             "price": 0.85,
-            "usd": 39273.9
+            "usd": 15376.4
           },
           {
             "price": 0.84,
-            "usd": 9877.6
+            "usd": 5898.6
           },
           {
             "price": 0.83,
-            "usd": 4160.2
+            "usd": 3595.8
           },
           {
             "price": 0.82,
-            "usd": 287.9
+            "usd": 247.8
           },
           {
             "price": 0.81,
-            "usd": 3394.0
-          },
-          {
-            "price": 0.8,
-            "usd": 94114.5
+            "usd": 4128.6
           }
         ],
         "topAsks": [
           {
-            "price": 0.88,
-            "usd": 50009.5
-          },
-          {
             "price": 0.89,
-            "usd": 4254221.2
+            "usd": 386845.2
           },
           {
             "price": 0.9,
-            "usd": 1369573.9
+            "usd": 4416238.7
           },
           {
             "price": 0.91,
-            "usd": 16682.7
+            "usd": 1131313.0
           },
           {
             "price": 0.92,
-            "usd": 9125.8
+            "usd": 8799.7
           },
           {
             "price": 0.93,
-            "usd": 9999.6
+            "usd": 13779.5
           },
           {
             "price": 0.94,
-            "usd": 8369.6
+            "usd": 21163.1
           },
           {
             "price": 0.95,
-            "usd": 7763.7
-          }
-        ]
-      },
-      {
-        "label": "US recession by end of 2026?",
-        "bestBid": 0.006,
-        "bestAsk": 0.007,
-        "mid": 0.0065,
-        "spreadBps": 10.0,
-        "bidDepth100bps": 137.19,
-        "askDepth100bps": 168.06,
-        "slippage5kBuyBps": 457.1,
-        "slippage25kBuyBps": 2007.0,
-        "slippage100kBuyBps": 5034.8,
-        "topBids": [
-          {
-            "price": 0.006,
-            "usd": 30.6
+            "usd": 7756.8
           },
           {
-            "price": 0.005,
-            "usd": 13.7
-          },
-          {
-            "price": 0.004,
-            "usd": 21.0
-          },
-          {
-            "price": 0.003,
-            "usd": 23.1
-          },
-          {
-            "price": 0.002,
-            "usd": 21.8
-          },
-          {
-            "price": 0.001,
-            "usd": 27.0
-          }
-        ],
-        "topAsks": [
-          {
-            "price": 0.007,
-            "usd": 105.9
-          },
-          {
-            "price": 0.008,
-            "usd": 0.7
-          },
-          {
-            "price": 0.009,
-            "usd": 3.2
-          },
-          {
-            "price": 0.01,
-            "usd": 7.3
-          },
-          {
-            "price": 0.012,
-            "usd": 7.2
-          },
-          {
-            "price": 0.014,
-            "usd": 11.0
-          },
-          {
-            "price": 0.015,
-            "usd": 32.8
-          },
-          {
-            "price": 0.02,
-            "usd": 7.6
+            "price": 0.96,
+            "usd": 40180.7
           }
         ]
       },
@@ -8994,19 +8922,19 @@
         "bestAsk": 0.004,
         "mid": 0.0035,
         "spreadBps": 10.0,
-        "bidDepth100bps": 5420.25,
-        "askDepth100bps": 2655.86,
-        "slippage5kBuyBps": 58.6,
-        "slippage25kBuyBps": 368.4,
-        "slippage100kBuyBps": 1387.5,
+        "bidDepth100bps": 5279.51,
+        "askDepth100bps": 2819.07,
+        "slippage5kBuyBps": 52.2,
+        "slippage25kBuyBps": 344.9,
+        "slippage100kBuyBps": 1314.3,
         "topBids": [
           {
             "price": 0.003,
-            "usd": 2540.5
+            "usd": 2399.7
           },
           {
             "price": 0.002,
-            "usd": 1650.3
+            "usd": 1650.4
           },
           {
             "price": 0.001,
@@ -9016,91 +8944,87 @@
         "topAsks": [
           {
             "price": 0.004,
-            "usd": 194.2
+            "usd": 396.3
           },
           {
             "price": 0.005,
-            "usd": 768.0
+            "usd": 766.5
           },
           {
             "price": 0.006,
-            "usd": 653.6
+            "usd": 652.0
           },
           {
             "price": 0.007,
-            "usd": 275.2
+            "usd": 272.6
           },
           {
             "price": 0.008,
-            "usd": 113.1
+            "usd": 112.9
           },
           {
             "price": 0.009,
-            "usd": 160.2
+            "usd": 160.3
           },
           {
             "price": 0.01,
-            "usd": 362.1
+            "usd": 362.4
           },
           {
             "price": 0.011,
-            "usd": 116.9
+            "usd": 6.8
           }
         ]
       },
       {
         "label": "Fed Decision in January? (50+ bps decrease)",
-        "bestBid": 0.004,
-        "bestAsk": 0.005,
-        "mid": 0.0045,
+        "bestBid": 0.006,
+        "bestAsk": 0.007,
+        "mid": 0.0065,
         "spreadBps": 10.0,
-        "bidDepth100bps": 9163.88,
-        "askDepth100bps": 1088.37,
-        "slippage5kBuyBps": 188.8,
-        "slippage25kBuyBps": 902.2,
-        "slippage100kBuyBps": 2862.6,
+        "bidDepth100bps": 9620.15,
+        "askDepth100bps": 984.74,
+        "slippage5kBuyBps": 194.8,
+        "slippage25kBuyBps": 985.8,
+        "slippage100kBuyBps": 3074.3,
         "topBids": [
           {
+            "price": 0.006,
+            "usd": 2.7
+          },
+          {
+            "price": 0.005,
+            "usd": 460.9
+          },
+          {
             "price": 0.004,
-            "usd": 556.8
+            "usd": 566.3
           },
           {
             "price": 0.003,
-            "usd": 1496.3
+            "usd": 1406.1
           },
           {
             "price": 0.002,
-            "usd": 4735.4
+            "usd": 4774.3
           },
           {
             "price": 0.001,
-            "usd": 2375.3
+            "usd": 2409.8
           }
         ],
         "topAsks": [
           {
-            "price": 0.005,
-            "usd": 23.5
-          },
-          {
-            "price": 0.006,
-            "usd": 25.9
-          },
-          {
             "price": 0.007,
-            "usd": 863.0
+            "usd": 800.3
           },
           {
             "price": 0.008,
-            "usd": 40.5
-          },
-          {
-            "price": 0.009,
-            "usd": 1.3
+            "usd": 17.1
           },
           {
             "price": 0.01,
-            "usd": 100.4
+            "usd": 0.4
           },
           {
             "price": 0.011,
@@ -9108,87 +9032,155 @@
           },
           {
             "price": 0.012,
-            "usd": 22.7
+            "usd": 58.7
+          },
+          {
+            "price": 0.013,
+            "usd": 3.6
+          },
+          {
+            "price": 0.014,
+            "usd": 11.1
+          },
+          {
+            "price": 0.015,
+            "usd": 90.4
           }
         ]
       },
       {
         "label": "Fed Decision in January? (No change)",
-        "bestBid": 0.11,
-        "bestAsk": 0.12,
-        "mid": 0.115,
+        "bestBid": 0.1,
+        "bestAsk": 0.11,
+        "mid": 0.105,
         "spreadBps": 100.0,
-        "bidDepth100bps": 133.91,
-        "askDepth100bps": 4450.73,
-        "slippage5kBuyBps": 60.2,
-        "slippage25kBuyBps": 131.0,
-        "slippage100kBuyBps": 663.7,
+        "bidDepth100bps": 23060.83,
+        "askDepth100bps": 23350.86,
+        "slippage5kBuyBps": 50.0,
+        "slippage25kBuyBps": 56.1,
+        "slippage100kBuyBps": 459.0,
         "topBids": [
           {
-            "price": 0.11,
-            "usd": 133.9
-          },
-          {
             "price": 0.1,
-            "usd": 38252.9
+            "usd": 23060.8
           },
           {
             "price": 0.09,
-            "usd": 528702.6
+            "usd": 435152.4
           },
           {
             "price": 0.08,
-            "usd": 569.6
+            "usd": 61407.7
           },
           {
             "price": 0.07,
-            "usd": 589.5
+            "usd": 790.5
           },
           {
             "price": 0.06,
-            "usd": 395.0
+            "usd": 488.8
           },
           {
             "price": 0.05,
-            "usd": 466.1
+            "usd": 460.4
           },
           {
             "price": 0.04,
-            "usd": 708.4
+            "usd": 704.6
+          },
+          {
+            "price": 0.03,
+            "usd": 791.8
           }
         ],
         "topAsks": [
           {
+            "price": 0.11,
+            "usd": 23350.9
+          },
+          {
             "price": 0.12,
-            "usd": 4450.7
+            "usd": 26143.6
           },
           {
             "price": 0.13,
-            "usd": 36428.0
+            "usd": 9242.8
           },
           {
             "price": 0.14,
-            "usd": 8490.4
+            "usd": 2585.8
           },
           {
             "price": 0.15,
-            "usd": 5418.8
+            "usd": 4723.1
           },
           {
             "price": 0.16,
-            "usd": 1738.6
+            "usd": 1702.4
           },
           {
             "price": 0.17,
-            "usd": 2880.9
+            "usd": 2868.3
           },
           {
             "price": 0.18,
-            "usd": 1807.7
+            "usd": 1813.7
+          }
+        ]
+      },
+      {
+        "label": "Lisa Cook officially out as Fed Governor by...? (December 31)",
+        "bestBid": 0.002,
+        "bestAsk": 0.003,
+        "mid": 0.0025,
+        "spreadBps": 10.0,
+        "bidDepth100bps": 54.13,
+        "askDepth100bps": 70.18,
+        "slippage5kBuyBps": 1859.7,
+        "slippage25kBuyBps": 4180.4,
+        "slippage100kBuyBps": 7288.3,
+        "topBids": [
+          {
+            "price": 0.002,
+            "usd": 26.8
           },
           {
-            "price": 0.19,
-            "usd": 969.6
+            "price": 0.001,
+            "usd": 27.3
+          }
+        ],
+        "topAsks": [
+          {
+            "price": 0.003,
+            "usd": 7.6
+          },
+          {
+            "price": 0.008,
+            "usd": 0.0
+          },
+          {
+            "price": 0.009,
+            "usd": 3.1
+          },
+          {
+            "price": 0.01,
+            "usd": 59.5
+          },
+          {
+            "price": 0.014,
+            "usd": 2.1
+          },
+          {
+            "price": 0.015,
+            "usd": 1.7
+          },
+          {
+            "price": 0.043,
+            "usd": 4.3
+          },
+          {
+            "price": 0.044,
+            "usd": 19.8
           }
         ]
       }
@@ -9237,178 +9229,178 @@
   },
   "options": {
     "tlt": {
-      "asOf": "2026-12-24",
+      "asOf": "2026-12-25",
       "symbol": "TLT",
       "spot": 79.67,
       "expiration": "2027-01-29",
-      "dte": 34.9,
-      "atmIvPct": 10.05,
+      "dte": 33.9,
+      "atmIvPct": 10.19,
       "skew25dPct": -1.51,
       "smile": [
         {
           "strike": 70.0,
           "moneyness": 0.8786,
-          "ivPct": 19.73
+          "ivPct": 19.92
         },
         {
           "strike": 72.0,
           "moneyness": 0.9037,
-          "ivPct": 15.92
+          "ivPct": 16.21
         },
         {
           "strike": 73.0,
           "moneyness": 0.9163,
-          "ivPct": 14.06
+          "ivPct": 14.26
         },
         {
           "strike": 74.0,
           "moneyness": 0.9288,
-          "ivPct": 12.79
+          "ivPct": 12.99
         },
         {
           "strike": 74.5,
           "moneyness": 0.9351,
-          "ivPct": 12.31
+          "ivPct": 12.5
         },
         {
           "strike": 75.0,
           "moneyness": 0.9414,
-          "ivPct": 11.72
+          "ivPct": 11.91
         },
         {
           "strike": 75.5,
           "moneyness": 0.9477,
-          "ivPct": 11.38
+          "ivPct": 11.52
         },
         {
           "strike": 76.0,
           "moneyness": 0.9539,
-          "ivPct": 10.84
+          "ivPct": 10.99
         },
         {
           "strike": 76.5,
           "moneyness": 0.9602,
-          "ivPct": 10.4
+          "ivPct": 10.55
         },
         {
           "strike": 77.0,
           "moneyness": 0.9665,
-          "ivPct": 9.94
+          "ivPct": 10.06
         },
         {
           "strike": 77.5,
           "moneyness": 0.9728,
-          "ivPct": 9.57
+          "ivPct": 9.72
         },
         {
           "strike": 78.0,
           "moneyness": 0.979,
-          "ivPct": 9.38
+          "ivPct": 9.5
         },
         {
           "strike": 78.5,
           "moneyness": 0.9853,
-          "ivPct": 9.16
+          "ivPct": 9.3
         },
         {
           "strike": 79.0,
           "moneyness": 0.9916,
-          "ivPct": 8.8
+          "ivPct": 8.94
         },
         {
           "strike": 79.5,
           "moneyness": 0.9979,
-          "ivPct": 8.86
+          "ivPct": 8.99
         },
         {
           "strike": 80.0,
           "moneyness": 1.0041,
-          "ivPct": 11.87
+          "ivPct": 12.04
         },
         {
           "strike": 80.5,
           "moneyness": 1.0104,
-          "ivPct": 11.55
+          "ivPct": 11.7
         },
         {
           "strike": 81.0,
           "moneyness": 1.0167,
-          "ivPct": 11.7
+          "ivPct": 11.87
         },
         {
           "strike": 81.5,
           "moneyness": 1.023,
-          "ivPct": 11.65
+          "ivPct": 11.79
         },
         {
           "strike": 82.0,
           "moneyness": 1.0292,
-          "ivPct": 11.74
+          "ivPct": 11.91
         },
         {
           "strike": 82.5,
           "moneyness": 1.0355,
-          "ivPct": 11.96
+          "ivPct": 12.13
         },
         {
           "strike": 83.0,
           "moneyness": 1.0418,
-          "ivPct": 12.26
+          "ivPct": 12.4
         },
         {
           "strike": 83.5,
           "moneyness": 1.0481,
-          "ivPct": 12.67
+          "ivPct": 12.84
         },
         {
           "strike": 84.0,
           "moneyness": 1.0543,
-          "ivPct": 12.94
+          "ivPct": 13.09
         },
         {
           "strike": 84.5,
           "moneyness": 1.0606,
-          "ivPct": 13.48
+          "ivPct": 13.67
         },
         {
           "strike": 85.0,
           "moneyness": 1.0669,
-          "ivPct": 13.92
+          "ivPct": 14.11
         },
         {
           "strike": 85.5,
           "moneyness": 1.0732,
-          "ivPct": 14.55
+          "ivPct": 14.75
         },
         {
           "strike": 86.0,
           "moneyness": 1.0795,
-          "ivPct": 15.14
+          "ivPct": 15.33
         },
         {
           "strike": 86.5,
           "moneyness": 1.0857,
-          "ivPct": 15.67
+          "ivPct": 15.92
         },
         {
           "strike": 87.0,
           "moneyness": 1.092,
-          "ivPct": 16.11
+          "ivPct": 16.31
         },
         {
           "strike": 88.0,
           "moneyness": 1.1046,
-          "ivPct": 17.29
+          "ivPct": 17.58
         },
         {
           "strike": 89.0,
           "moneyness": 1.1171,
-          "ivPct": 18.36
+          "ivPct": 18.56
         },
         {
           "strike": 90.0,
           "moneyness": 1.1297,
-          "ivPct": 19.14
+          "ivPct": 19.34
         }
       ],
       "impliedPdf": [
@@ -9535,998 +9527,998 @@
       ]
     },
     "spy": {
-      "asOf": "2026-12-24",
+      "asOf": "2026-12-25",
       "symbol": "SPY",
       "spot": 740.23,
       "expiration": "2027-01-29",
-      "dte": 34.9,
-      "atmIvPct": 12.65,
-      "skew25dPct": 7.9,
+      "dte": 33.9,
+      "atmIvPct": 12.83,
+      "skew25dPct": 8.01,
       "smile": [
         {
           "strike": 610.0,
           "moneyness": 0.8241,
-          "ivPct": 30.71
+          "ivPct": 31.14
         },
         {
           "strike": 615.0,
           "moneyness": 0.8308,
-          "ivPct": 29.85
+          "ivPct": 30.27
         },
         {
           "strike": 620.0,
           "moneyness": 0.8376,
-          "ivPct": 29.05
+          "ivPct": 29.46
         },
         {
           "strike": 625.0,
           "moneyness": 0.8443,
-          "ivPct": 28.3
+          "ivPct": 28.7
         },
         {
           "strike": 630.0,
           "moneyness": 0.8511,
-          "ivPct": 27.5
+          "ivPct": 27.89
         },
         {
           "strike": 635.0,
           "moneyness": 0.8578,
-          "ivPct": 26.56
+          "ivPct": 26.93
         },
         {
           "strike": 640.0,
           "moneyness": 0.8646,
-          "ivPct": 25.89
+          "ivPct": 26.26
         },
         {
           "strike": 645.0,
           "moneyness": 0.8714,
-          "ivPct": 25.12
+          "ivPct": 25.48
         },
         {
           "strike": 650.0,
           "moneyness": 0.8781,
-          "ivPct": 24.4
+          "ivPct": 24.74
         },
         {
           "strike": 655.0,
           "moneyness": 0.8849,
-          "ivPct": 23.63
+          "ivPct": 23.96
         },
         {
           "strike": 660.0,
           "moneyness": 0.8916,
-          "ivPct": 22.73
+          "ivPct": 23.05
         },
         {
           "strike": 661.0,
           "moneyness": 0.893,
-          "ivPct": 22.74
+          "ivPct": 23.06
         },
         {
           "strike": 662.0,
           "moneyness": 0.8943,
-          "ivPct": 22.57
+          "ivPct": 22.89
         },
         {
           "strike": 663.0,
           "moneyness": 0.8957,
-          "ivPct": 22.41
+          "ivPct": 22.72
         },
         {
           "strike": 664.0,
           "moneyness": 0.897,
-          "ivPct": 22.28
+          "ivPct": 22.59
         },
         {
           "strike": 665.0,
           "moneyness": 0.8984,
-          "ivPct": 21.99
+          "ivPct": 22.3
         },
         {
           "strike": 666.0,
           "moneyness": 0.8997,
-          "ivPct": 21.97
+          "ivPct": 22.28
         },
         {
           "strike": 667.0,
           "moneyness": 0.9011,
-          "ivPct": 21.61
+          "ivPct": 21.92
         },
         {
           "strike": 668.0,
           "moneyness": 0.9024,
-          "ivPct": 21.69
+          "ivPct": 22.0
         },
         {
           "strike": 669.0,
           "moneyness": 0.9038,
-          "ivPct": 21.55
+          "ivPct": 21.85
         },
         {
           "strike": 670.0,
           "moneyness": 0.9051,
-          "ivPct": 21.36
+          "ivPct": 21.67
         },
         {
           "strike": 671.0,
           "moneyness": 0.9065,
-          "ivPct": 21.18
+          "ivPct": 21.49
         },
         {
           "strike": 672.0,
           "moneyness": 0.9078,
-          "ivPct": 21.06
+          "ivPct": 21.36
         },
         {
           "strike": 673.0,
           "moneyness": 0.9092,
-          "ivPct": 20.87
+          "ivPct": 21.17
         },
         {
           "strike": 674.0,
           "moneyness": 0.9105,
-          "ivPct": 20.75
+          "ivPct": 21.05
         },
         {
           "strike": 675.0,
           "moneyness": 0.9119,
-          "ivPct": 20.66
+          "ivPct": 20.95
         },
         {
           "strike": 676.0,
           "moneyness": 0.9132,
-          "ivPct": 20.52
+          "ivPct": 20.81
         },
         {
           "strike": 677.0,
           "moneyness": 0.9146,
-          "ivPct": 20.36
+          "ivPct": 20.64
         },
         {
           "strike": 678.0,
           "moneyness": 0.9159,
-          "ivPct": 20.22
+          "ivPct": 20.5
         },
         {
           "strike": 679.0,
           "moneyness": 0.9173,
-          "ivPct": 20.04
+          "ivPct": 20.33
         },
         {
           "strike": 680.0,
           "moneyness": 0.9186,
-          "ivPct": 19.95
+          "ivPct": 20.23
         },
         {
           "strike": 681.0,
           "moneyness": 0.92,
-          "ivPct": 19.83
+          "ivPct": 20.11
         },
         {
           "strike": 682.0,
           "moneyness": 0.9213,
-          "ivPct": 19.7
+          "ivPct": 19.98
         },
         {
           "strike": 683.0,
           "moneyness": 0.9227,
-          "ivPct": 19.52
+          "ivPct": 19.79
         },
         {
           "strike": 684.0,
           "moneyness": 0.924,
-          "ivPct": 19.2
+          "ivPct": 19.47
         },
         {
           "strike": 685.0,
           "moneyness": 0.9254,
-          "ivPct": 19.25
+          "ivPct": 19.52
         },
         {
           "strike": 686.0,
           "moneyness": 0.9267,
-          "ivPct": 19.13
+          "ivPct": 19.4
         },
         {
           "strike": 687.0,
           "moneyness": 0.9281,
-          "ivPct": 18.96
+          "ivPct": 19.22
         },
         {
           "strike": 688.0,
           "moneyness": 0.9294,
-          "ivPct": 18.83
+          "ivPct": 19.1
         },
         {
           "strike": 689.0,
           "moneyness": 0.9308,
-          "ivPct": 18.67
+          "ivPct": 18.94
         },
         {
           "strike": 690.0,
           "moneyness": 0.9321,
-          "ivPct": 18.54
+          "ivPct": 18.8
         },
         {
           "strike": 691.0,
           "moneyness": 0.9335,
-          "ivPct": 18.4
+          "ivPct": 18.66
         },
         {
           "strike": 692.0,
           "moneyness": 0.9348,
-          "ivPct": 18.28
+          "ivPct": 18.54
         },
         {
           "strike": 693.0,
           "moneyness": 0.9362,
-          "ivPct": 18.13
+          "ivPct": 18.38
         },
         {
           "strike": 694.0,
           "moneyness": 0.9375,
-          "ivPct": 18.0
+          "ivPct": 18.25
         },
         {
           "strike": 695.0,
           "moneyness": 0.9389,
-          "ivPct": 17.9
+          "ivPct": 18.16
         },
         {
           "strike": 696.0,
           "moneyness": 0.9402,
-          "ivPct": 17.72
+          "ivPct": 17.97
         },
         {
           "strike": 697.0,
           "moneyness": 0.9416,
-          "ivPct": 17.57
+          "ivPct": 17.82
         },
         {
           "strike": 698.0,
           "moneyness": 0.943,
-          "ivPct": 17.44
+          "ivPct": 17.69
         },
         {
           "strike": 699.0,
           "moneyness": 0.9443,
-          "ivPct": 17.28
+          "ivPct": 17.53
         },
         {
           "strike": 700.0,
           "moneyness": 0.9457,
-          "ivPct": 17.2
+          "ivPct": 17.44
         },
         {
           "strike": 701.0,
           "moneyness": 0.947,
-          "ivPct": 17.07
+          "ivPct": 17.31
         },
         {
           "strike": 702.0,
           "moneyness": 0.9484,
-          "ivPct": 16.95
+          "ivPct": 17.19
         },
         {
           "strike": 703.0,
           "moneyness": 0.9497,
-          "ivPct": 16.83
+          "ivPct": 17.07
         },
         {
           "strike": 704.0,
           "moneyness": 0.9511,
-          "ivPct": 16.7
+          "ivPct": 16.94
         },
         {
           "strike": 705.0,
           "moneyness": 0.9524,
-          "ivPct": 16.55
+          "ivPct": 16.78
         },
         {
           "strike": 706.0,
           "moneyness": 0.9538,
-          "ivPct": 16.4
+          "ivPct": 16.64
         },
         {
           "strike": 707.0,
           "moneyness": 0.9551,
-          "ivPct": 16.26
+          "ivPct": 16.49
         },
         {
           "strike": 708.0,
           "moneyness": 0.9565,
-          "ivPct": 16.12
+          "ivPct": 16.35
         },
         {
           "strike": 709.0,
           "moneyness": 0.9578,
-          "ivPct": 15.99
+          "ivPct": 16.22
         },
         {
           "strike": 710.0,
           "moneyness": 0.9592,
-          "ivPct": 15.78
+          "ivPct": 16.0
         },
         {
           "strike": 711.0,
           "moneyness": 0.9605,
-          "ivPct": 15.69
+          "ivPct": 15.91
         },
         {
           "strike": 712.0,
           "moneyness": 0.9619,
-          "ivPct": 15.52
+          "ivPct": 15.74
         },
         {
           "strike": 713.0,
           "moneyness": 0.9632,
-          "ivPct": 15.4
+          "ivPct": 15.62
         },
         {
           "strike": 714.0,
           "moneyness": 0.9646,
-          "ivPct": 15.06
+          "ivPct": 15.27
         },
         {
           "strike": 715.0,
           "moneyness": 0.9659,
-          "ivPct": 14.95
+          "ivPct": 15.17
         },
         {
           "strike": 716.0,
           "moneyness": 0.9673,
-          "ivPct": 14.94
+          "ivPct": 15.15
         },
         {
           "strike": 717.0,
           "moneyness": 0.9686,
-          "ivPct": 14.81
+          "ivPct": 15.02
         },
         {
           "strike": 718.0,
           "moneyness": 0.97,
-          "ivPct": 14.68
+          "ivPct": 14.89
         },
         {
           "strike": 719.0,
           "moneyness": 0.9713,
-          "ivPct": 14.55
+          "ivPct": 14.76
         },
         {
           "strike": 720.0,
           "moneyness": 0.9727,
-          "ivPct": 14.38
+          "ivPct": 14.59
         },
         {
           "strike": 721.0,
           "moneyness": 0.974,
-          "ivPct": 14.19
+          "ivPct": 14.39
         },
         {
           "strike": 722.0,
           "moneyness": 0.9754,
-          "ivPct": 14.06
+          "ivPct": 14.26
         },
         {
           "strike": 723.0,
           "moneyness": 0.9767,
-          "ivPct": 14.0
+          "ivPct": 14.19
         },
         {
           "strike": 724.0,
           "moneyness": 0.9781,
-          "ivPct": 13.79
+          "ivPct": 13.98
         },
         {
           "strike": 725.0,
           "moneyness": 0.9794,
-          "ivPct": 13.63
+          "ivPct": 13.82
         },
         {
           "strike": 726.0,
           "moneyness": 0.9808,
-          "ivPct": 13.47
+          "ivPct": 13.66
         },
         {
           "strike": 727.0,
           "moneyness": 0.9821,
-          "ivPct": 13.34
+          "ivPct": 13.53
         },
         {
           "strike": 728.0,
           "moneyness": 0.9835,
-          "ivPct": 13.19
+          "ivPct": 13.38
         },
         {
           "strike": 729.0,
           "moneyness": 0.9848,
-          "ivPct": 13.06
+          "ivPct": 13.25
         },
         {
           "strike": 730.0,
           "moneyness": 0.9862,
-          "ivPct": 12.96
+          "ivPct": 13.14
         },
         {
           "strike": 731.0,
           "moneyness": 0.9875,
-          "ivPct": 12.94
+          "ivPct": 13.12
         },
         {
           "strike": 732.0,
           "moneyness": 0.9889,
-          "ivPct": 12.62
+          "ivPct": 12.8
         },
         {
           "strike": 733.0,
           "moneyness": 0.9902,
-          "ivPct": 12.48
+          "ivPct": 12.66
         },
         {
           "strike": 734.0,
           "moneyness": 0.9916,
-          "ivPct": 12.31
+          "ivPct": 12.48
         },
         {
           "strike": 735.0,
           "moneyness": 0.9929,
-          "ivPct": 12.25
+          "ivPct": 12.42
         },
         {
           "strike": 736.0,
           "moneyness": 0.9943,
-          "ivPct": 12.06
+          "ivPct": 12.23
         },
         {
           "strike": 737.0,
           "moneyness": 0.9956,
-          "ivPct": 11.89
+          "ivPct": 12.06
         },
         {
           "strike": 738.0,
           "moneyness": 0.997,
-          "ivPct": 11.83
+          "ivPct": 12.0
         },
         {
           "strike": 739.0,
           "moneyness": 0.9983,
-          "ivPct": 11.6
+          "ivPct": 11.76
         },
         {
           "strike": 740.0,
           "moneyness": 0.9997,
-          "ivPct": 11.56
+          "ivPct": 11.72
         },
         {
           "strike": 741.0,
           "moneyness": 1.001,
-          "ivPct": 13.76
+          "ivPct": 13.96
         },
         {
           "strike": 742.0,
           "moneyness": 1.0024,
-          "ivPct": 13.58
+          "ivPct": 13.78
         },
         {
           "strike": 743.0,
           "moneyness": 1.0037,
-          "ivPct": 13.54
+          "ivPct": 13.74
         },
         {
           "strike": 744.0,
           "moneyness": 1.0051,
-          "ivPct": 13.37
+          "ivPct": 13.56
         },
         {
           "strike": 745.0,
           "moneyness": 1.0064,
-          "ivPct": 13.15
+          "ivPct": 13.34
         },
         {
           "strike": 746.0,
           "moneyness": 1.0078,
-          "ivPct": 13.08
+          "ivPct": 13.26
         },
         {
           "strike": 747.0,
           "moneyness": 1.0091,
-          "ivPct": 12.94
+          "ivPct": 13.12
         },
         {
           "strike": 748.0,
           "moneyness": 1.0105,
-          "ivPct": 12.85
+          "ivPct": 13.04
         },
         {
           "strike": 749.0,
           "moneyness": 1.0118,
-          "ivPct": 12.62
+          "ivPct": 12.8
         },
         {
           "strike": 750.0,
           "moneyness": 1.0132,
-          "ivPct": 12.6
+          "ivPct": 12.78
         },
         {
           "strike": 751.0,
           "moneyness": 1.0145,
-          "ivPct": 12.4
+          "ivPct": 12.58
         },
         {
           "strike": 752.0,
           "moneyness": 1.0159,
-          "ivPct": 12.32
+          "ivPct": 12.5
         },
         {
           "strike": 753.0,
           "moneyness": 1.0173,
-          "ivPct": 12.23
+          "ivPct": 12.4
         },
         {
           "strike": 754.0,
           "moneyness": 1.0186,
-          "ivPct": 12.08
+          "ivPct": 12.25
         },
         {
           "strike": 755.0,
           "moneyness": 1.02,
-          "ivPct": 11.97
+          "ivPct": 12.14
         },
         {
           "strike": 756.0,
           "moneyness": 1.0213,
-          "ivPct": 11.88
+          "ivPct": 12.05
         },
         {
           "strike": 757.0,
           "moneyness": 1.0227,
-          "ivPct": 11.84
+          "ivPct": 12.01
         },
         {
           "strike": 758.0,
           "moneyness": 1.024,
-          "ivPct": 11.7
+          "ivPct": 11.87
         },
         {
           "strike": 759.0,
           "moneyness": 1.0254,
-          "ivPct": 11.66
+          "ivPct": 11.82
         },
         {
           "strike": 760.0,
           "moneyness": 1.0267,
-          "ivPct": 11.58
+          "ivPct": 11.75
         },
         {
           "strike": 761.0,
           "moneyness": 1.0281,
-          "ivPct": 11.49
+          "ivPct": 11.65
         },
         {
           "strike": 762.0,
           "moneyness": 1.0294,
-          "ivPct": 11.46
+          "ivPct": 11.62
         },
         {
           "strike": 763.0,
           "moneyness": 1.0308,
-          "ivPct": 11.34
+          "ivPct": 11.5
         },
         {
           "strike": 764.0,
           "moneyness": 1.0321,
-          "ivPct": 11.29
+          "ivPct": 11.45
         },
         {
           "strike": 765.0,
           "moneyness": 1.0335,
-          "ivPct": 11.25
+          "ivPct": 11.41
         },
         {
           "strike": 766.0,
           "moneyness": 1.0348,
-          "ivPct": 11.19
+          "ivPct": 11.35
         },
         {
           "strike": 767.0,
           "moneyness": 1.0362,
-          "ivPct": 11.1
+          "ivPct": 11.26
         },
         {
           "strike": 768.0,
           "moneyness": 1.0375,
-          "ivPct": 11.11
+          "ivPct": 11.27
         },
         {
           "strike": 769.0,
           "moneyness": 1.0389,
-          "ivPct": 11.01
+          "ivPct": 11.16
         },
         {
           "strike": 770.0,
           "moneyness": 1.0402,
-          "ivPct": 11.02
+          "ivPct": 11.18
         },
         {
           "strike": 771.0,
           "moneyness": 1.0416,
-          "ivPct": 11.0
+          "ivPct": 11.16
         },
         {
           "strike": 772.0,
           "moneyness": 1.0429,
-          "ivPct": 10.96
+          "ivPct": 11.12
         },
         {
           "strike": 773.0,
           "moneyness": 1.0443,
-          "ivPct": 10.9
+          "ivPct": 11.06
         },
         {
           "strike": 774.0,
           "moneyness": 1.0456,
-          "ivPct": 10.9
+          "ivPct": 11.05
         },
         {
           "strike": 775.0,
           "moneyness": 1.047,
-          "ivPct": 10.87
+          "ivPct": 11.02
         },
         {
           "strike": 776.0,
           "moneyness": 1.0483,
-          "ivPct": 10.85
+          "ivPct": 11.01
         },
         {
           "strike": 777.0,
           "moneyness": 1.0497,
-          "ivPct": 10.79
+          "ivPct": 10.94
         },
         {
           "strike": 778.0,
           "moneyness": 1.051,
-          "ivPct": 10.79
+          "ivPct": 10.94
         },
         {
           "strike": 779.0,
           "moneyness": 1.0524,
-          "ivPct": 10.78
+          "ivPct": 10.93
         },
         {
           "strike": 780.0,
           "moneyness": 1.0537,
-          "ivPct": 10.79
+          "ivPct": 10.94
         },
         {
           "strike": 781.0,
           "moneyness": 1.0551,
-          "ivPct": 10.77
+          "ivPct": 10.93
         },
         {
           "strike": 782.0,
           "moneyness": 1.0564,
-          "ivPct": 10.78
+          "ivPct": 10.94
         },
         {
           "strike": 783.0,
           "moneyness": 1.0578,
-          "ivPct": 10.82
+          "ivPct": 10.98
         },
         {
           "strike": 784.0,
           "moneyness": 1.0591,
-          "ivPct": 10.8
+          "ivPct": 10.95
         },
         {
           "strike": 785.0,
           "moneyness": 1.0605,
-          "ivPct": 10.85
+          "ivPct": 11.01
         },
         {
           "strike": 786.0,
           "moneyness": 1.0618,
-          "ivPct": 10.85
+          "ivPct": 11.01
         },
         {
           "strike": 787.0,
           "moneyness": 1.0632,
-          "ivPct": 10.99
+          "ivPct": 11.15
         },
         {
           "strike": 788.0,
           "moneyness": 1.0645,
-          "ivPct": 10.9
+          "ivPct": 11.06
         },
         {
           "strike": 789.0,
           "moneyness": 1.0659,
-          "ivPct": 10.98
+          "ivPct": 11.13
         },
         {
           "strike": 790.0,
           "moneyness": 1.0672,
-          "ivPct": 11.04
+          "ivPct": 11.18
         },
         {
           "strike": 791.0,
           "moneyness": 1.0686,
-          "ivPct": 10.95
+          "ivPct": 11.11
         },
         {
           "strike": 792.0,
           "moneyness": 1.0699,
-          "ivPct": 10.99
+          "ivPct": 11.15
         },
         {
           "strike": 793.0,
           "moneyness": 1.0713,
-          "ivPct": 11.08
+          "ivPct": 11.24
         },
         {
           "strike": 794.0,
           "moneyness": 1.0726,
-          "ivPct": 11.18
+          "ivPct": 11.33
         },
         {
           "strike": 795.0,
           "moneyness": 1.074,
-          "ivPct": 11.18
+          "ivPct": 11.34
         },
         {
           "strike": 796.0,
           "moneyness": 1.0753,
-          "ivPct": 11.18
+          "ivPct": 11.34
         },
         {
           "strike": 797.0,
           "moneyness": 1.0767,
-          "ivPct": 11.43
+          "ivPct": 11.6
         },
         {
           "strike": 798.0,
           "moneyness": 1.078,
-          "ivPct": 11.32
+          "ivPct": 11.48
         },
         {
           "strike": 799.0,
           "moneyness": 1.0794,
-          "ivPct": 11.48
+          "ivPct": 11.65
         },
         {
           "strike": 800.0,
           "moneyness": 1.0807,
-          "ivPct": 11.43
+          "ivPct": 11.6
         },
         {
           "strike": 801.0,
           "moneyness": 1.0821,
-          "ivPct": 11.6
+          "ivPct": 11.74
         },
         {
           "strike": 802.0,
           "moneyness": 1.0834,
-          "ivPct": 11.62
+          "ivPct": 11.79
         },
         {
           "strike": 803.0,
           "moneyness": 1.0848,
-          "ivPct": 11.55
+          "ivPct": 11.7
         },
         {
           "strike": 804.0,
           "moneyness": 1.0861,
-          "ivPct": 11.57
+          "ivPct": 11.72
         },
         {
           "strike": 805.0,
           "moneyness": 1.0875,
-          "ivPct": 11.72
+          "ivPct": 11.87
         },
         {
           "strike": 806.0,
           "moneyness": 1.0889,
-          "ivPct": 11.72
+          "ivPct": 11.87
         },
         {
           "strike": 807.0,
           "moneyness": 1.0902,
-          "ivPct": 12.01
+          "ivPct": 12.18
         },
         {
           "strike": 808.0,
           "moneyness": 1.0916,
-          "ivPct": 12.01
+          "ivPct": 12.18
         },
         {
           "strike": 809.0,
           "moneyness": 1.0929,
-          "ivPct": 12.01
+          "ivPct": 12.16
         },
         {
           "strike": 810.0,
           "moneyness": 1.0943,
-          "ivPct": 11.96
+          "ivPct": 12.13
         },
         {
           "strike": 811.0,
           "moneyness": 1.0956,
-          "ivPct": 12.11
+          "ivPct": 12.28
         },
         {
           "strike": 812.0,
           "moneyness": 1.097,
-          "ivPct": 12.06
+          "ivPct": 12.23
         },
         {
           "strike": 813.0,
           "moneyness": 1.0983,
-          "ivPct": 12.4
+          "ivPct": 12.57
         },
         {
           "strike": 814.0,
           "moneyness": 1.0997,
-          "ivPct": 12.35
+          "ivPct": 12.5
         },
         {
           "strike": 815.0,
           "moneyness": 1.101,
-          "ivPct": 12.48
+          "ivPct": 12.65
         },
         {
           "strike": 816.0,
           "moneyness": 1.1024,
-          "ivPct": 12.6
+          "ivPct": 12.79
         },
         {
           "strike": 817.0,
           "moneyness": 1.1037,
-          "ivPct": 12.75
+          "ivPct": 12.94
         },
         {
           "strike": 818.0,
           "moneyness": 1.1051,
-          "ivPct": 12.4
+          "ivPct": 12.6
         },
         {
           "strike": 819.0,
           "moneyness": 1.1064,
-          "ivPct": 12.79
+          "ivPct": 12.99
         },
         {
           "strike": 820.0,
           "moneyness": 1.1078,
-          "ivPct": 12.94
+          "ivPct": 13.14
         },
         {
           "strike": 821.0,
           "moneyness": 1.1091,
-          "ivPct": 12.79
+          "ivPct": 12.99
         },
         {
           "strike": 822.0,
           "moneyness": 1.1105,
-          "ivPct": 12.94
+          "ivPct": 13.14
         },
         {
           "strike": 823.0,
           "moneyness": 1.1118,
-          "ivPct": 13.09
+          "ivPct": 13.28
         },
         {
           "strike": 824.0,
           "moneyness": 1.1132,
-          "ivPct": 12.89
+          "ivPct": 13.09
         },
         {
           "strike": 825.0,
           "moneyness": 1.1145,
-          "ivPct": 13.33
+          "ivPct": 13.53
         },
         {
           "strike": 826.0,
           "moneyness": 1.1159,
-          "ivPct": 13.48
+          "ivPct": 13.67
         },
         {
           "strike": 827.0,
           "moneyness": 1.1172,
-          "ivPct": 13.62
+          "ivPct": 13.82
         },
         {
           "strike": 828.0,
           "moneyness": 1.1186,
-          "ivPct": 13.43
+          "ivPct": 13.58
         },
         {
           "strike": 829.0,
           "moneyness": 1.1199,
-          "ivPct": 13.58
+          "ivPct": 13.77
         },
         {
           "strike": 830.0,
           "moneyness": 1.1213,
-          "ivPct": 13.67
+          "ivPct": 13.87
         },
         {
           "strike": 831.0,
           "moneyness": 1.1226,
-          "ivPct": 13.77
+          "ivPct": 13.97
         },
         {
           "strike": 832.0,
           "moneyness": 1.124,
-          "ivPct": 13.97
+          "ivPct": 14.16
         },
         {
           "strike": 833.0,
           "moneyness": 1.1253,
-          "ivPct": 14.06
+          "ivPct": 14.26
         },
         {
           "strike": 834.0,
           "moneyness": 1.1267,
-          "ivPct": 13.77
+          "ivPct": 13.97
         },
         {
           "strike": 835.0,
           "moneyness": 1.128,
-          "ivPct": 14.31
+          "ivPct": 14.55
         },
         {
           "strike": 836.0,
           "moneyness": 1.1294,
-          "ivPct": 14.45
+          "ivPct": 14.65
         },
         {
           "strike": 837.0,
           "moneyness": 1.1307,
-          "ivPct": 14.16
+          "ivPct": 14.36
         },
         {
           "strike": 838.0,
           "moneyness": 1.1321,
-          "ivPct": 14.26
+          "ivPct": 14.45
         },
         {
           "strike": 839.0,
           "moneyness": 1.1334,
-          "ivPct": 14.36
+          "ivPct": 14.65
         },
         {
           "strike": 840.0,
           "moneyness": 1.1348,
-          "ivPct": 14.55
+          "ivPct": 14.75
         },
         {
           "strike": 845.0,
           "moneyness": 1.1415,
-          "ivPct": 15.14
+          "ivPct": 15.33
         },
         {
           "strike": 850.0,
           "moneyness": 1.1483,
-          "ivPct": 15.72
+          "ivPct": 15.92
         },
         {
           "strike": 855.0,
           "moneyness": 1.155,
-          "ivPct": 15.72
+          "ivPct": 16.02
         },
         {
           "strike": 860.0,
           "moneyness": 1.1618,
-          "ivPct": 16.31
+          "ivPct": 16.6
         },
         {
           "strike": 865.0,
           "moneyness": 1.1686,
-          "ivPct": 16.8
+          "ivPct": 17.09
         },
         {
           "strike": 870.0,
           "moneyness": 1.1753,
-          "ivPct": 17.38
+          "ivPct": 17.68
         }
       ],
       "impliedPdf": [
@@ -12918,7 +12910,7 @@
     }
   ],
   "scorecard": {
-    "policyAlignment": 94.0,
+    "policyAlignment": 86.0,
     "macroGrowth": 72.5,
     "fundingLiquidity": 59.0,
     "creditAppetite": 5.2,
