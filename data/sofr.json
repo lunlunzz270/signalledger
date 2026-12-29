@@ -1,28 +1,20 @@
 {
   "meta": {
-    "generatedAtUtc": "2026-12-26 02:21 UTC",
-    "latestMarketDate": "2026-12-23",
-    "historyStart": "2025-12-24"
+    "generatedAtUtc": "2026-12-29 04:13 UTC",
+    "latestMarketDate": "2026-12-24",
+    "historyStart": "2025-12-26"
   },
   "snapshot": {
-    "date": "2026-12-23",
-    "sofr": 4.19,
+    "date": "2026-12-24",
+    "sofr": 4.22,
     "iorb": 4.15,
     "effr": 4.14,
-    "sofrMinusIorbBps": 4.0,
-    "sofrMinusEffrBps": 5.0,
-    "sofrMinusIorbPctile": 91.2,
+    "sofrMinusIorbBps": 7.0,
+    "sofrMinusEffrBps": 8.0,
+    "sofrMinusIorbPctile": 96.4,
     "spreadP90Bps": 4.0
   },
   "history": [
-    {
-      "date": "2025-12-24",
-      "sofr": 3.66,
-      "iorb": 3.65,
-      "effr": 3.64,
-      "sofrMinusIorbBps": 1.0,
-      "sofrMinusEffrBps": 2.0
-    },
     {
       "date": "2025-12-26",
       "sofr": 3.76,
@@ -2006,6 +1998,14 @@
       "effr": 4.14,
       "sofrMinusIorbBps": 4.0,
       "sofrMinusEffrBps": 5.0
+    },
+    {
+      "date": "2026-12-24",
+      "sofr": 4.22,
+      "iorb": 4.15,
+      "effr": 4.14,
+      "sofrMinusIorbBps": 7.0,
+      "sofrMinusEffrBps": 8.0
     }
   ],
   "eventStudy": {
