@@ -1,11 +1,11 @@
 {
   "meta": {
-    "generatedAtUtc": "2027-01-01 02:44 UTC",
+    "generatedAtUtc": "2027-01-02 02:42 UTC",
     "latestMarketDate": "2026-12-30",
     "lastPairedDate": "2026-12-30",
     "optionsSource": "Yahoo Finance",
     "recessionModel": "Daily approximation of the NY Fed monthly yield-curve model",
-    "predictionMarketDate": "2026-12-31",
+    "predictionMarketDate": "2027-01-01",
     "fundingDate": "2026-12-30"
   },
   "snapshot": {
@@ -13,8 +13,8 @@
     "effr": 4.14,
     "iorb": 4.15,
     "onRrpBn": 22.276,
-    "zqImpliedRate": 4.36,
-    "ffImpliedMoveBps": 22.0,
+    "zqImpliedRate": 4.065,
+    "ffImpliedMoveBps": -7.5,
     "dgs10": 5.06,
     "dgs2": 4.83,
     "dgs3mo": 4.46,
@@ -32,101 +32,101 @@
   },
   "polymarket": {
     "fedCutsEvent": {
-      "title": "How many Fed rate cuts in 2026?",
-      "endDate": "2027-01-01",
-      "volumeTotal": 58927410.0,
-      "expectedCutsBps": 0.83,
+      "title": "How many Fed rate cuts in 2027?",
+      "endDate": "2028-01-01",
+      "volumeTotal": 238576.0,
+      "expectedCutsBps": null,
       "buckets": [
         {
-          "label": "0 (0 bps)",
-          "prob": 0.9995,
-          "bps": 0,
-          "spreadBps": 10.0,
-          "volume24h": 2260.01,
-          "tokenId": "12403602920039269077597917340921667997547115084613238528792639013246536343316"
+          "label": "0",
+          "prob": 0.395,
+          "bps": null,
+          "spreadBps": 100.0,
+          "volume24h": 533.32,
+          "tokenId": "1090668195765017598783640964513758995537765949283957928360974105854152278016"
         },
         {
-          "label": "1 (25 bps)",
-          "prob": 0.001,
-          "bps": 25,
-          "spreadBps": 20.0,
-          "volume24h": 1.06,
-          "tokenId": "113379839734351069617987084078322474966003108854908079701423911002443710490196"
-        },
-        {
-          "label": "2 (50 bps)",
-          "prob": 0.0005,
-          "bps": 50,
-          "spreadBps": 10.0,
+          "label": "1",
+          "prob": 0.275,
+          "bps": null,
+          "spreadBps": 100.0,
           "volume24h": 0.0,
-          "tokenId": "72535544017897924722695722172278828562733090748474862987195303914909938482758"
+          "tokenId": "1090668195765017598783640964513758995537765949283957928360974105854152278272"
         },
         {
-          "label": "3 (75 bps)",
-          "prob": 0.0005,
-          "bps": 75,
+          "label": "2",
+          "prob": 0.1625,
+          "bps": null,
           "spreadBps": 10.0,
+          "volume24h": 161.49,
+          "tokenId": "1090668195765017598783640964513758995537765949283957928360974105854152278528"
+        },
+        {
+          "label": "3",
+          "prob": 0.06,
+          "bps": null,
+          "spreadBps": 200.0,
+          "volume24h": 1.96,
+          "tokenId": "1090668195765017598783640964513758995537765949283957928360974105854152278784"
+        },
+        {
+          "label": "4",
+          "prob": 0.042,
+          "bps": null,
+          "spreadBps": 420.0,
           "volume24h": 0.0,
-          "tokenId": "95835705062472305459663741402900736177330733688944910993896545106260819635212"
+          "tokenId": "1090668195765017598783640964513758995537765949283957928360974105854152279040"
         },
         {
-          "label": "4 (100 bps)",
-          "prob": 0.0005,
-          "bps": 100,
-          "spreadBps": 10.0,
-          "volume24h": 1.14,
-          "tokenId": "73197441127256680134600821323583356037261213281680365433623681075249556019477"
-        },
-        {
-          "label": "5 (125 bps)",
-          "prob": 0.0005,
-          "bps": 125,
-          "spreadBps": 10.0,
+          "label": "5",
+          "prob": 0.031,
+          "bps": null,
+          "spreadBps": 540.0,
           "volume24h": 0.0,
-          "tokenId": "29213252446661789250484965446100709214117256176608501943249094649759520097655"
+          "tokenId": "1090668195765017598783640964513758995537765949283957928360974105854152279296"
         },
         {
-          "label": "6 (150 bps)",
-          "prob": 0.0005,
-          "bps": 150,
-          "spreadBps": 10.0,
+          "label": "6",
+          "prob": 0.0165,
+          "bps": null,
+          "spreadBps": 270.0,
           "volume24h": 0.0,
-          "tokenId": "77531340423610587330488971960018210147778793548713753738604838920212617696839"
+          "tokenId": "1090668195765017598783640964513758995537765949283957928360974105854152279552"
         },
         {
-          "label": "7 (175 bps)",
-          "prob": 0.0005,
-          "bps": 175,
-          "spreadBps": 10.0,
+          "label": "7",
+          "prob": 0.016,
+          "bps": null,
+          "spreadBps": 280.0,
           "volume24h": 0.0,
-          "tokenId": "83225062900867600837789591190756506957715645312465902979999093167287051133800"
+          "tokenId": "1090668195765017598783640964513758995537765949283957928360974105854152279808"
         }
       ]
     },
     "recessionMarket": {
       "title": "US recession by end of 2027?",
-      "prob": 0.295,
+      "prob": 0.265,
       "endDate": "2027-12-31",
       "slug": "us-recession-by-end-of-2027-20260807185409760",
-      "asOf": "2026-12-31",
-      "bestBid": 0.29,
-      "bestAsk": 0.3,
+      "asOf": "2027-01-01",
+      "bestBid": 0.26,
+      "bestAsk": 0.27,
       "spreadBps": 100.0,
-      "volumeTotal": 78526.0,
-      "volume24h": 0.0
+      "volumeTotal": 82981.0,
+      "volume24h": 4454.38
     },
     "treasuryTargets": [
       {
         "direction": "High",
         "endDate": "2028-01-01",
         "question": "Will the 10-year Treasury yield hit 5.10% in 2027?",
-        "bestBid": 0.984,
+        "bestBid": 0.99,
         "bestAsk": 0.999,
         "label": "5.10%",
         "strikePct": 5.1,
-        "prob": 0.9915,
-        "spreadBps": 150.0,
-        "volume24h": 1817.76,
+        "prob": 0.9945,
+        "spreadBps": 90.0,
+        "volume24h": 384.25,
         "tokenId": "480447686765718427412173791994741962391626942707163474245135808742230589440",
         "historicalHitProbabilityByDay": [
           0.0,
@@ -388,13 +388,13 @@
         "direction": "High",
         "endDate": "2028-01-01",
         "question": "Will the 10-year Treasury yield hit 5.20% in 2027?",
-        "bestBid": 0.79,
-        "bestAsk": 0.87,
+        "bestBid": 0.948,
+        "bestAsk": 0.97,
         "label": "5.20%",
         "strikePct": 5.2,
-        "prob": 0.83,
-        "spreadBps": 800.0,
-        "volume24h": 458.25,
+        "prob": 0.959,
+        "spreadBps": 220.0,
+        "volume24h": 6269.23,
         "tokenId": "560560585365744135311547700798243260559886793015235002422687200736037568512",
         "historicalHitProbabilityByDay": [
           0.0,
@@ -656,13 +656,13 @@
         "direction": "High",
         "endDate": "2028-01-01",
         "question": "Will the 10-year Treasury yield hit 5.30% in 2027?",
-        "bestBid": 0.63,
-        "bestAsk": 0.72,
+        "bestBid": 0.71,
+        "bestAsk": 0.73,
         "label": "5.30%",
         "strikePct": 5.3,
-        "prob": 0.675,
-        "spreadBps": 900.0,
-        "volume24h": 216.42,
+        "prob": 0.72,
+        "spreadBps": 200.0,
+        "volume24h": 340.17,
         "tokenId": "705956154406753860805523041432938724661493399276410324819213703175894728704",
         "historicalHitProbabilityByDay": [
           0.0,
@@ -930,7 +930,7 @@
         "strikePct": 5.4,
         "prob": 0.515,
         "spreadBps": 700.0,
-        "volume24h": 364.13,
+        "volume24h": 392.62,
         "tokenId": "659329252331669493108921599705552267263746570366560836443140973230309769216",
         "historicalHitProbabilityByDay": [
           0.0,
@@ -1192,13 +1192,13 @@
         "direction": "High",
         "endDate": "2028-01-01",
         "question": "Will the 10-year Treasury yield hit 5.50% in 2027?",
-        "bestBid": 0.39,
-        "bestAsk": 0.44,
+        "bestBid": 0.4,
+        "bestAsk": 0.43,
         "label": "5.50%",
         "strikePct": 5.5,
         "prob": 0.415,
-        "spreadBps": 500.0,
-        "volume24h": 60.7,
+        "spreadBps": 300.0,
+        "volume24h": 327.06,
         "tokenId": "485005608215040617723148617901713840398539123861817259515002838613359591424",
         "historicalHitProbabilityByDay": [
           0.0,
@@ -1460,13 +1460,13 @@
         "direction": "High",
         "endDate": "2028-01-01",
         "question": "Will the 10-year Treasury yield hit 5.60% in 2027?",
-        "bestBid": 0.36,
-        "bestAsk": 0.4,
+        "bestBid": 0.29,
+        "bestAsk": 0.36,
         "label": "5.60%",
         "strikePct": 5.6,
-        "prob": 0.38,
-        "spreadBps": 400.0,
-        "volume24h": 0.0,
+        "prob": 0.325,
+        "spreadBps": 700.0,
+        "volume24h": 516.29,
         "tokenId": "675070391797344393974285459130699740325519753312602388110694620065978908672",
         "historicalHitProbabilityByDay": [
           0.0,
@@ -1728,13 +1728,13 @@
         "direction": "High",
         "endDate": "2028-01-01",
         "question": "Will the 10-year Treasury yield hit 5.75% in 2027?",
-        "bestBid": 0.24,
-        "bestAsk": 0.28,
+        "bestBid": 0.21,
+        "bestAsk": 0.24,
         "label": "5.75%",
         "strikePct": 5.75,
-        "prob": 0.26,
-        "spreadBps": 400.0,
-        "volume24h": 51.79,
+        "prob": 0.225,
+        "spreadBps": 300.0,
+        "volume24h": 3230.51,
         "tokenId": "544184423165130875761388022867692407938760326149345497021947183429545099264",
         "historicalHitProbabilityByDay": [
           0.0,
@@ -1996,13 +1996,13 @@
         "direction": "High",
         "endDate": "2028-01-01",
         "question": "Will the 10-year Treasury yield hit 6.00% in 2027?",
-        "bestBid": 0.22,
-        "bestAsk": 0.26,
+        "bestBid": 0.14,
+        "bestAsk": 0.18,
         "label": "6.00%",
         "strikePct": 6.0,
-        "prob": 0.24,
+        "prob": 0.16,
         "spreadBps": 400.0,
-        "volume24h": 199.0,
+        "volume24h": 190.14,
         "tokenId": "813892919504616262654891070588469963040346270737092026791611246533874286592",
         "historicalHitProbabilityByDay": [
           0.0,
@@ -2264,13 +2264,13 @@
         "direction": "High",
         "endDate": "2028-01-01",
         "question": "Will the 10-year Treasury yield hit 6.25% in 2027?",
-        "bestBid": 0.13,
-        "bestAsk": 0.15,
+        "bestBid": 0.14,
+        "bestAsk": 0.16,
         "label": "6.25%",
         "strikePct": 6.25,
-        "prob": 0.14,
+        "prob": 0.15,
         "spreadBps": 200.0,
-        "volume24h": 0.0,
+        "volume24h": 2199.07,
         "tokenId": "821941329632567051949261111540207585066019146536389666752010235273094889472",
         "historicalHitProbabilityByDay": [
           0.0,
@@ -2532,13 +2532,13 @@
         "direction": "High",
         "endDate": "2028-01-01",
         "question": "Will the 10-year Treasury yield hit 6.50% in 2027?",
-        "bestBid": 0.1,
-        "bestAsk": 0.15,
+        "bestBid": 0.07,
+        "bestAsk": 0.13,
         "label": "6.50%",
         "strikePct": 6.5,
-        "prob": 0.125,
-        "spreadBps": 500.0,
-        "volume24h": 134.57,
+        "prob": 0.1,
+        "spreadBps": 600.0,
+        "volume24h": 42.69,
         "tokenId": "561418284013035081195677188630959218246696882733939922000370061227876941824",
         "historicalHitProbabilityByDay": [
           0.0,
@@ -2799,224 +2799,304 @@
     ],
     "microstructureTop": [
       {
+        "name": "Fed Decision in January? (No change)",
+        "prob": 0.085,
+        "spreadBps": 100.0,
+        "volume24h": 347952.84,
+        "liquidity": 1205641.88
+      },
+      {
         "name": "Fed Decision in January? (25 bps increase)",
         "prob": 0.905,
         "spreadBps": 100.0,
-        "volume24h": 754762.38,
-        "liquidity": 1557150.94
+        "volume24h": 294522.97,
+        "liquidity": 2102044.88
       },
       {
         "name": "Fed Decision in January? (50+ bps increase)",
         "prob": 0.0115,
         "spreadBps": 10.0,
-        "volume24h": 458191.26,
-        "liquidity": 267127.65
+        "volume24h": 265118.73,
+        "liquidity": 260683.83
       },
       {
         "name": "Fed Decision in January? (50+ bps decrease)",
         "prob": 0.0035,
         "spreadBps": 10.0,
-        "volume24h": 254821.31,
-        "liquidity": 473810.19
-      },
-      {
-        "name": "Fed Decision in January? (No change)",
-        "prob": 0.085,
-        "spreadBps": 100.0,
-        "volume24h": 167756.88,
-        "liquidity": 1248676.12
+        "volume24h": 183461.34,
+        "liquidity": 549869.09
       },
       {
         "name": "Fed Decision in January? (25 bps decrease)",
         "prob": 0.0025,
         "spreadBps": 10.0,
-        "volume24h": 138265.71,
-        "liquidity": 811087.7
+        "volume24h": 167688.02,
+        "liquidity": 1015031.11
+      },
+      {
+        "name": "Strait of Hormuz traffic returns to normal by December 31?",
+        "prob": 0.0005,
+        "spreadBps": 10.0,
+        "volume24h": 123844.44,
+        "liquidity": 662025.22
       },
       {
         "name": "Fed Decision in June? (25 bps increase)",
-        "prob": 0.455,
+        "prob": 0.425,
         "spreadBps": 100.0,
-        "volume24h": 57036.17,
-        "liquidity": 283055.16
+        "volume24h": 21591.69,
+        "liquidity": 333246.54
       },
       {
-        "name": "US recession by end of 2026?",
-        "prob": 0.007,
-        "spreadBps": 20.0,
-        "volume24h": 47742.26,
-        "liquidity": 108512.47
+        "name": "Bab el-Mandeb Strait effectively closed by...? (December 31)",
+        "prob": 0.0005,
+        "spreadBps": 10.0,
+        "volume24h": 21431.27,
+        "liquidity": 96249.62
       },
       {
         "name": "Fed Decision in March? (25 bps increase)",
-        "prob": 0.73,
-        "spreadBps": 200.0,
-        "volume24h": 46717.89,
-        "liquidity": 109589.79
+        "prob": 0.705,
+        "spreadBps": 100.0,
+        "volume24h": 19275.55,
+        "liquidity": 115988.69
       },
       {
-        "name": "Fed Decision in March? (50+ bps increase)",
-        "prob": 0.0105,
-        "spreadBps": 10.0,
-        "volume24h": 41685.89,
-        "liquidity": 116840.65
+        "name": "Fed Funds Rate Hit In 2027? (\u2191 5.5%)",
+        "prob": 0.095,
+        "spreadBps": 100.0,
+        "volume24h": 13040.68,
+        "liquidity": 67158.5
       },
       {
-        "name": "Fed Decision in March? (50+ bps decrease)",
-        "prob": 0.0065,
+        "name": "US recession by end of 2026?",
+        "prob": 0.0045,
         "spreadBps": 10.0,
-        "volume24h": 39615.1,
-        "liquidity": 136981.89
+        "volume24h": 11328.32,
+        "liquidity": 112155.26
       },
       {
         "name": "Fed Decision in March? (No change)",
-        "prob": 0.235,
+        "prob": 0.255,
         "spreadBps": 100.0,
-        "volume24h": 37242.64,
-        "liquidity": 139235.08
+        "volume24h": 8371.99,
+        "liquidity": 142111.85
       },
       {
-        "name": "Fed Decision in March? (25 bps decrease)",
-        "prob": 0.0245,
+        "name": "Fed Decision in March? (50+ bps increase)",
+        "prob": 0.0135,
         "spreadBps": 10.0,
-        "volume24h": 33280.23,
-        "liquidity": 169153.13
+        "volume24h": 7204.59,
+        "liquidity": 107287.5
       },
       {
-        "name": "Fed Decision in April? (50+ bps decrease)",
-        "prob": 0.029,
-        "spreadBps": 40.0,
-        "volume24h": 13490.36,
-        "liquidity": 119411.03
-      },
-      {
-        "name": "Fed decisions (Oct-Jan) (Pause-Hike-Pause)",
-        "prob": 0.085,
-        "spreadBps": 100.0,
-        "volume24h": 11021.29,
-        "liquidity": 130884.13
-      },
-      {
-        "name": "Will China unban Bitcoin by 2027?",
-        "prob": 0.0005,
-        "spreadBps": 10.0,
-        "volume24h": 7784.05,
-        "liquidity": 11330.45
-      },
-      {
-        "name": "Fed Decision in June? (No change)",
-        "prob": 0.46,
-        "spreadBps": 200.0,
-        "volume24h": 7106.36,
-        "liquidity": 264342.56
-      },
-      {
-        "name": "Fed decisions December 2026 to March 2027? (Hike-Hike-Pause)",
-        "prob": 0.23,
+        "name": "Fed Funds Rate Hit In 2027? (\u2191 5.0%)",
+        "prob": 0.41,
         "spreadBps": 400.0,
-        "volume24h": 6674.8,
-        "liquidity": 31557.63
+        "volume24h": 6308.77,
+        "liquidity": 36154.82
       },
       {
-        "name": "How many Fed rate cuts in 2027?",
-        "prob": 0.395,
+        "name": "How high will 10-year Treasury yield go in 2027? (5.20%)",
+        "prob": 0.959,
+        "spreadBps": 220.0,
+        "volume24h": 6269.23,
+        "liquidity": 7645.26
+      },
+      {
+        "name": "Fed Funds Rate Hit In 2027? (\u2191 4.5%)",
+        "prob": 0.974,
+        "spreadBps": 120.0,
+        "volume24h": 5892.27,
+        "liquidity": 42259.11
+      },
+      {
+        "name": "Fed decisions (Oct-Jan) (Pause-Hike-Hike)",
+        "prob": 0.919,
+        "spreadBps": 40.0,
+        "volume24h": 5842.28,
+        "liquidity": 143814.04
+      },
+      {
+        "name": "Fed decisions December 2026 to March 2027? (Hike-Hike-Hike)",
+        "prob": 0.63,
+        "spreadBps": 200.0,
+        "volume24h": 5755.0,
+        "liquidity": 44267.13
+      },
+      {
+        "name": "Fed rate cut by...? (April 2027 Meeting)",
+        "prob": 0.075,
+        "spreadBps": 300.0,
+        "volume24h": 5456.22,
+        "liquidity": 27357.34
+      },
+      {
+        "name": "US recession by end of 2027?",
+        "prob": 0.265,
         "spreadBps": 100.0,
-        "volume24h": 6119.91,
-        "liquidity": 204910.55
-      },
-      {
-        "name": "NYSE marketwide circuit breaker by...? (December 31)",
-        "prob": 0.0005,
-        "spreadBps": 10.0,
-        "volume24h": 5776.67,
-        "liquidity": 8028.73
-      },
-      {
-        "name": "Fed rate cut by...? (January 2027 Meeting)",
-        "prob": 0.0155,
-        "spreadBps": 70.0,
-        "volume24h": 4917.01,
-        "liquidity": 56122.13
+        "volume24h": 4454.38,
+        "liquidity": 27938.24
       }
     ],
     "orderbookDepths": [
+      {
+        "label": "Fed Decision in January? (No change)",
+        "bestBid": 0.08,
+        "bestAsk": 0.09,
+        "mid": 0.085,
+        "spreadBps": 100.0,
+        "bidDepth100bps": 919.01,
+        "askDepth100bps": 5180.03,
+        "slippage5kBuyBps": 50.0,
+        "slippage25kBuyBps": 127.5,
+        "slippage100kBuyBps": 181.8,
+        "topBids": [
+          {
+            "price": 0.08,
+            "usd": 919.0
+          },
+          {
+            "price": 0.07,
+            "usd": 19512.5
+          },
+          {
+            "price": 0.06,
+            "usd": 67979.3
+          },
+          {
+            "price": 0.05,
+            "usd": 12364.2
+          },
+          {
+            "price": 0.04,
+            "usd": 540.5
+          },
+          {
+            "price": 0.03,
+            "usd": 777.2
+          },
+          {
+            "price": 0.02,
+            "usd": 1201.6
+          },
+          {
+            "price": 0.01,
+            "usd": 697.5
+          }
+        ],
+        "topAsks": [
+          {
+            "price": 0.09,
+            "usd": 5180.0
+          },
+          {
+            "price": 0.1,
+            "usd": 54544.6
+          },
+          {
+            "price": 0.11,
+            "usd": 99224.6
+          },
+          {
+            "price": 0.12,
+            "usd": 2925.9
+          },
+          {
+            "price": 0.13,
+            "usd": 2954.9
+          },
+          {
+            "price": 0.14,
+            "usd": 2727.4
+          },
+          {
+            "price": 0.15,
+            "usd": 3020.8
+          },
+          {
+            "price": 0.16,
+            "usd": 994.9
+          }
+        ]
+      },
       {
         "label": "Fed Decision in January? (25 bps increase)",
         "bestBid": 0.9,
         "bestAsk": 0.91,
         "mid": 0.905,
         "spreadBps": 100.0,
-        "bidDepth100bps": 103013.76,
-        "askDepth100bps": 79143.89,
+        "bidDepth100bps": 140169.75,
+        "askDepth100bps": 22109.89,
         "slippage5kBuyBps": 50.0,
-        "slippage25kBuyBps": 50.0,
-        "slippage100kBuyBps": 70.7,
+        "slippage25kBuyBps": 61.4,
+        "slippage100kBuyBps": 127.7,
         "topBids": [
           {
             "price": 0.9,
-            "usd": 103013.8
+            "usd": 140169.8
           },
           {
             "price": 0.89,
-            "usd": 397900.5
+            "usd": 587310.2
           },
           {
             "price": 0.88,
-            "usd": 577294.0
+            "usd": 918796.3
           },
           {
             "price": 0.87,
-            "usd": 125135.6
+            "usd": 122068.3
           },
           {
             "price": 0.86,
-            "usd": 18993.1
+            "usd": 14296.6
           },
           {
             "price": 0.85,
-            "usd": 15887.9
+            "usd": 8986.8
           },
           {
             "price": 0.84,
-            "usd": 2668.0
+            "usd": 1046.3
           },
           {
             "price": 0.83,
-            "usd": 149.4
+            "usd": 124.5
           }
         ],
         "topAsks": [
           {
             "price": 0.91,
-            "usd": 79143.9
+            "usd": 22109.9
           },
           {
             "price": 0.92,
-            "usd": 300433.4
+            "usd": 297772.7
           },
           {
             "price": 0.93,
-            "usd": 952887.4
+            "usd": 1106702.4
           },
           {
             "price": 0.94,
-            "usd": 10225.8
+            "usd": 227089.6
           },
           {
             "price": 0.95,
-            "usd": 105773.1
+            "usd": 115524.6
           },
           {
             "price": 0.96,
-            "usd": 40242.9
+            "usd": 39977.9
           },
           {
             "price": 0.97,
-            "usd": 23803.7
+            "usd": 20535.3
           },
           {
             "price": 0.98,
-            "usd": 33199.7
+            "usd": 33471.9
           }
         ]
       },
@@ -3026,57 +3106,57 @@
         "bestAsk": 0.012,
         "mid": 0.0115,
         "spreadBps": 10.0,
-        "bidDepth100bps": 10394.0,
-        "askDepth100bps": 2131.05,
-        "slippage5kBuyBps": 142.3,
-        "slippage25kBuyBps": 878.4,
-        "slippage100kBuyBps": 2900.7,
+        "bidDepth100bps": 10954.71,
+        "askDepth100bps": 1928.06,
+        "slippage5kBuyBps": 161.4,
+        "slippage25kBuyBps": 898.3,
+        "slippage100kBuyBps": 2945.0,
         "topBids": [
           {
             "price": 0.011,
-            "usd": 1.0
+            "usd": 84.9
           },
           {
             "price": 0.01,
-            "usd": 54.3
+            "usd": 466.6
           },
           {
             "price": 0.009,
-            "usd": 70.6
+            "usd": 138.6
           },
           {
             "price": 0.008,
-            "usd": 445.7
+            "usd": 194.3
           },
           {
             "price": 0.007,
-            "usd": 40.0
+            "usd": 81.9
           },
           {
             "price": 0.006,
-            "usd": 334.5
+            "usd": 391.3
           },
           {
             "price": 0.005,
-            "usd": 1219.0
+            "usd": 1369.8
           },
           {
             "price": 0.004,
-            "usd": 1532.9
+            "usd": 1535.1
           }
         ],
         "topAsks": [
           {
             "price": 0.012,
-            "usd": 32.2
+            "usd": 8.1
           },
           {
             "price": 0.013,
-            "usd": 170.4
+            "usd": 135.8
           },
           {
             "price": 0.014,
-            "usd": 388.9
+            "usd": 265.0
           },
           {
             "price": 0.015,
@@ -3084,19 +3164,19 @@
           },
           {
             "price": 0.016,
-            "usd": 643.4
+            "usd": 643.2
           },
           {
             "price": 0.017,
-            "usd": 1.0
+            "usd": 3.6
           },
           {
             "price": 0.018,
-            "usd": 26.9
+            "usd": 31.1
           },
           {
             "price": 0.019,
-            "usd": 720.4
+            "usd": 720.7
           }
         ]
       },
@@ -3106,137 +3186,57 @@
         "bestAsk": 0.004,
         "mid": 0.0035,
         "spreadBps": 10.0,
-        "bidDepth100bps": 7930.3,
-        "askDepth100bps": 1907.66,
-        "slippage5kBuyBps": 81.3,
-        "slippage25kBuyBps": 481.8,
-        "slippage100kBuyBps": 1738.6,
+        "bidDepth100bps": 7498.12,
+        "askDepth100bps": 2151.52,
+        "slippage5kBuyBps": 67.2,
+        "slippage25kBuyBps": 412.2,
+        "slippage100kBuyBps": 1523.3,
         "topBids": [
           {
             "price": 0.003,
-            "usd": 779.8
+            "usd": 313.3
           },
           {
             "price": 0.002,
-            "usd": 4820.8
+            "usd": 4855.4
           },
           {
             "price": 0.001,
-            "usd": 2329.7
+            "usd": 2329.5
           }
         ],
         "topAsks": [
           {
             "price": 0.004,
-            "usd": 413.8
+            "usd": 648.4
           },
           {
             "price": 0.005,
-            "usd": 796.7
+            "usd": 849.7
           },
           {
             "price": 0.006,
-            "usd": 525.3
+            "usd": 485.0
           },
           {
             "price": 0.007,
-            "usd": 93.3
+            "usd": 94.7
           },
           {
             "price": 0.008,
-            "usd": 0.5
+            "usd": 2.0
           },
           {
             "price": 0.009,
-            "usd": 13.6
+            "usd": 15.7
           },
           {
             "price": 0.01,
-            "usd": 0.7
+            "usd": 2.7
           },
           {
             "price": 0.011,
-            "usd": 1.3
-          }
-        ]
-      },
-      {
-        "label": "Fed Decision in January? (No change)",
-        "bestBid": 0.08,
-        "bestAsk": 0.09,
-        "mid": 0.085,
-        "spreadBps": 100.0,
-        "bidDepth100bps": 1154.64,
-        "askDepth100bps": 4784.96,
-        "slippage5kBuyBps": 53.9,
-        "slippage25kBuyBps": 129.2,
-        "slippage100kBuyBps": 204.9,
-        "topBids": [
-          {
-            "price": 0.08,
-            "usd": 1154.6
-          },
-          {
-            "price": 0.07,
-            "usd": 27913.3
-          },
-          {
-            "price": 0.06,
-            "usd": 43367.5
-          },
-          {
-            "price": 0.05,
-            "usd": 1105.1
-          },
-          {
-            "price": 0.04,
-            "usd": 482.4
-          },
-          {
-            "price": 0.03,
-            "usd": 737.5
-          },
-          {
-            "price": 0.02,
-            "usd": 1163.6
-          },
-          {
-            "price": 0.01,
-            "usd": 11435.1
-          }
-        ],
-        "topAsks": [
-          {
-            "price": 0.09,
-            "usd": 4785.0
-          },
-          {
-            "price": 0.1,
-            "usd": 32090.3
-          },
-          {
-            "price": 0.11,
-            "usd": 66043.0
-          },
-          {
-            "price": 0.12,
-            "usd": 7679.0
-          },
-          {
-            "price": 0.13,
-            "usd": 4298.9
-          },
-          {
-            "price": 0.14,
-            "usd": 4170.5
-          },
-          {
-            "price": 0.15,
-            "usd": 4503.1
-          },
-          {
-            "price": 0.16,
-            "usd": 845.3
+            "usd": 4.4
           }
         ]
       },
@@ -3246,33 +3246,33 @@
         "bestAsk": 0.003,
         "mid": 0.0025,
         "spreadBps": 10.0,
-        "bidDepth100bps": 2757.59,
-        "askDepth100bps": 2660.7,
-        "slippage5kBuyBps": 44.6,
-        "slippage25kBuyBps": 286.6,
-        "slippage100kBuyBps": 1104.0,
+        "bidDepth100bps": 2469.29,
+        "askDepth100bps": 3264.74,
+        "slippage5kBuyBps": 31.8,
+        "slippage25kBuyBps": 225.4,
+        "slippage100kBuyBps": 891.2,
         "topBids": [
           {
             "price": 0.002,
-            "usd": 1699.6
+            "usd": 1411.5
           },
           {
             "price": 0.001,
-            "usd": 1058.0
+            "usd": 1057.8
           }
         ],
         "topAsks": [
           {
             "price": 0.003,
-            "usd": 668.9
+            "usd": 1190.1
           },
           {
             "price": 0.004,
-            "usd": 1132.1
+            "usd": 1120.7
           },
           {
             "price": 0.005,
-            "usd": 165.5
+            "usd": 168.8
           },
           {
             "price": 0.006,
@@ -3280,7 +3280,7 @@
           },
           {
             "price": 0.007,
-            "usd": 115.0
+            "usd": 115.3
           },
           {
             "price": 0.008,
@@ -3292,7 +3292,7 @@
           },
           {
             "price": 0.01,
-            "usd": 357.1
+            "usd": 459.0
           }
         ]
       }
@@ -3341,123 +3341,123 @@
   },
   "options": {
     "tlt": {
-      "asOf": "2026-12-31",
+      "asOf": "2027-01-01",
       "symbol": "TLT",
       "spot": 77.79,
       "expiration": "2027-02-05",
-      "dte": 34.9,
-      "atmIvPct": 11.82,
+      "dte": 33.9,
+      "atmIvPct": 11.98,
       "skew25dPct": null,
       "smile": [
         {
           "strike": 74.0,
           "moneyness": 0.9513,
-          "ivPct": 13.33
+          "ivPct": 13.53
         },
         {
           "strike": 74.5,
           "moneyness": 0.9577,
-          "ivPct": 13.16
+          "ivPct": 13.33
         },
         {
           "strike": 75.0,
           "moneyness": 0.9641,
-          "ivPct": 12.75
+          "ivPct": 12.94
         },
         {
           "strike": 75.5,
           "moneyness": 0.9706,
-          "ivPct": 12.55
+          "ivPct": 12.72
         },
         {
           "strike": 76.0,
           "moneyness": 0.977,
-          "ivPct": 12.31
+          "ivPct": 12.5
         },
         {
           "strike": 76.5,
           "moneyness": 0.9834,
-          "ivPct": 12.16
+          "ivPct": 12.33
         },
         {
           "strike": 77.0,
           "moneyness": 0.9898,
-          "ivPct": 11.99
+          "ivPct": 12.16
         },
         {
           "strike": 77.5,
           "moneyness": 0.9963,
-          "ivPct": 11.82
+          "ivPct": 11.99
         },
         {
           "strike": 78.0,
           "moneyness": 1.0027,
-          "ivPct": 11.71
+          "ivPct": 11.87
         },
         {
           "strike": 78.5,
           "moneyness": 1.0091,
-          "ivPct": 11.74
+          "ivPct": 11.91
         },
         {
           "strike": 79.0,
           "moneyness": 1.0156,
-          "ivPct": 12.76
+          "ivPct": 12.94
         },
         {
           "strike": 79.5,
           "moneyness": 1.022,
-          "ivPct": 12.01
+          "ivPct": 12.18
         },
         {
           "strike": 80.0,
           "moneyness": 1.0284,
-          "ivPct": 12.72
+          "ivPct": 12.92
         },
         {
           "strike": 80.5,
           "moneyness": 1.0348,
-          "ivPct": 12.82
+          "ivPct": 12.99
         },
         {
           "strike": 81.0,
           "moneyness": 1.0413,
-          "ivPct": 12.92
+          "ivPct": 13.09
         },
         {
           "strike": 81.5,
           "moneyness": 1.0477,
-          "ivPct": 13.28
+          "ivPct": 13.48
         },
         {
           "strike": 82.0,
           "moneyness": 1.0541,
-          "ivPct": 13.62
+          "ivPct": 13.82
         },
         {
           "strike": 82.5,
           "moneyness": 1.0605,
-          "ivPct": 14.06
+          "ivPct": 14.26
         },
         {
           "strike": 83.0,
           "moneyness": 1.067,
-          "ivPct": 14.31
+          "ivPct": 14.5
         },
         {
           "strike": 84.0,
           "moneyness": 1.0798,
-          "ivPct": 15.28
+          "ivPct": 15.53
         },
         {
           "strike": 85.0,
           "moneyness": 1.0927,
-          "ivPct": 16.31
+          "ivPct": 16.5
         },
         {
           "strike": 85.5,
           "moneyness": 1.0991,
-          "ivPct": 17.14
+          "ivPct": 17.38
         }
       ],
       "impliedPdf": [
@@ -3509,218 +3509,218 @@
       ]
     },
     "spy": {
-      "asOf": "2026-12-31",
+      "asOf": "2027-01-01",
       "symbol": "SPY",
       "spot": 723.41,
       "expiration": "2027-02-05",
-      "dte": 34.9,
-      "atmIvPct": 14.21,
+      "dte": 33.9,
+      "atmIvPct": 14.41,
       "skew25dPct": null,
       "smile": [
         {
           "strike": 690.0,
           "moneyness": 0.9538,
-          "ivPct": 18.48
+          "ivPct": 18.74
         },
         {
           "strike": 695.0,
           "moneyness": 0.9607,
-          "ivPct": 17.83
+          "ivPct": 18.08
         },
         {
           "strike": 700.0,
           "moneyness": 0.9676,
-          "ivPct": 17.15
+          "ivPct": 17.39
         },
         {
           "strike": 705.0,
           "moneyness": 0.9746,
-          "ivPct": 16.47
+          "ivPct": 16.7
         },
         {
           "strike": 710.0,
           "moneyness": 0.9815,
-          "ivPct": 15.78
+          "ivPct": 16.0
         },
         {
           "strike": 715.0,
           "moneyness": 0.9884,
-          "ivPct": 15.08
+          "ivPct": 15.29
         },
         {
           "strike": 719.0,
           "moneyness": 0.9939,
-          "ivPct": 14.5
+          "ivPct": 14.7
         },
         {
           "strike": 720.0,
           "moneyness": 0.9953,
-          "ivPct": 14.36
+          "ivPct": 14.57
         },
         {
           "strike": 721.0,
           "moneyness": 0.9967,
-          "ivPct": 14.22
+          "ivPct": 14.42
         },
         {
           "strike": 722.0,
           "moneyness": 0.9981,
-          "ivPct": 14.08
+          "ivPct": 14.28
         },
         {
           "strike": 723.0,
           "moneyness": 0.9994,
-          "ivPct": 13.93
+          "ivPct": 14.12
         },
         {
           "strike": 724.0,
           "moneyness": 1.0008,
-          "ivPct": 13.79
+          "ivPct": 13.99
         },
         {
           "strike": 725.0,
           "moneyness": 1.0022,
-          "ivPct": 13.66
+          "ivPct": 13.85
         },
         {
           "strike": 726.0,
           "moneyness": 1.0036,
-          "ivPct": 15.85
+          "ivPct": 16.08
         },
         {
           "strike": 727.0,
           "moneyness": 1.005,
-          "ivPct": 13.37
+          "ivPct": 13.56
         },
         {
           "strike": 728.0,
           "moneyness": 1.0063,
-          "ivPct": 15.56
+          "ivPct": 15.78
         },
         {
           "strike": 729.0,
           "moneyness": 1.0077,
-          "ivPct": 13.2
+          "ivPct": 13.39
         },
         {
           "strike": 730.0,
           "moneyness": 1.0091,
-          "ivPct": 12.93
+          "ivPct": 13.11
         },
         {
           "strike": 731.0,
           "moneyness": 1.0105,
-          "ivPct": 13.3
+          "ivPct": 13.48
         },
         {
           "strike": 732.0,
           "moneyness": 1.0119,
-          "ivPct": 14.93
+          "ivPct": 15.14
         },
         {
           "strike": 734.0,
           "moneyness": 1.0146,
-          "ivPct": 14.65
+          "ivPct": 14.85
         },
         {
           "strike": 735.0,
           "moneyness": 1.016,
-          "ivPct": 14.52
+          "ivPct": 14.73
         },
         {
           "strike": 736.0,
           "moneyness": 1.0174,
-          "ivPct": 14.37
+          "ivPct": 14.57
         },
         {
           "strike": 737.0,
           "moneyness": 1.0188,
-          "ivPct": 14.19
+          "ivPct": 14.39
         },
         {
           "strike": 738.0,
           "moneyness": 1.0202,
-          "ivPct": 14.05
+          "ivPct": 14.24
         },
         {
           "strike": 739.0,
           "moneyness": 1.0216,
-          "ivPct": 13.91
+          "ivPct": 14.11
         },
         {
           "strike": 740.0,
           "moneyness": 1.0229,
-          "ivPct": 13.78
+          "ivPct": 13.97
         },
         {
           "strike": 741.0,
           "moneyness": 1.0243,
-          "ivPct": 13.65
+          "ivPct": 13.84
         },
         {
           "strike": 742.0,
           "moneyness": 1.0257,
-          "ivPct": 13.51
+          "ivPct": 13.7
         },
         {
           "strike": 743.0,
           "moneyness": 1.0271,
-          "ivPct": 13.38
+          "ivPct": 13.57
         },
         {
           "strike": 744.0,
           "moneyness": 1.0285,
-          "ivPct": 13.26
+          "ivPct": 13.44
         },
         {
           "strike": 745.0,
           "moneyness": 1.0298,
-          "ivPct": 13.13
+          "ivPct": 13.32
         },
         {
           "strike": 746.0,
           "moneyness": 1.0312,
-          "ivPct": 13.02
+          "ivPct": 13.21
         },
         {
           "strike": 747.0,
           "moneyness": 1.0326,
-          "ivPct": 12.91
+          "ivPct": 13.1
         },
         {
           "strike": 750.0,
           "moneyness": 1.0368,
-          "ivPct": 12.6
+          "ivPct": 12.77
         },
         {
           "strike": 755.0,
           "moneyness": 1.0437,
-          "ivPct": 12.15
+          "ivPct": 12.32
         },
         {
           "strike": 760.0,
           "moneyness": 1.0506,
-          "ivPct": 11.82
+          "ivPct": 11.99
         },
         {
           "strike": 765.0,
           "moneyness": 1.0575,
-          "ivPct": 11.62
+          "ivPct": 11.79
         },
         {
           "strike": 770.0,
           "moneyness": 1.0644,
-          "ivPct": 11.55
+          "ivPct": 11.71
         },
         {
           "strike": 775.0,
           "moneyness": 1.0713,
-          "ivPct": 11.55
+          "ivPct": 11.71
         },
         {
           "strike": 780.0,
           "moneyness": 1.0782,
-          "ivPct": 11.66
+          "ivPct": 11.82
         }
       ],
       "impliedPdf": [
@@ -4059,7 +4059,7 @@
       "spread2s10sBps": 38.0,
       "probitPct": 12.96,
       "polyRecessionPct": null,
-      "polyHoldPct": 78.95,
+      "polyHoldPct": null,
       "basisPct": null
     },
     {
@@ -4069,7 +4069,7 @@
       "spread2s10sBps": 35.0,
       "probitPct": 12.96,
       "polyRecessionPct": null,
-      "polyHoldPct": 77.55,
+      "polyHoldPct": null,
       "basisPct": null
     },
     {
@@ -4079,7 +4079,7 @@
       "spread2s10sBps": 36.0,
       "probitPct": 12.66,
       "polyRecessionPct": null,
-      "polyHoldPct": 77.65,
+      "polyHoldPct": null,
       "basisPct": null
     },
     {
@@ -4089,7 +4089,7 @@
       "spread2s10sBps": 40.0,
       "probitPct": 12.5,
       "polyRecessionPct": null,
-      "polyHoldPct": 80.3,
+      "polyHoldPct": null,
       "basisPct": null
     },
     {
@@ -4099,7 +4099,7 @@
       "spread2s10sBps": 42.0,
       "probitPct": 12.81,
       "polyRecessionPct": null,
-      "polyHoldPct": 80.85,
+      "polyHoldPct": null,
       "basisPct": null
     },
     {
@@ -4109,7 +4109,7 @@
       "spread2s10sBps": 41.0,
       "probitPct": 12.66,
       "polyRecessionPct": null,
-      "polyHoldPct": 83.85,
+      "polyHoldPct": null,
       "basisPct": null
     },
     {
@@ -4119,7 +4119,7 @@
       "spread2s10sBps": 37.0,
       "probitPct": 13.12,
       "polyRecessionPct": null,
-      "polyHoldPct": 83.75,
+      "polyHoldPct": null,
       "basisPct": null
     },
     {
@@ -4129,7 +4129,7 @@
       "spread2s10sBps": 39.0,
       "probitPct": 12.5,
       "polyRecessionPct": null,
-      "polyHoldPct": 84.55,
+      "polyHoldPct": null,
       "basisPct": null
     },
     {
@@ -4139,7 +4139,7 @@
       "spread2s10sBps": 37.0,
       "probitPct": 12.2,
       "polyRecessionPct": null,
-      "polyHoldPct": 84.55,
+      "polyHoldPct": null,
       "basisPct": null
     },
     {
@@ -4149,7 +4149,7 @@
       "spread2s10sBps": 36.0,
       "probitPct": 11.91,
       "polyRecessionPct": null,
-      "polyHoldPct": 84.75,
+      "polyHoldPct": null,
       "basisPct": null
     },
     {
@@ -4159,7 +4159,7 @@
       "spread2s10sBps": 34.0,
       "probitPct": 12.2,
       "polyRecessionPct": null,
-      "polyHoldPct": 84.35,
+      "polyHoldPct": null,
       "basisPct": null
     },
     {
@@ -4169,7 +4169,7 @@
       "spread2s10sBps": 36.0,
       "probitPct": 12.66,
       "polyRecessionPct": null,
-      "polyHoldPct": 85.05,
+      "polyHoldPct": null,
       "basisPct": null
     },
     {
@@ -4179,7 +4179,7 @@
       "spread2s10sBps": 34.0,
       "probitPct": 13.28,
       "polyRecessionPct": null,
-      "polyHoldPct": 84.65,
+      "polyHoldPct": null,
       "basisPct": null
     },
     {
@@ -4189,7 +4189,7 @@
       "spread2s10sBps": 35.0,
       "probitPct": 12.96,
       "polyRecessionPct": null,
-      "polyHoldPct": 85.4,
+      "polyHoldPct": null,
       "basisPct": null
     },
     {
@@ -4199,7 +4199,7 @@
       "spread2s10sBps": 45.0,
       "probitPct": 11.05,
       "polyRecessionPct": null,
-      "polyHoldPct": 88.8,
+      "polyHoldPct": null,
       "basisPct": null
     },
     {
@@ -4209,7 +4209,7 @@
       "spread2s10sBps": 45.0,
       "probitPct": 10.77,
       "polyRecessionPct": null,
-      "polyHoldPct": 89.65,
+      "polyHoldPct": null,
       "basisPct": null
     },
     {
@@ -4219,7 +4219,7 @@
       "spread2s10sBps": 47.0,
       "probitPct": 9.98,
       "polyRecessionPct": null,
-      "polyHoldPct": 89.35,
+      "polyHoldPct": null,
       "basisPct": null
     },
     {
@@ -4229,7 +4229,7 @@
       "spread2s10sBps": 45.0,
       "probitPct": 11.76,
       "polyRecessionPct": null,
-      "polyHoldPct": 88.75,
+      "polyHoldPct": null,
       "basisPct": null
     },
     {
@@ -4239,7 +4239,7 @@
       "spread2s10sBps": 43.0,
       "probitPct": 12.5,
       "polyRecessionPct": null,
-      "polyHoldPct": 88.65,
+      "polyHoldPct": null,
       "basisPct": null
     },
     {
@@ -4249,7 +4249,7 @@
       "spread2s10sBps": 45.0,
       "probitPct": 12.5,
       "polyRecessionPct": null,
-      "polyHoldPct": 88.65,
+      "polyHoldPct": null,
       "basisPct": null
     },
     {
@@ -4259,7 +4259,7 @@
       "spread2s10sBps": 44.0,
       "probitPct": 11.76,
       "polyRecessionPct": null,
-      "polyHoldPct": 87.55,
+      "polyHoldPct": null,
       "basisPct": null
     },
     {
@@ -4269,7 +4269,7 @@
       "spread2s10sBps": 46.0,
       "probitPct": 11.91,
       "polyRecessionPct": 50.5,
-      "polyHoldPct": 87.45,
+      "polyHoldPct": null,
       "basisPct": -38.59
     },
     {
@@ -4279,7 +4279,7 @@
       "spread2s10sBps": 47.0,
       "probitPct": 11.19,
       "polyRecessionPct": 27.5,
-      "polyHoldPct": 85.75,
+      "polyHoldPct": null,
       "basisPct": -16.31
     },
     {
@@ -4289,7 +4289,7 @@
       "spread2s10sBps": 48.0,
       "probitPct": 11.47,
       "polyRecessionPct": 22.5,
-      "polyHoldPct": 85.35,
+      "polyHoldPct": null,
       "basisPct": -11.03
     },
     {
@@ -4299,7 +4299,7 @@
       "spread2s10sBps": 48.0,
       "probitPct": 11.47,
       "polyRecessionPct": 22.5,
-      "polyHoldPct": 85.85,
+      "polyHoldPct": null,
       "basisPct": -11.03
     },
     {
@@ -4309,7 +4309,7 @@
       "spread2s10sBps": 48.0,
       "probitPct": 12.2,
       "polyRecessionPct": 22.5,
-      "polyHoldPct": 85.95,
+      "polyHoldPct": null,
       "basisPct": -10.3
     },
     {
@@ -4319,7 +4319,7 @@
       "spread2s10sBps": 51.0,
       "probitPct": 11.33,
       "polyRecessionPct": 22.5,
-      "polyHoldPct": 85.95,
+      "polyHoldPct": null,
       "basisPct": -11.17
     },
     {
@@ -4329,7 +4329,7 @@
       "spread2s10sBps": 53.0,
       "probitPct": 10.91,
       "polyRecessionPct": 29.0,
-      "polyHoldPct": 85.15,
+      "polyHoldPct": null,
       "basisPct": -18.09
     },
     {
@@ -4339,7 +4339,7 @@
       "spread2s10sBps": 52.0,
       "probitPct": 10.91,
       "polyRecessionPct": 27.5,
-      "polyHoldPct": 85.15,
+      "polyHoldPct": null,
       "basisPct": -16.59
     },
     {
@@ -4349,7 +4349,7 @@
       "spread2s10sBps": 46.0,
       "probitPct": 11.76,
       "polyRecessionPct": 26.0,
-      "polyHoldPct": 85.25,
+      "polyHoldPct": null,
       "basisPct": -14.24
     },
     {
@@ -4359,7 +4359,7 @@
       "spread2s10sBps": 50.0,
       "probitPct": 11.33,
       "polyRecessionPct": 27.0,
-      "polyHoldPct": 85.9,
+      "polyHoldPct": null,
       "basisPct": -15.67
     },
     {
@@ -4369,7 +4369,7 @@
       "spread2s10sBps": 50.0,
       "probitPct": 10.77,
       "polyRecessionPct": 26.5,
-      "polyHoldPct": 86.75,
+      "polyHoldPct": null,
       "basisPct": -15.73
     },
     {
@@ -4379,7 +4379,7 @@
       "spread2s10sBps": 46.0,
       "probitPct": 11.19,
       "polyRecessionPct": 36.0,
-      "polyHoldPct": 85.95,
+      "polyHoldPct": null,
       "basisPct": -24.81
     },
     {
@@ -4389,7 +4389,7 @@
       "spread2s10sBps": 47.0,
       "probitPct": 11.91,
       "polyRecessionPct": 33.5,
-      "polyHoldPct": 86.25,
+      "polyHoldPct": null,
       "basisPct": -21.59
     },
     {
@@ -4399,7 +4399,7 @@
       "spread2s10sBps": 47.0,
       "probitPct": 11.47,
       "polyRecessionPct": 28.5,
-      "polyHoldPct": 87.35,
+      "polyHoldPct": null,
       "basisPct": -17.03
     },
     {
@@ -4409,7 +4409,7 @@
       "spread2s10sBps": 47.0,
       "probitPct": 11.19,
       "polyRecessionPct": 29.5,
-      "polyHoldPct": 87.65,
+      "polyHoldPct": null,
       "basisPct": -18.31
     },
     {
@@ -4419,7 +4419,7 @@
       "spread2s10sBps": 39.0,
       "probitPct": 11.19,
       "polyRecessionPct": 29.0,
-      "polyHoldPct": 88.7,
+      "polyHoldPct": null,
       "basisPct": -17.81
     },
     {
@@ -4429,7 +4429,7 @@
       "spread2s10sBps": 41.0,
       "probitPct": 11.05,
       "polyRecessionPct": 31.5,
-      "polyHoldPct": 88.05,
+      "polyHoldPct": null,
       "basisPct": -20.45
     },
     {
@@ -4439,7 +4439,7 @@
       "spread2s10sBps": 40.0,
       "probitPct": 10.64,
       "polyRecessionPct": 32.5,
-      "polyHoldPct": 88.95,
+      "polyHoldPct": null,
       "basisPct": -21.86
     },
     {
@@ -4449,7 +4449,7 @@
       "spread2s10sBps": 40.0,
       "probitPct": 10.64,
       "polyRecessionPct": 32.0,
-      "polyHoldPct": 88.85,
+      "polyHoldPct": null,
       "basisPct": -21.36
     },
     {
@@ -4459,7 +4459,7 @@
       "spread2s10sBps": 43.0,
       "probitPct": 10.5,
       "polyRecessionPct": 31.5,
-      "polyHoldPct": 88.85,
+      "polyHoldPct": null,
       "basisPct": -21.0
     },
     {
@@ -4469,7 +4469,7 @@
       "spread2s10sBps": 41.0,
       "probitPct": 10.64,
       "polyRecessionPct": 31.5,
-      "polyHoldPct": 91.55,
+      "polyHoldPct": null,
       "basisPct": -20.86
     },
     {
@@ -4479,7 +4479,7 @@
       "spread2s10sBps": 41.0,
       "probitPct": 10.77,
       "polyRecessionPct": 27.5,
-      "polyHoldPct": 92.65,
+      "polyHoldPct": null,
       "basisPct": -16.73
     },
     {
@@ -4489,7 +4489,7 @@
       "spread2s10sBps": 40.0,
       "probitPct": 10.5,
       "polyRecessionPct": 31.5,
-      "polyHoldPct": 92.75,
+      "polyHoldPct": null,
       "basisPct": -21.0
     },
     {
@@ -4499,7 +4499,7 @@
       "spread2s10sBps": 39.0,
       "probitPct": 9.59,
       "polyRecessionPct": 31.5,
-      "polyHoldPct": 92.65,
+      "polyHoldPct": null,
       "basisPct": -21.91
     },
     {
@@ -4509,7 +4509,7 @@
       "spread2s10sBps": 33.0,
       "probitPct": 10.37,
       "polyRecessionPct": 31.5,
-      "polyHoldPct": 92.95,
+      "polyHoldPct": null,
       "basisPct": -21.13
     },
     {
@@ -4519,7 +4519,7 @@
       "spread2s10sBps": 32.0,
       "probitPct": 10.77,
       "polyRecessionPct": 31.5,
-      "polyHoldPct": 93.45,
+      "polyHoldPct": null,
       "basisPct": -20.73
     },
     {
@@ -4529,7 +4529,7 @@
       "spread2s10sBps": 33.0,
       "probitPct": 10.37,
       "polyRecessionPct": 35.0,
-      "polyHoldPct": 94.0,
+      "polyHoldPct": null,
       "basisPct": -24.63
     },
     {
@@ -4539,7 +4539,7 @@
       "spread2s10sBps": 27.0,
       "probitPct": 10.64,
       "polyRecessionPct": 36.5,
-      "polyHoldPct": 92.75,
+      "polyHoldPct": null,
       "basisPct": -25.86
     },
     {
@@ -4549,7 +4549,7 @@
       "spread2s10sBps": 27.0,
       "probitPct": 11.33,
       "polyRecessionPct": 36.5,
-      "polyHoldPct": 95.85,
+      "polyHoldPct": null,
       "basisPct": -25.17
     },
     {
@@ -4559,7 +4559,7 @@
       "spread2s10sBps": 25.0,
       "probitPct": 10.64,
       "polyRecessionPct": 36.5,
-      "polyHoldPct": 95.05,
+      "polyHoldPct": null,
       "basisPct": -25.86
     },
     {
@@ -4569,7 +4569,7 @@
       "spread2s10sBps": 20.0,
       "probitPct": 11.76,
       "polyRecessionPct": 34.5,
-      "polyHoldPct": 95.95,
+      "polyHoldPct": null,
       "basisPct": -22.74
     },
     {
@@ -4579,7 +4579,7 @@
       "spread2s10sBps": 25.0,
       "probitPct": 11.62,
       "polyRecessionPct": 34.5,
-      "polyHoldPct": 96.15,
+      "polyHoldPct": null,
       "basisPct": -22.88
     },
     {
@@ -4589,7 +4589,7 @@
       "spread2s10sBps": 26.0,
       "probitPct": 9.98,
       "polyRecessionPct": 34.5,
-      "polyHoldPct": 96.45,
+      "polyHoldPct": null,
       "basisPct": -24.52
     },
     {
@@ -4599,7 +4599,7 @@
       "spread2s10sBps": 31.0,
       "probitPct": 9.72,
       "polyRecessionPct": 34.5,
-      "polyHoldPct": 96.25,
+      "polyHoldPct": null,
       "basisPct": -24.78
     },
     {
@@ -4609,7 +4609,7 @@
       "spread2s10sBps": 36.0,
       "probitPct": 9.85,
       "polyRecessionPct": 34.5,
-      "polyHoldPct": 96.95,
+      "polyHoldPct": null,
       "basisPct": -24.65
     },
     {
@@ -4619,7 +4619,7 @@
       "spread2s10sBps": 32.0,
       "probitPct": 9.47,
       "polyRecessionPct": 34.5,
-      "polyHoldPct": 96.95,
+      "polyHoldPct": null,
       "basisPct": -25.03
     },
     {
@@ -4629,7 +4629,7 @@
       "spread2s10sBps": 37.0,
       "probitPct": 8.86,
       "polyRecessionPct": 34.5,
-      "polyHoldPct": 96.9,
+      "polyHoldPct": null,
       "basisPct": -25.64
     },
     {
@@ -4639,7 +4639,7 @@
       "spread2s10sBps": 41.0,
       "probitPct": 7.95,
       "polyRecessionPct": 34.5,
-      "polyHoldPct": 96.55,
+      "polyHoldPct": null,
       "basisPct": -26.55
     },
     {
@@ -4649,7 +4649,7 @@
       "spread2s10sBps": 46.0,
       "probitPct": 8.17,
       "polyRecessionPct": 34.5,
-      "polyHoldPct": 96.85,
+      "polyHoldPct": null,
       "basisPct": -26.33
     },
     {
@@ -4659,7 +4659,7 @@
       "spread2s10sBps": 45.0,
       "probitPct": 7.95,
       "polyRecessionPct": 34.5,
-      "polyHoldPct": 96.75,
+      "polyHoldPct": null,
       "basisPct": -26.55
     },
     {
@@ -4669,7 +4669,7 @@
       "spread2s10sBps": 47.0,
       "probitPct": 7.95,
       "polyRecessionPct": 33.5,
-      "polyHoldPct": 95.9,
+      "polyHoldPct": null,
       "basisPct": -25.55
     },
     {
@@ -4679,7 +4679,7 @@
       "spread2s10sBps": 48.0,
       "probitPct": 8.29,
       "polyRecessionPct": 33.5,
-      "polyHoldPct": 95.85,
+      "polyHoldPct": null,
       "basisPct": -25.21
     },
     {
@@ -4689,7 +4689,7 @@
       "spread2s10sBps": 51.0,
       "probitPct": 8.29,
       "polyRecessionPct": 33.5,
-      "polyHoldPct": 95.75,
+      "polyHoldPct": null,
       "basisPct": -25.21
     },
     {
@@ -4699,7 +4699,7 @@
       "spread2s10sBps": 47.0,
       "probitPct": 9.1,
       "polyRecessionPct": 33.5,
-      "polyHoldPct": 95.55,
+      "polyHoldPct": null,
       "basisPct": -24.4
     },
     {
@@ -4709,7 +4709,7 @@
       "spread2s10sBps": 44.0,
       "probitPct": 9.1,
       "polyRecessionPct": 33.5,
-      "polyHoldPct": 95.55,
+      "polyHoldPct": null,
       "basisPct": -24.4
     },
     {
@@ -4719,7 +4719,7 @@
       "spread2s10sBps": 42.0,
       "probitPct": 9.59,
       "polyRecessionPct": 33.5,
-      "polyHoldPct": 96.35,
+      "polyHoldPct": null,
       "basisPct": -23.91
     },
     {
@@ -4729,7 +4729,7 @@
       "spread2s10sBps": 37.0,
       "probitPct": 10.11,
       "polyRecessionPct": 33.5,
-      "polyHoldPct": 96.55,
+      "polyHoldPct": null,
       "basisPct": -23.39
     },
     {
@@ -4739,7 +4739,7 @@
       "spread2s10sBps": 33.0,
       "probitPct": 11.33,
       "polyRecessionPct": 33.5,
-      "polyHoldPct": 96.85,
+      "polyHoldPct": null,
       "basisPct": -22.17
     },
     {
@@ -4749,7 +4749,7 @@
       "spread2s10sBps": 35.0,
       "probitPct": 11.19,
       "polyRecessionPct": 33.5,
-      "polyHoldPct": 96.85,
+      "polyHoldPct": null,
       "basisPct": -22.31
     },
     {
@@ -4759,7 +4759,7 @@
       "spread2s10sBps": 38.0,
       "probitPct": 10.5,
       "polyRecessionPct": 35.0,
-      "polyHoldPct": 96.95,
+      "polyHoldPct": null,
       "basisPct": -24.5
     },
     {
@@ -4769,7 +4769,7 @@
       "spread2s10sBps": 33.0,
       "probitPct": 10.77,
       "polyRecessionPct": 35.5,
-      "polyHoldPct": 97.05,
+      "polyHoldPct": null,
       "basisPct": -24.73
     },
     {
@@ -4779,7 +4779,7 @@
       "spread2s10sBps": 32.0,
       "probitPct": 10.5,
       "polyRecessionPct": 35.0,
-      "polyHoldPct": 96.55,
+      "polyHoldPct": null,
       "basisPct": -24.5
     },
     {
@@ -4789,7 +4789,7 @@
       "spread2s10sBps": 31.0,
       "probitPct": 12.5,
       "polyRecessionPct": 35.0,
-      "polyHoldPct": 96.75,
+      "polyHoldPct": null,
       "basisPct": -22.5
     },
     {
@@ -4799,7 +4799,7 @@
       "spread2s10sBps": 31.0,
       "probitPct": 11.91,
       "polyRecessionPct": 35.0,
-      "polyHoldPct": 96.45,
+      "polyHoldPct": null,
       "basisPct": -23.09
     },
     {
@@ -4809,7 +4809,7 @@
       "spread2s10sBps": 32.0,
       "probitPct": 11.91,
       "polyRecessionPct": 34.0,
-      "polyHoldPct": 95.95,
+      "polyHoldPct": null,
       "basisPct": -22.09
     },
     {
@@ -4819,7 +4819,7 @@
       "spread2s10sBps": 29.0,
       "probitPct": 12.05,
       "polyRecessionPct": 34.0,
-      "polyHoldPct": 95.95,
+      "polyHoldPct": null,
       "basisPct": -21.95
     },
     {
@@ -4829,7 +4829,7 @@
       "spread2s10sBps": 38.0,
       "probitPct": 10.64,
       "polyRecessionPct": 35.0,
-      "polyHoldPct": 95.95,
+      "polyHoldPct": null,
       "basisPct": -24.36
     },
     {
@@ -4839,7 +4839,7 @@
       "spread2s10sBps": 37.0,
       "probitPct": 11.62,
       "polyRecessionPct": 35.0,
-      "polyHoldPct": 96.9,
+      "polyHoldPct": null,
       "basisPct": -23.38
     },
     {
@@ -4849,7 +4849,7 @@
       "spread2s10sBps": 38.0,
       "probitPct": 11.91,
       "polyRecessionPct": 31.5,
-      "polyHoldPct": 97.15,
+      "polyHoldPct": null,
       "basisPct": -19.59
     },
     {
@@ -4859,7 +4859,7 @@
       "spread2s10sBps": 32.0,
       "probitPct": 13.12,
       "polyRecessionPct": 31.5,
-      "polyHoldPct": 97.1,
+      "polyHoldPct": null,
       "basisPct": -18.38
     },
     {
@@ -4869,7 +4869,7 @@
       "spread2s10sBps": 34.0,
       "probitPct": 12.5,
       "polyRecessionPct": 32.0,
-      "polyHoldPct": 97.0,
+      "polyHoldPct": null,
       "basisPct": -19.5
     },
     {
@@ -4879,7 +4879,7 @@
       "spread2s10sBps": 32.0,
       "probitPct": 13.28,
       "polyRecessionPct": 32.5,
-      "polyHoldPct": 97.4,
+      "polyHoldPct": null,
       "basisPct": -19.22
     },
     {
@@ -4889,7 +4889,7 @@
       "spread2s10sBps": 38.0,
       "probitPct": 13.6,
       "polyRecessionPct": 28.0,
-      "polyHoldPct": 97.85,
+      "polyHoldPct": null,
       "basisPct": -14.4
     },
     {
@@ -4899,7 +4899,7 @@
       "spread2s10sBps": 35.0,
       "probitPct": 13.6,
       "polyRecessionPct": 31.5,
-      "polyHoldPct": 97.45,
+      "polyHoldPct": null,
       "basisPct": -17.9
     },
     {
@@ -4909,7 +4909,7 @@
       "spread2s10sBps": 32.0,
       "probitPct": 14.09,
       "polyRecessionPct": 27.5,
-      "polyHoldPct": 98.0,
+      "polyHoldPct": null,
       "basisPct": -13.41
     },
     {
@@ -4919,7 +4919,7 @@
       "spread2s10sBps": 25.0,
       "probitPct": 13.44,
       "polyRecessionPct": 28.0,
-      "polyHoldPct": 98.3,
+      "polyHoldPct": null,
       "basisPct": -14.56
     },
     {
@@ -4929,7 +4929,7 @@
       "spread2s10sBps": 24.0,
       "probitPct": 11.91,
       "polyRecessionPct": 28.0,
-      "polyHoldPct": 98.55,
+      "polyHoldPct": null,
       "basisPct": -16.09
     },
     {
@@ -4939,7 +4939,7 @@
       "spread2s10sBps": 27.0,
       "probitPct": 11.19,
       "polyRecessionPct": 28.0,
-      "polyHoldPct": 98.2,
+      "polyHoldPct": null,
       "basisPct": -16.81
     },
     {
@@ -4949,7 +4949,7 @@
       "spread2s10sBps": 29.0,
       "probitPct": 11.91,
       "polyRecessionPct": 30.5,
-      "polyHoldPct": 98.45,
+      "polyHoldPct": null,
       "basisPct": -18.59
     },
     {
@@ -4959,7 +4959,7 @@
       "spread2s10sBps": 30.0,
       "probitPct": 12.05,
       "polyRecessionPct": 30.5,
-      "polyHoldPct": 98.35,
+      "polyHoldPct": null,
       "basisPct": -18.45
     },
     {
@@ -4969,7 +4969,7 @@
       "spread2s10sBps": 27.0,
       "probitPct": 12.66,
       "polyRecessionPct": 30.5,
-      "polyHoldPct": 98.3,
+      "polyHoldPct": null,
       "basisPct": -17.84
     },
     {
@@ -4979,7 +4979,7 @@
       "spread2s10sBps": 28.0,
       "probitPct": 13.12,
       "polyRecessionPct": 31.5,
-      "polyHoldPct": 98.35,
+      "polyHoldPct": null,
       "basisPct": -18.38
     },
     {
@@ -4989,7 +4989,7 @@
       "spread2s10sBps": 29.0,
       "probitPct": 14.76,
       "polyRecessionPct": 30.5,
-      "polyHoldPct": 98.3,
+      "polyHoldPct": null,
       "basisPct": -15.74
     },
     {
@@ -4999,7 +4999,7 @@
       "spread2s10sBps": 29.0,
       "probitPct": 15.62,
       "polyRecessionPct": 31.5,
-      "polyHoldPct": 98.3,
+      "polyHoldPct": null,
       "basisPct": -15.88
     },
     {
@@ -5009,7 +5009,7 @@
       "spread2s10sBps": 28.0,
       "probitPct": 15.62,
       "polyRecessionPct": 31.5,
-      "polyHoldPct": 98.35,
+      "polyHoldPct": null,
       "basisPct": -15.88
     },
     {
@@ -5019,7 +5019,7 @@
       "spread2s10sBps": 24.0,
       "probitPct": 16.34,
       "polyRecessionPct": 37.5,
-      "polyHoldPct": 98.45,
+      "polyHoldPct": null,
       "basisPct": -21.16
     },
     {
@@ -5029,7 +5029,7 @@
       "spread2s10sBps": 25.0,
       "probitPct": 14.93,
       "polyRecessionPct": 35.0,
-      "polyHoldPct": 98.45,
+      "polyHoldPct": null,
       "basisPct": -20.07
     },
     {
@@ -5039,7 +5039,7 @@
       "spread2s10sBps": 19.0,
       "probitPct": 14.59,
       "polyRecessionPct": 35.0,
-      "polyHoldPct": 99.05,
+      "polyHoldPct": null,
       "basisPct": -20.41
     },
     {
@@ -5049,7 +5049,7 @@
       "spread2s10sBps": 22.0,
       "probitPct": 12.5,
       "polyRecessionPct": 35.0,
-      "polyHoldPct": 99.05,
+      "polyHoldPct": null,
       "basisPct": -22.5
     },
     {
@@ -5059,7 +5059,7 @@
       "spread2s10sBps": 21.0,
       "probitPct": 12.5,
       "polyRecessionPct": 35.5,
-      "polyHoldPct": 99.1,
+      "polyHoldPct": null,
       "basisPct": -23.0
     },
     {
@@ -5069,7 +5069,7 @@
       "spread2s10sBps": 22.0,
       "probitPct": 12.5,
       "polyRecessionPct": 35.0,
-      "polyHoldPct": 99.5,
+      "polyHoldPct": null,
       "basisPct": -22.5
     },
     {
@@ -5079,7 +5079,7 @@
       "spread2s10sBps": 22.0,
       "probitPct": 13.6,
       "polyRecessionPct": 33.0,
-      "polyHoldPct": 99.35,
+      "polyHoldPct": null,
       "basisPct": -19.4
     },
     {
@@ -5089,7 +5089,7 @@
       "spread2s10sBps": 22.0,
       "probitPct": 14.09,
       "polyRecessionPct": 34.5,
-      "polyHoldPct": 98.8,
+      "polyHoldPct": null,
       "basisPct": -20.41
     },
     {
@@ -5099,7 +5099,7 @@
       "spread2s10sBps": 18.0,
       "probitPct": 14.09,
       "polyRecessionPct": 32.5,
-      "polyHoldPct": 99.0,
+      "polyHoldPct": null,
       "basisPct": -18.41
     },
     {
@@ -5109,7 +5109,7 @@
       "spread2s10sBps": 14.0,
       "probitPct": 15.8,
       "polyRecessionPct": 33.5,
-      "polyHoldPct": 99.15,
+      "polyHoldPct": null,
       "basisPct": -17.7
     },
     {
@@ -5119,7 +5119,7 @@
       "spread2s10sBps": 15.0,
       "probitPct": 15.27,
       "polyRecessionPct": 32.0,
-      "polyHoldPct": 99.45,
+      "polyHoldPct": null,
       "basisPct": -16.73
     },
     {
@@ -5129,7 +5129,7 @@
       "spread2s10sBps": 14.0,
       "probitPct": 16.34,
       "polyRecessionPct": 32.0,
-      "polyHoldPct": 99.45,
+      "polyHoldPct": null,
       "basisPct": -15.66
     },
     {
@@ -5139,7 +5139,7 @@
       "spread2s10sBps": 14.0,
       "probitPct": 17.08,
       "polyRecessionPct": 32.5,
-      "polyHoldPct": 99.45,
+      "polyHoldPct": null,
       "basisPct": -15.42
     },
     {
@@ -5149,7 +5149,7 @@
       "spread2s10sBps": 17.0,
       "probitPct": 17.46,
       "polyRecessionPct": 33.0,
-      "polyHoldPct": 99.55,
+      "polyHoldPct": null,
       "basisPct": -15.54
     },
     {
@@ -5159,7 +5159,7 @@
       "spread2s10sBps": 19.0,
       "probitPct": 16.34,
       "polyRecessionPct": 33.5,
-      "polyHoldPct": 99.65,
+      "polyHoldPct": null,
       "basisPct": -17.16
     },
     {
@@ -5169,7 +5169,7 @@
       "spread2s10sBps": 18.0,
       "probitPct": 14.93,
       "polyRecessionPct": 33.5,
-      "polyHoldPct": 99.65,
+      "polyHoldPct": null,
       "basisPct": -18.57
     },
     {
@@ -5179,7 +5179,7 @@
       "spread2s10sBps": 17.0,
       "probitPct": 15.45,
       "polyRecessionPct": 32.5,
-      "polyHoldPct": 99.65,
+      "polyHoldPct": null,
       "basisPct": -17.05
     },
     {
@@ -5189,7 +5189,7 @@
       "spread2s10sBps": 16.0,
       "probitPct": 15.27,
       "polyRecessionPct": 29.5,
-      "polyHoldPct": 99.7,
+      "polyHoldPct": null,
       "basisPct": -14.23
     },
     {
@@ -5199,7 +5199,7 @@
       "spread2s10sBps": 17.0,
       "probitPct": 15.27,
       "polyRecessionPct": 30.5,
-      "polyHoldPct": 99.7,
+      "polyHoldPct": null,
       "basisPct": -15.23
     },
     {
@@ -5209,7 +5209,7 @@
       "spread2s10sBps": 17.0,
       "probitPct": 15.27,
       "polyRecessionPct": 30.0,
-      "polyHoldPct": 99.7,
+      "polyHoldPct": null,
       "basisPct": -14.73
     },
     {
@@ -5219,7 +5219,7 @@
       "spread2s10sBps": 19.0,
       "probitPct": 15.1,
       "polyRecessionPct": 30.5,
-      "polyHoldPct": 99.75,
+      "polyHoldPct": null,
       "basisPct": -15.4
     },
     {
@@ -5229,7 +5229,7 @@
       "spread2s10sBps": 19.0,
       "probitPct": 15.8,
       "polyRecessionPct": 29.5,
-      "polyHoldPct": 99.75,
+      "polyHoldPct": null,
       "basisPct": -13.7
     },
     {
@@ -5239,7 +5239,7 @@
       "spread2s10sBps": 22.0,
       "probitPct": 14.76,
       "polyRecessionPct": 29.0,
-      "polyHoldPct": 99.85,
+      "polyHoldPct": null,
       "basisPct": -14.24
     },
     {
@@ -5249,7 +5249,7 @@
       "spread2s10sBps": 23.0,
       "probitPct": 14.76,
       "polyRecessionPct": 29.0,
-      "polyHoldPct": 99.95,
+      "polyHoldPct": null,
       "basisPct": -14.24
     }
   ],
@@ -5292,7 +5292,7 @@
     }
   ],
   "scorecard": {
-    "policyAlignment": 56.0,
+    "policyAlignment": 85.0,
     "macroGrowth": 73.4,
     "fundingLiquidity": 55.0,
     "creditAppetite": 5.2,
